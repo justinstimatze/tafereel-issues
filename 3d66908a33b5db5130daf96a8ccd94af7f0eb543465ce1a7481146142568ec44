@@ -1,2 +1,0 @@
-300b7ff771720cad601c82a0c1430991
-- [x] next skips a ready task whose status is Merged or Verify (work waiting to be checked) for any agent that ever held it, whatever the independent-verification setting, still offers it to others, and says how many it skipped, tested · commit:51bc4c5cd20966da9f15124136f7f7ce95c66875
