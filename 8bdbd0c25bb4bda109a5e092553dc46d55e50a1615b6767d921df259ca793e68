@@ -1,0 +1,2 @@
+3ef37886828d659de7f32b71df9441b6
+This answers the verifier's comment. In TestVerifyRefusesADoneWhenCitingAnUnmergedPullRequest, the pull request citation now sits after a how-it-was-checked segment, with prose after the value. The test passes on HEAD. It fails against internal/gate/gate.go as it stood before 06d81e2.
