@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"ready-ack-sticks","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"ready-ack-sticks","fence":1,"texts":{"text":"a0b94d5895b4febfeea1d7e7ab78893237e6078828f98d867e76c76f26964e5a"}}
