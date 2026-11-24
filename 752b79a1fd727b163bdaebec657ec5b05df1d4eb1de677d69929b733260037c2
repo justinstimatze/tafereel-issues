@@ -1,4 +1,0 @@
-1c220a36db8705e1c9014a2d14e93f01
-Weekly counts from tafereel stats are committed for this workspace
-
-Every week, `tafereel stats -since 7d` on this workspace goes into docs/ as counts only: filings per Done, duplicates refused, stale leases reaped, verify refusals, tool calls per task. The pilot fleet's counts are kept beside its private workspace, never committed.
