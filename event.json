@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stranded-branch-gap","section":"done-when","base":"a752e6cc1b07209b92f189e8c7a3e5d3b2628d8f","fence":1,"texts":{"text":"26ef6dce0cef0ffdd0abced0517da1994a35d17ca6c03543dbbdecd328ba3920"}}
+{"v":1,"kind":"status","task":"stranded-branch-gap","fence":1,"status":"Backlog"}
