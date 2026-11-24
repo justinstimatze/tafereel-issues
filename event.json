@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"merged-when-commit-lands","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"merged-when-commit-lands","fence":1,"ref":"commit:2139f6fe6d9e7de8abc297165c7a940efa4c607a","texts":{"text":"15989476db80408825b305e2ab67c222530135101d15aab0f3fd2538d4d6f639"}}
