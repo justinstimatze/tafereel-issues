@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"flush-test-cleanup-race","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"flush-test-cleanup-race","fence":1,"texts":{"text":"6f0f73005786a96f2fe0447e3da05f4a0ee4a1184013a9caab6a72cf93be7a16"}}
