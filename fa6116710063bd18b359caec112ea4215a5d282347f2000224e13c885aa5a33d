@@ -1,4 +1,0 @@
-29ed45fbbebb94930efc85e3f42120e8
-A bridge run that fails or stops is noticed within one cycle
-
-Today a failed cron run only writes to its log.
