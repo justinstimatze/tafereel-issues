@@ -1,0 +1,4 @@
+15d170c747c55f9e6d5d9d56e3b1b719
+TestCLIWritesShareOneFlushToTheRemote fails now and then under the full suite
+
+Under `make check` load it failed once with "TempDir RemoveAll cleanup: ... ws.git: directory not empty": a background flush was still writing into the remote while the test's temp dir was removed. Alone it passed three runs of three. The test should wait for the flush it starts before returning.
