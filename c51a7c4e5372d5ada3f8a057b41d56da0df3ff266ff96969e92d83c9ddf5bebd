@@ -1,0 +1,2 @@
+b83766bd80775298537699f1f33a7494
+MCP pulse with nothing new returns "nothing moved since your last pulse" (TestAnUnchangedPulseSaysNothingMoved); the mutant returning empty fails it. The CLI pulse and the hook stay silent by design (DESIGN: nothing changed injects nothing). make check green.
