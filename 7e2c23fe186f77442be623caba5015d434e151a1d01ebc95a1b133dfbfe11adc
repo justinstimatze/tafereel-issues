@@ -1,0 +1,2 @@
+a00f23ff1b8bdb000259114a7d240411
+stats -agent <id> counts one agent's part; TestStatsForOneAgentCountThatAgentsPartOnly, 14 mutants killed; make check green

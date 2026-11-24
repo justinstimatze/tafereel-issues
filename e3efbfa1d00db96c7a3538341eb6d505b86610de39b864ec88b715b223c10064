@@ -1,2 +1,0 @@
-2175c451c7f770bd7d08c4a5f61db300
-Built in commit 948a757 on main. Repo.Close (internal/kernel/derive.go) lets the worker that filed a task close it while no live lease is held, and the fold accepts that close through FilerMayClose. Another worker is still refused. The limit is in PLAN.md: the fold cannot see leases, so it is the write path that refuses a filer's close during a live lease. For the verifier: run go test ./internal/kernel -run TestTheFilerCloses.
