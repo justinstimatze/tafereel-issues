@@ -1,4 +1,0 @@
-c1c27bbd6cbb9a08d685144518bf5f38
-Gate tests leave a seen/ directory in the source tree
-
-A Gate with a zero view.Store reads and writes cursors under seen/ relative to the working directory, so running the gate tests leaves internal/gate/seen/ behind. A zero Store should keep no read state, or the tests should give every Gate a store in a temp dir.
