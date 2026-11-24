@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stage-wait-limits","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"stage-wait-limits","fence":1,"texts":{"text":"a5135f1a45817e53f3eed02dbf573910a37fc55e9da2deb498be8c6a474c555d"}}
