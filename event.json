@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"idle-while-ready","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"idle-while-ready","fence":1,"ref":"commit:e5ef2b5f2f88532fbbbe0d48da862d40ed1d5e83","texts":{"text":"a28a0c31242e26b25489b318cdf3badb979dd3b3f36bc5a5fb763ee600d5560e"}}
