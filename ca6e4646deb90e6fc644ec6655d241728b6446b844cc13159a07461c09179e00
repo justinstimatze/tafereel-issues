@@ -1,2 +1,0 @@
-3143efe3215298d56e37d85ee41f3711
-- [x] TestCLIWritesShareOneFlushToTheRemote waits for its background flush before cleanup, and `go test ./cmd/tafereel -run TestCLIWritesShareOneFlushToTheRemote -count=20` passes under `make check`'s parallel load · commit:0b48980e889845165d9f117a0663b53b6bf9b58c

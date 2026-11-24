@@ -1,0 +1,2 @@
+00dcb03287e5ced0410df856eda398c4
+Fixed in the test: its temp dir's cleanup retries until the detached flusher is done. Verify by reading flusherDir in cmd/tafereel/gate_test.go and running the -count=20 command from the done-when while another go test runs. No mutant turns the race red on demand.
