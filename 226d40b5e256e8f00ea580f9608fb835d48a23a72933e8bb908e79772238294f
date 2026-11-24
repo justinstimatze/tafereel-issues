@@ -1,2 +1,0 @@
-f0cc6321cf62695bffeedf460753cb6b
-Not startable before the workspace's first full week ends (it went live 2026-11-24 UTC, so 2026-12-01). Then run `tafereel stats -since 7d` against this workspace and commit the counts with the command to docs/. Friction found: next keeps offering a task that cannot start until a date, because there is no not-before on a task.
