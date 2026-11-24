@@ -1,2 +1,0 @@
-6474bb03affbb16a3b030ec9bb853565
-Field start (YYYY-MM-DD, UTC). go test ./internal/kernel -run StartDate passes: not offered at 2026-11-30T23:59:59Z, offered one second later, refusal counts it as waiting, a non-date start refused. Mutants (no skip, no validation, >= boundary) all fail it. make check green.
