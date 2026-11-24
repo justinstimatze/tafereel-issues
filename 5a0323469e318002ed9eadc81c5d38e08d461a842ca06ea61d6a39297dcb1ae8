@@ -1,2 +1,0 @@
-15676e114af4bcd8fc42f643c28815ad
-- [x] A task with commit evidence moves to Merged once that commit is on the default branch, without the agent setting it, tested · commit:c2114e212aea12fa4d5171910be030543e1e0142

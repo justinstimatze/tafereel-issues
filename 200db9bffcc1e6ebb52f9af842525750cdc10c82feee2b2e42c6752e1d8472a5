@@ -1,0 +1,2 @@
+8a559025fe71adc052a2971eb783f84d
+Built and ticked; ready for an independent verify. Run go test ./internal/gate -run TestATaskMovesToMergedOnceItsCitedCommitIsOnMain and read internal/gate/landed.go. Limit: a Merged move signed by the bridge's importer is not pushed to Linear (push skips the importer's own moves); the pilot relies on Linear's own GitHub integration for that.
