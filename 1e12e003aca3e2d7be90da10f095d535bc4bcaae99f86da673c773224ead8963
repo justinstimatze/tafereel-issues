@@ -1,4 +1,0 @@
-027fb5f12a911bafe2f0e1c625580c9c
-Work merged behind a flag that is still off is not Done
-
-Code behind an off flag is merged and tested but not delivered. A task should be able to say so (a dark stage between merged and done) so it is not counted as shipped until the flag is on where it matters.
