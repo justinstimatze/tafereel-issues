@@ -1,0 +1,2 @@
+1425d63726541d35fe4a91adea2d75fd
+`tafereel audit` draws a seeded, repeatable sample of Done tasks for a period, leaving out any the caller verified or held. `tafereel reopen` revokes a Done with the reason; stats.reopened charges the verifier, and verify wants evidence recorded after the reopen. TestAFailedRecheckReopensADoneTaskAndCountsAgainstItsVerifier kills all 14 mutants. make check is green. Smoke test on this workspace as desk@justin: a 3-task sample.
