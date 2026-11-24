@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"missed-skips-own-writes","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"missed-skips-own-writes","fence":1,"ref":"commit:e0eef6b04c996465a07c605b547e4749969b7859","texts":{"text":"bafa441d2d3d652b8ddef2822b0aa47dc0a82f269d90f29e87282a14b850894f"}}
