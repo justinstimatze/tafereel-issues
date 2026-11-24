@@ -1,2 +1,0 @@
-e48f8c1c65a69d9c88f3524b5ea8d97c
-TestAFilingNamesItsObjectiveByIdOrTitleWords: id, title words in any case/spacing resolve; no-match and ambiguous words refused with candidates. Mutants (substring match, ambiguous accepted, gate unwired) all fail it. TestFilingThatNamesMissingThingsIsRefused still gets every reason at once. make check green.
