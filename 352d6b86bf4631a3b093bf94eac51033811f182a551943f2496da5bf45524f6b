@@ -1,2 +1,0 @@
-0fb20a80700cf7e7dd6ecab2e582b72b
-- [x] A pulse with nothing new prints one line saying so, tested (the MCP pulse; the hook and the CLI pulse stay silent by design) · commit:01135eb3a7b163a16883571d7a81ef9cf1c121e7

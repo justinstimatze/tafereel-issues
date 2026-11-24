@@ -1,0 +1,2 @@
+7d2fb00f6e7c174c8de95db46457056d
+TestMain in internal/gate runs the tests from a scratch cwd and fails the run if seen/ appears in the source tree. go test ./internal/gate passes and leaves no seen/; with the chdir pointed back at the source dir the run fails with "left seen/ in the source tree". make check green.
