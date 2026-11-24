@@ -1,0 +1,2 @@
+2ca8f58f49a0bba9437c8dae17e13cad
+Built in commit 792c90b: gate.Claim, on not-ready, queues a never-queued task its claimant filed with a done-when (kernel.Repo.ReadyOwn, worker role) and claims it. TestAWorkerClaimsItsOwnFilingWithoutAPlanner, 5 mutants killed; notready_test's unqueued case is now a withdrawn task. Limit in PLAN: next does not offer unqueued filings. Needs an independent verify.
