@@ -1,0 +1,4 @@
+f8e2c282babfaa28c9bf44c24f069dc9
+Each status can carry a longest wait, and overdue tasks are listed first
+
+A fleet's lifecycle stalls where nothing owns a transition: a task sits in review or merged with no one moving it. A named status that says how long a task may wait in it, and a read that lists tasks past it, shows where work is stuck and who should move it.

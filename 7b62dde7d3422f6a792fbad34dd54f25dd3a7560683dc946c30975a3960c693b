@@ -1,4 +1,0 @@
-ad1e024f494a93ed313feb68d88e8cea
-A done-when item citing a pull request passes verify only once it is merged
-
-Verify checks that cited commits are on main, but a ticked item citing pr:<n> passes whether or not the pull request merged. An agent can tick on an open or closed-unmerged PR.
