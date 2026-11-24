@@ -1,0 +1,2 @@
+21136a22a398a53595badbbecd83df15
+Built and ticked; ready for an independent verify. Read internal/view/audit.go, internal/kernel/reopen.go, the reopen case in applyDone (done.go), proofSince in gate.Verify, and the audit and reopen verbs in cmd/tafereel/main.go. Run go test ./internal/gate -run Reopen. Not done yet: reopen is CLI only, not an MCP tool, and a planner must queue the reopened task again. In this workspace review@justin draws nothing, because it verified most Done tasks and dev@justin held them all, so only desk@justin is independent.
