@@ -1,2 +1,0 @@
-692ed295bebb80d29b7d4b4b6ae8c43b
-derive.StrandedBranches lists origin branches whose commits beyond origin/HEAD cite a task, with no open pull request and no commit for the age limit, as gaps branch-stranded:<branch>. `tafereel derive -adapter branch-stranded -gh o/r -code <checkout>` runs it. Filing once comes from kernel.Derive's hashed ids and its existing tests. TestAStrandedBranchCitingATaskIsAGap passes, 4 mutants killed, and two redundant name checks were deleted. make check green.
