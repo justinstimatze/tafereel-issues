@@ -1,0 +1,2 @@
+5355a22f85668689208460aa521d0acb
+ClaimNext skips a ready task in Merged or Verify for any agent in its lease history, with independent verification on or off. It still offers that task to others, and its not-ready message counts what it skipped. A claim by name still works. TestNextNeverOffersAnAgentTheCheckOfWorkItHeld kills all 6 mutants. make check is green.

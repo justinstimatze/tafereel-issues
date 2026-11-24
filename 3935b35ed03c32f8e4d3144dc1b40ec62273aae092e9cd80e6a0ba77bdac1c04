@@ -1,2 +1,0 @@
-4bc58762337a80e10c3a44a05aa7b762
-- [ ] next skips a ready task whose status is Merged or Verify (work waiting to be checked) for any agent that ever held it, whatever the independent-verification setting, still offers it to others, and says how many it skipped, tested
