@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"next-skips-former-holder-for-verify","fence":1,"ref":"commit:51bc4c5cd20966da9f15124136f7f7ce95c66875","texts":{"text":"9ae38b73c517038193c5f5fbb589e37e203446bdc7b1540d6332ea652ead9369"}}
+{"v":1,"kind":"patch","task":"next-skips-former-holder-for-verify","section":"done-when","base":"6a44f0702009fd6b4c79e4886107c9b168da5205","fence":1,"texts":{"text":"3d66908a33b5db5130daf96a8ccd94af7f0eb543465ce1a7481146142568ec44"}}
