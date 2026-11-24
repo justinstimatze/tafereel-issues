@@ -1,2 +1,0 @@
-93705f27fc17d37d5ee398c955bc589c
-TestVerifyRefusesADoneWhenCitingAnUnmergedPullRequest: unmerged pr:12 refused by name (merged pr:13 not named), passes once merged, unreadable pr:99 passes with "merge check unavailable" note. Mutants (refusal removed, unreadable counted unmerged, note dropped) all fail it. make check green. The real gh path (forgePRMerged) is not exercised by a test: this repo has no pull requests to read.

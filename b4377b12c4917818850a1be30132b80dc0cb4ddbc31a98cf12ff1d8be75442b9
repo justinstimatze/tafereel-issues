@@ -1,0 +1,2 @@
+d03aeeaf4208696e041d6c2b8734cf81
+- [x] verify refuses a ticked item citing an unmerged pull request, names it, and says unavailable (passing) when the forge cannot be read, tested · commit:4be3f0ccfbe1896e7a0dc6fdc22328ce2844699b
