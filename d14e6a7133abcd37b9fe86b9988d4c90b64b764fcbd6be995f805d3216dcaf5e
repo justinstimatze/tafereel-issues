@@ -1,0 +1,2 @@
+08fef4aab6f96f52de407920649615c8
+TestADoneWhenCitingAMissingPathOrUnfiledTaskIsRefused in internal/gate/cite_test.go: patch and verify refuse a missing path, an unfiled task and a path pinned to an unknown commit, each named; a :line suffix and a path@<sha> to a since-deleted file pass; no checkout passes with a note. Ten mutants killed. make check green. First commit 062e3cd, the @<sha> form fixed in d9f8488.
