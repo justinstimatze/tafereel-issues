@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"ready-ack-sticks","section":"done-when","base":"5e3d32deb4e72a2aab01962866e284e1055fc6e2","fence":1,"texts":{"text":"cfd7e9841c82ebf6b172cd3e250e75d56fce666f9c2ab2292694b8f67ecdf9b7"}}
+{"v":1,"kind":"status","task":"ready-ack-sticks","fence":1,"status":"Backlog"}
