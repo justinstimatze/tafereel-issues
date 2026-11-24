@@ -1,0 +1,2 @@
+850a537e36297a96365d17b7b8f2cece
+Independent check: the done-when holds. cite.go, the patch and verify hooks in gate.go and cite_test.go match it, `go test ./internal/gate -run TestADoneWhenCiting -count=1` passes, and 062e3cd and d9f8488 are on origin/main. tafereel_verify was refused because this verifier session is signing as dev@justin, who held the task, so independent verification fails. Not verified. Re-run verify from a session signed as a different member.
