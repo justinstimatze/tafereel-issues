@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stranded-branch-gap","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"stranded-branch-gap","fence":1,"ref":"commit:a448937624458fede5c844b3245c3438d1944756","texts":{"text":"51e10c1d9f681da9cb5030cdb5bfaf3b29b67dab81092a723ebc128f566fd355"}}
