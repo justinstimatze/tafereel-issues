@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"flush-test-cleanup-race","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"flush-test-cleanup-race","fence":1,"ref":"commit:0b48980e889845165d9f117a0663b53b6bf9b58c","texts":{"text":"10a517cbe5fa1a33132683a333ccb6365c2af0a90341a747674546bb105491c0"}}
