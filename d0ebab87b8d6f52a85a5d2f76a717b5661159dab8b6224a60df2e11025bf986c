@@ -1,0 +1,2 @@
+c3fe31a7f4d0fb9accddc7acfb842d83
+- [ ] The filer of an unclaimed task may close it, and no other worker may, tested
