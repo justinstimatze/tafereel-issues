@@ -1,4 +1,0 @@
-6285a05e1e5635be0541b14b85bb670f
-The MCP server says when the binary on disk is newer than itself
-
-A long-lived agent session keeps the server it started with. A rebuild replaces the binary on disk, but every session already running keeps the old checks: a done-when line the new build refuses at write was accepted, then refused at verify. Nothing tells the agent its server is behind.

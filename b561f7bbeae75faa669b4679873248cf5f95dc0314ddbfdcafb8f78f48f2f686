@@ -1,2 +1,0 @@
-79787b7c4e9e544b09f7f349ba529165
-- [ ] When the executable on disk changes after the server started, the next tool result names it and says a restart picks it up, tested
