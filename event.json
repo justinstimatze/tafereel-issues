@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"linear-autolink-not-imported","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"linear-autolink-not-imported","section":"done-when","base":"62238b2e169001268c11ed21580385ecabb05119","fence":1,"texts":{"text":"4b60fc4038774f61b94e9818d987ef734fad06a58ae1c30cd1064f6d85457fbb"}}
