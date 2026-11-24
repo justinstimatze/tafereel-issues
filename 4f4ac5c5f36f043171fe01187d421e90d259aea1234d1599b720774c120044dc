@@ -1,0 +1,4 @@
+c7e56eff2e328e664baa450eed99b513
+Typed citations in a done-when are looked up, not only parsed
+
+A done-when item's path: or task: citation is checked for its form only. A path that does not exist in the code checkout, or a task id nobody filed, passes. The gate should look up typed citations on patch and verify and refuse every one that does not resolve, and say unavailable when there is no checkout. Free text is never searched for things that look like ids.

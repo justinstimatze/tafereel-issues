@@ -1,0 +1,2 @@
+f784a896d4243f7a95e19fc2e6e07d6d
+- [ ] a done-when citing a missing path or an unfiled task is refused on patch and verify with every bad citation named, and passes with an unavailable note when there is no code checkout, tested

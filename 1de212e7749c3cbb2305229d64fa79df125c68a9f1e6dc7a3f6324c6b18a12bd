@@ -1,4 +1,0 @@
-90f2ddf6d20e59ee0080565f9504a64a
-The import does not write Linear's autolinks back into sections
-
-Linear rewrites a bare file name with a domain-like suffix (for example deploy.sh) into a markdown link to http://deploy.sh, and the import then patched that link into a task's done-when. The import should strip links whose text equals their bare URL host, so a round trip leaves the section as tafereel wrote it.

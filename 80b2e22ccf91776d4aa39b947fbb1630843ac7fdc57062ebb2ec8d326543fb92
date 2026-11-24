@@ -1,2 +1,0 @@
-511ba72a2eb7e7758d59448dad9432a7
-- [ ] importing an issue whose description holds a Linear autolink of a file name leaves the section's text unchanged, tested
