@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"not-ready-names-both-causes","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"not-ready-names-both-causes","fence":1,"ref":"commit:ecb9e7707be5fb2a6ae2e0f20ee7d33473185751","texts":{"text":"256bb8e0d040a87a0c34c72407779777ba539a8e400c81867c77cd536264ff2b"}}
