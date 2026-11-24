@@ -1,0 +1,2 @@
+2cbc538c2113319edcc130783731fed2
+go test ./internal/view/ -run TestAnImportedTasksBriefShowsWhenTheImportLastWroteToIt: ok; 9 of 9 hand mutants killed (owner guard, newer-only comparison, each of the four sources, nil-source guard, the brief's call). make check green.
