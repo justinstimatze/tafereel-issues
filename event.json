@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"idle-while-ready","section":"done-when","base":"7a23f19d3d3b8ed3c8106257855709c7b917ce3b","fence":1,"texts":{"text":"3f4e89e6bcf26e9dfcef385094ec3e0ac2ceeecdec400805ad19aff3441ca66f"}}
+{"v":1,"kind":"status","task":"idle-while-ready","fence":1,"status":"Backlog"}
