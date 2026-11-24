@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"filer-closes-own-filing","section":"done-when","base":"df2901d072bdd87cdc8d69fe76d40634ca82b40e","fence":1,"texts":{"text":"db02d593d4953d841ee9c0ac54c71044af5446f096ffa9d04aef45e5e90e116a"}}
+{"v":1,"kind":"status","task":"filer-closes-own-filing","fence":1,"status":"Backlog"}
