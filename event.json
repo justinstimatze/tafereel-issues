@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stats-per-agent","section":"done-when","base":"3e8e8848d76695ec1cc17e7d36e5e4eef4032cc6","fence":1,"texts":{"text":"6d23f5d4475d58f659ebf1cd8274bff84e208b158c9c0c0305b48abd1b2575aa"}}
+{"v":1,"kind":"status","task":"stats-per-agent","fence":1,"status":"Backlog"}
