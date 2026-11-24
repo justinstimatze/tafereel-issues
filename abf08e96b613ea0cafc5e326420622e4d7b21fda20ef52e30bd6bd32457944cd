@@ -1,0 +1,2 @@
+40bf921740e2c2d3eab5623bad406a92
+- [x] An imported task's brief shows the time the import last wrote to it, tested (commit:d48e14a874b78df4120236b0e517e886c57fdcd4 · path:internal/view/imported_test.go@d48e14a874b78df4120236b0e517e886c57fdcd4). Reworded from "last import that read its issue": a pass that finds an issue unchanged writes no event, and the per-clone cursor is invisible to agents' clones, so the last write is what the store can show; it is a floor on freshness.
