@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"not-before","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"not-before","fence":1,"ref":"commit:f388605b68229c562634da3f8b20c4bf9deab8c0","texts":{"text":"68c6502dcd14a3f2fe0c71f37e80d089bcd73c8d1444bd3cab2631dc820b7037"}}
