@@ -1,0 +1,2 @@
+ce6f85281c256a39786f3d5e6901c0bb
+- [ ] go test ./internal/gate leaves no file in the source tree, tested

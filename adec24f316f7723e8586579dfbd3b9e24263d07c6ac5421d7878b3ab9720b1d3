@@ -1,4 +1,0 @@
-22a000db6ef8924ef44c927a1c002ddc
-A task can wait for a date before next offers it
-
-A task that cannot start until a date (a weekly count after its first week) is offered by next anyway, so each agent claims it, finds it cannot start, and releases it.
