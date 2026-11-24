@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"not-ready-names-both-causes","fence":1,"ref":"commit:ecb9e7707be5fb2a6ae2e0f20ee7d33473185751","texts":{"text":"256bb8e0d040a87a0c34c72407779777ba539a8e400c81867c77cd536264ff2b"}}
+{"v":1,"kind":"patch","task":"not-ready-names-both-causes","section":"done-when","base":"971d40b2d728e61a1aa628ae4125fef325de91b9","fence":1,"texts":{"text":"ad17b14e857e5bb87425a6ecee2853b5bab89644bf2f78e6a213c55eacf99235"}}
