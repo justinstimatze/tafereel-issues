@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"missed-skips-own-writes","section":"done-when","base":"d4e95c28365d59cacfceedbb59b3e23f05264655","fence":1,"texts":{"text":"c03f8cfce767679fbdc43ada876430e1abce6866c2204a262bd2e0d60668623b"}}
+{"v":1,"kind":"file","task":"not-before","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e93979aa25667e594e807f7316158ddc4af2f30d806016f036b063df10603c81","sections.spec":"adec24f316f7723e8586579dfbd3b9e24263d07c6ac5421d7878b3ab9720b1d3"}}
