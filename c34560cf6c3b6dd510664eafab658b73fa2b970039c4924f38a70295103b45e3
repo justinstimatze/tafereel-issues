@@ -1,2 +1,0 @@
-0a4d152ea062db04096b762a9cb29916
-Done-when ticked with its commit; for the independent verifier. Check: go test ./internal/gate -run UnmergedPull; read Gate.unmergedPRs and forgePRMerged in internal/gate/gate.go. The gh path is untested here (no PRs in this repo); judge whether a real pr view against any public merged PR behaves (one gh call only).

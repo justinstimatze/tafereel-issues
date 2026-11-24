@@ -1,0 +1,2 @@
+9214158eeea3c5d69db1bcd3c86a01d5
+Gate.Landed moves a task to Merged once every commit its evidence cites since its current status is on main: at the evidence write, or on the new `tafereel landed` sweep. TestATaskMovesToMergedOnceItsCitedCommitIsOnMain covers the evidence-time move, a later merge, a task past Merged, one held by another agent, one citing no commit, a reopen, and a workflow without Merged; six guards mutation-checked. The fix for reopened tasks is in c2114e212aea12fa4d5171910be030543e1e0142.
