@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"brief-shows-last-import","fence":1,"texts":{"text":"23a84750ee7ccd1590c95145ff36d66bda1e503b2bca5250e3a67d160ae22668"}}
+{"v":1,"kind":"patch","task":"brief-shows-last-import","section":"done-when","base":"89095ed2dfb9eb2722b56a06bf19a02ecc22c453","texts":{"text":"bc13d8a7bc25c721f95e71c51d4cbbb9c8c1e8f0916df9d490fe4d847d341769"}}
