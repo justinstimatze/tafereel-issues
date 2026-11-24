@@ -1,0 +1,2 @@
+c80236c5c230270722fe712c9a9e78c2
+Repo.ReadySpans reads when each task sat ready from its lease chain; view.IdleHours subtracts each agent's held spans from the ready spans of tasks it may take, clipped to since..now; stats prints and exports idle_hours. TestReadySpansRunFromEachMarkerToTheNextMove and TestIdleHoursCountTimeWithNoLeaseWhileTakeableWorkWasReady pass, 7 mutants killed, make check green. On the pilot workspace over 7d it reports two agents idle 19.5 and 14.7 hours.
