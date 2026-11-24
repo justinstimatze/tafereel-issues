@@ -1,0 +1,2 @@
+4b0b84f871a8f720c37014d4f6cc7ef0
+- [x] verify accepts a typed citation in any ' · ' segment after the claim, with prose after the value, and the PR-merged check reads the same citation, tested · commit:06d81e2b56af31d54729e1616d41155f658d8a23
