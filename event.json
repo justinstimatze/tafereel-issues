@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"gate-tests-write-seen-into-tree","fence":1,"ref":"commit:3be1982728317055590c83c5b2fa2392a3d2a6d0","texts":{"text":"f8fb9a37c7c15ae135f798ad50cb72b454a03fe3b373e3415b3f40af1c5b3925"}}
+{"v":1,"kind":"patch","task":"gate-tests-write-seen-into-tree","section":"done-when","base":"6b0fa4058f94b53a2c0e562bb1f03c2e8409feaf","fence":1,"texts":{"text":"29a7f39857326d07bffe292534c1d79968fe9ed24219c458511738cf0691f9c4"}}
