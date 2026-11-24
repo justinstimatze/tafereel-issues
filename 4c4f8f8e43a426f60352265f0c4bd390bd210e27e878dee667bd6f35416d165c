@@ -1,4 +1,0 @@
-08f93a7c3ae16fe896f4baabc2537d29
-A done-when line's citation may sit in any segment after its claim
-
-Verify read only the first ' · ' segment, so a line written as 'claim · how it was checked · commit:abc' was refused as uncited. The pilot fleet uses that format, and six tasks whose commits were on main could not be marked Done. A citation may also carry prose after its value, as lines synced from Linear do.

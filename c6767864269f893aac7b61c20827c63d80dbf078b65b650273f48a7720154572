@@ -1,0 +1,2 @@
+24e6150326cc18f9f3f283c0dda55baf
+kernel.Citation reads the first typed segment after the claim and takes the value's first word. DoneWhenProblems and the gate's PR-merged check both use it. TestACitationMayBeAnySegmentAfterTheClaim kills 4 mutants. The fifth mutant survived because its guard was redundant, so that guard was deleted. make check is green.
