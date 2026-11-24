@@ -1,2 +1,0 @@
-15354fd2385849a35ee4ff4f96d1ba0f
-Built in commit 3e49c5d (internal/kernel/take.go: MayTake drops the delegate restriction once checking(t); ClaimNext counts the delegate as builder). Test TestACheckIsOfferedToEveryoneButTheDelegate, 3 mutants killed. Needs an independent verify.

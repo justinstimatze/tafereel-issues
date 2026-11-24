@@ -1,0 +1,2 @@
+5e7715cc3c1e8f06e1ad6638ae595177
+commit:5e2601e on main. Cause: the Linear import withdrew any queued task whose issue sat outside the Queue states whenever it read that issue, including readies a planner gave in tafereel; the bridge's own push touches issues, so the next import read them. TestAReadyGivenInTafereelOutlivesAnImportThatOnlyReadsItsIssue is red on the old rule, green now; cause named in PLAN.md M5.5.
