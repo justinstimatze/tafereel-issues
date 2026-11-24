@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"pr-citation-must-be-merged","section":"done-when","base":"f3bedbb473e86b17fc5048c333687085b9e0fa59","fence":1,"texts":{"text":"b4377b12c4917818850a1be30132b80dc0cb4ddbc31a98cf12ff1d8be75442b9"}}
+{"v":1,"kind":"status","task":"pr-citation-must-be-merged","fence":1,"status":"Backlog"}
