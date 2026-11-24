@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"merged-when-commit-lands","section":"done-when","base":"0ce998143154d5d0f8ea3285b06a3a354bea1a42","fence":1,"texts":{"text":"5a0323469e318002ed9eadc81c5d38e08d461a842ca06ea61d6a39297dcb1ae8"}}
+{"v":1,"kind":"status","task":"merged-when-commit-lands","fence":1,"status":"Backlog"}
