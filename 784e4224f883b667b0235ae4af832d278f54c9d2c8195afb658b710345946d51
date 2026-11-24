@@ -1,2 +1,0 @@
-dde8cf8367c330e16a8a53f5ce1c2e47
-Built and ticked; ready for an independent verify. Read darkUnlit and its call in Verify in internal/gate/gate.go; run go test ./internal/gate -run TestADarkTaskIsNotDoneUntilEvidenceShowsTheFlagOn. Reading of the done-when: "leaves dark" is enforced at Done, the only exit that counts as shipped; a task may still move back from Dark to an earlier status, since that ships nothing. The ref is not checked to be about the flag: a verifier reads its text.
