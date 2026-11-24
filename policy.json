@@ -1,0 +1,1 @@
+{"v":1,"people":{"justin":"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFOrVZ5bV4/L4q558kbbOHb53xP9C44vRTHlBsdjlrKl"},"agents":{"dev@justin":{"key":"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG7PXYdcqSRIr++AxZ0t8Ielj+evbSoQOYgQXZCBaOr2","roles":["planner","worker","verifier"]}}}
