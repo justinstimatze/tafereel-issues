@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"done-audit-sample","fence":1,"ref":"commit:dd5e1fc1375bb867d456bde00fa073259be8283b","texts":{"text":"d6bfb075699a29e2ef43489a75f429d7718b77130d12e05262c8fd1a21518c86"}}
+{"v":1,"kind":"patch","task":"done-audit-sample","section":"done-when","base":"8cfe2cfae4ae7b8f46a19b710cf131e6b17d8ede","fence":1,"texts":{"text":"9b020a7237ca509fa3dac75b7a7ba15fe02441deb8b60596b779f3452b58e022"}}
