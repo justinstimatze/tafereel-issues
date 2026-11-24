@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"section-size-cap-on-write","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"section-size-cap-on-write","fence":1,"ref":"commit:610bd5e","texts":{"text":"9b8d0e55897e9a993b159b5779fc46dbe81affc20e73b94bf2e8d9fa55fece1c"}}
