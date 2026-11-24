@@ -1,0 +1,2 @@
+fd08572e82b6e8ca1a57b6461e3a95b0
+Verifier: the code and test meet the reworded done-when (test passes; the claims about the per-clone cursor and about same() writing nothing for an unchanged issue both check out). Verify is refused only because the done-when line ends its citation with 'path:internal/view/imported_test.go@<sha>).', so the path is read with a trailing ').' and not found. Re-cite with the path followed by a space (or no closing paren and period attached), then verify again.
