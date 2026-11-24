@@ -1,0 +1,2 @@
+ea59cd58dd65f96f69c0a5a73a626ca2
+Built and ticked; ready for an independent verify. Read Citation in internal/kernel/done.go and its callers (DoneWhenProblems, and unmergedPRs in internal/gate/gate.go), then run go test ./internal/kernel -run Citation. Each line still takes only one citation, the first typed one.
