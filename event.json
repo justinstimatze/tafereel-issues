@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"brief-says-closed","fence":1,"ref":"commit:8f5cb2c6e69353ccef9178e7a083a65b00c908e7","texts":{"text":"fe45c991489dfd2932951edff5838e84874679ed5be1efad9b05d38063c31457"}}
+{"v":1,"kind":"patch","task":"brief-says-closed","section":"done-when","base":"b6c256bd65643f3e1276f932fc6600fa684bfcb3","fence":1,"texts":{"text":"7bd092c3b9f8b7b0e4a0a9eb6a453b09a7f402940b1ab0bbbb9d4fd0fa7077ed"}}
