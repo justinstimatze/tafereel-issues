@@ -1,2 +1,0 @@
-656c643516db03536633690de1548704
-Done-when ticked with its commit; left for an independent verifier rather than self-verified. Check: rm -rf internal/gate/seen; go test ./internal/gate -count=1; then confirm internal/gate/seen does not exist, and that main_test.go's guard fails the run if the chdir is removed.
