@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"empty-pulse-says-so","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"empty-pulse-says-so","fence":1,"ref":"commit:01135eb3a7b163a16883571d7a81ef9cf1c121e7","texts":{"text":"c51a7c4e5372d5ada3f8a057b41d56da0df3ff266ff96969e92d83c9ddf5bebd"}}
