@@ -1,0 +1,2 @@
+ba9ed12f10623752db86a86a099b92cc
+Done-when ticked with its commit; for the independent verifier. Check: go test ./internal/gate -run ObjectiveByIdOrTitle and ./internal/mcpserver -run FilingThatNamesMissing; read kernel.ObjectiveRef for whole-word matching and the gate rewrite in Append.
