@@ -1,4 +1,0 @@
-fe04719104d57de96a8010a1f142b997
-A random sample of Done tasks is re-checked, and a failure reopens the task
-
-Verifiers that pass everything look the same as good ones. A small random sample of each week's Done tasks, re-checked by a verifier that never touched them, measures the verify step itself; a failed re-check reopens the task and counts against the verifier.
