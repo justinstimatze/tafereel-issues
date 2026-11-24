@@ -1,0 +1,2 @@
+9ff5fa860bf81b881410b568a794879f
+- [x] When the executable on disk changes after the server started, the next tool result names it and says a restart picks it up, tested · path:internal/mcpserver/rebuilt_test.go@f34cf8fff6e88fbadc68530a26b3e8ebf90642fc

@@ -1,2 +1,0 @@
-f4aaf4f50c9e28faa306e868a0c67360
-go test ./internal/mcpserver/ -run TestAServerWhoseBinaryIsRebuiltSaysSoOnEveryResult: ok; 5 of 5 hand mutants killed (size compare, time compare, start stat, middleware append, clear on missing-at-start); a redundant nil guard was deleted, not tested. make check green.
