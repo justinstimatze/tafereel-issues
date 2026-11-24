@@ -1,0 +1,2 @@
+6c36a4913372173682accd9b08cbc57f
+- [x] A task marked dark is not counted as Done by stats or export and leaves dark only with evidence that the flag is on, tested · commit:c9bccabedbbd2223b512a0fd55250349befab60f

@@ -1,2 +1,0 @@
-a59facd911a286a664a3d30df0630c9e
-Gate.Verify refuses a task whose status is Dark until evidence carrying a ref is recorded at or after it went dark (darkUnlit in internal/gate/gate.go). Since Done comes only through verify, stats and export never count a dark task. TestADarkTaskIsNotDoneUntilEvidenceShowsTheFlagOn passes; 3 mutants killed, and a dead stage check was deleted. make check green.
