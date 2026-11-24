@@ -1,0 +1,2 @@
+41948562336ab771fb995261b50aba19
+same() in internal/linear/plan.go now compares through unmark(). The fake Linear in the tests makes the real rewrites, and TestAnAgentsSectionEditReachesTheDescriptionAndNothingElse reads them back with no patch and no contest. TestLinearsMarkdownRewritesAreNoEdit covers that a real link or a real edit still counts. 5 mutants killed. make check is green. On the pilot's 5 open contests, the rule finds 1 that differs only by these rewrites; the other 4 are real edits.
