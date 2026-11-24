@@ -1,0 +1,4 @@
+39d5ab0ac209ac9e253deb2ef44ddcf5
+A ready that returns ok is on the queue for the next reader
+
+On the pilot fleet, a refine ready returned ok twice, and minutes later a claim or prioritize was refused as not ready; a second ready took. Find whether the ready ref was never pushed, was overwritten by a sync, or was read from a stale clone, and fix the cause.
