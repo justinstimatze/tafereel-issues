@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"empty-pulse-says-so","section":"done-when","base":"1330650bee04225f39ab6bc8f91f24cdfe1bdc13","fence":1,"texts":{"text":"352d6b86bf4631a3b093bf94eac51033811f182a551943f2496da5bf45524f6b"}}
+{"v":1,"kind":"status","task":"gate-tests-write-seen-into-tree","fence":1,"status":"In Progress"}
