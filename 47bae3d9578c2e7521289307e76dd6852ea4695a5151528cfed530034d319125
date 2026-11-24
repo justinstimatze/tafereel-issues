@@ -1,0 +1,4 @@
+6ec72bcfc7d73a99f920c8c511fb45dc
+In Merged or Verify, a task's delegate counts as its builder, not its only taker
+
+A delegate marks who does a task's work. Once the task is waiting to be checked, that agent is the builder: next offered the pilot fleet's 252 ready Merged tasks only to their own delegates, which checks nothing, and 19 whose delegate had also held the lease to nobody at all. In a checking status, next should skip the task for its delegate as for a former holder, and the delegation should no longer keep other agents out; an assignee and the hands-off label still apply.
