@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"flush-test-cleanup-race","fence":1,"ref":"commit:0b48980e889845165d9f117a0663b53b6bf9b58c","texts":{"text":"10a517cbe5fa1a33132683a333ccb6365c2af0a90341a747674546bb105491c0"}}
+{"v":1,"kind":"patch","task":"flush-test-cleanup-race","section":"done-when","base":"8cd53e4bd1f50d01d0484ca503c78a80acccb267","fence":1,"texts":{"text":"ca6e4646deb90e6fc644ec6655d241728b6446b844cc13159a07461c09179e00"}}
