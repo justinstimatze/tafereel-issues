@@ -1,2 +1,0 @@
-41a1ed461b4a8ff9e44fa85311a1093c
-- [x] tafereel stats -agent <id> prints that agent's counts only, tested · commit:0ee99e7 · path:internal/view/stats_test.go@0ee99e7

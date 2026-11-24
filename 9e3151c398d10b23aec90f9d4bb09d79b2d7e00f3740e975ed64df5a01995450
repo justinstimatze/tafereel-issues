@@ -1,0 +1,2 @@
+e30d8b6952db7885ba44ad92a97a8fcf
+Built and on main (commit 0ee99e7): stats -agent <id> filters every count to that agent; Done is credited to the task's latest lease holder. Ready for an independent verify.
