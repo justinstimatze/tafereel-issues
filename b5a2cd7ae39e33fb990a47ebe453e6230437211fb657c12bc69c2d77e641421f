@@ -1,0 +1,4 @@
+ac6ed24df6575fa747164a7be766b924
+The M0 GitHub half is measured on this workspace
+
+Ref counts and push rates on tafereel-issues, committed to the pressure-test doc; plus whether a refs/tafereel push triggers a workflow, whether GitHub shows a commit reachable only from those refs, and whether it marks the SSH signature Verified (PLAN.md M0, M6, M8).
