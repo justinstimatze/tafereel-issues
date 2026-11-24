@@ -1,0 +1,2 @@
+1e40ec49932e3562b16d62d33a96deea
+- [ ] a worker that files a task with a done-when can claim it without a planner, and a filing without one still needs a planner, tested

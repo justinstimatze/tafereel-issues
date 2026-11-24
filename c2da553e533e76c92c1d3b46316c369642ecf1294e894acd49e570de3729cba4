@@ -1,0 +1,4 @@
+fa968eef1c8ed0dfdd790ca67b807c5c
+A worker that files a task with a done-when can queue and claim it itself
+
+On the pilot fleet, a worker that finds work and files it waits for a planner to ready it before it can claim it or record evidence. Twice in one day a planner had to ready a worker's own filing. Either a filing with a done-when lands ready at a low priority, or the filer may claim its own unqueued filing.

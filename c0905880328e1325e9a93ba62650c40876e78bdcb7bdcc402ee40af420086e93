@@ -1,2 +1,0 @@
-70dd25a3b28e2ccd9f59cf4c0cce88f2
-- [ ] with independent verification on, next skips a ready task in a verify stage for any agent that ever held it, and still offers it to others, tested
