@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"mcp-says-when-stale","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b561f7bbeae75faa669b4679873248cf5f95dc0314ddbfdcafb8f78f48f2f686","sections.spec":"05d7ce159c1e9626d0f9e67ff54bbf05fc45fa36f91494e8b42bc99a90bfd509"}}
+{"v":1,"kind":"status","task":"mcp-says-when-stale","fence":1,"status":"In Progress"}
