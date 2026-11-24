@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-skips-former-holder-for-verify","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"next-skips-former-holder-for-verify","section":"done-when","base":"06bedc379b15de2d511884fa5e4e5c5d08246cac","fence":1,"texts":{"text":"3935b35ed03c32f8e4d3144dc1b40ec62273aae092e9cd80e6a0ba77bdac1c04"}}
