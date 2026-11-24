@@ -1,0 +1,2 @@
+0343c58b7c66b7d71e67ebf97eafbc87
+Built and on main (commit 610bd5e): the gate refuses a section over 2,025 bytes or a new done-when line over 60 words, naming each overlong part; the import's batch is uncapped. Ready for an independent verify.
