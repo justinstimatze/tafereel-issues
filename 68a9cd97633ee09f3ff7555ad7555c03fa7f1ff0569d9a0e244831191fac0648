@@ -1,4 +1,0 @@
-151d859a5e2c2f0508903eedd5c87dcf
-Subagents of one session can each hold a lease
-
-Today a session and its subagents share one agent id, so only one lease at a time.

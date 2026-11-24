@@ -1,0 +1,4 @@
+8d868a608f060db99418a01d05f6798e
+Clone-free access for agents with no checkout
+
+REST for reads and lanes, GraphQL updateRefs for transitions (docs/bench-2026-11-21.md). PLAN.md M9.
