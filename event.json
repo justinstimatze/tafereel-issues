@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"flush-test-cleanup-race","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1567f77561bb81e4da025e946fee29daca7aa2aed8aac98ee5e558c2202535f5","sections.spec":"d54c0d8a8e79575ca872b85eb74274dbd1f8b002cd4453c6ef5bcc8239909713"}}
+{"v":1,"kind":"status","task":"flush-test-cleanup-race","fence":1,"status":"In Progress"}
