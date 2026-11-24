@@ -1,4 +1,0 @@
-3132138324f93f9ba4df4122e32453da
-An overlong section is refused when it is written, not cut when it is read
-
-The brief cuts what does not fit and names it under omitted, so an agent that wrote too much finds out only when a reader misses it. The gate should refuse a section over a set size and a done-when line over a set word count, naming each.
