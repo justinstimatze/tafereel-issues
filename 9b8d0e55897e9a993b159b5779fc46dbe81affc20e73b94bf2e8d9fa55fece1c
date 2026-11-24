@@ -1,0 +1,2 @@
+922be7fd8f785e3ece458aa1e3f47864
+gate refuses a section over 2,025 bytes or a done-when line over 60 words, naming each; TestAnOverlongSectionOrDoneWhenLineIsRefusedWhenWritten, 13 mutants killed; make check green
