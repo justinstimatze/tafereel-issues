@@ -1,2 +1,0 @@
-d4afed0b7cffafffe5f5dd277fa48e86
-StatusDef.wait_hours (else the shortest exit sla_hours) sets how long a task may sit in a status. kernel.Overdue computes how far past it a task is; Backlog lists overdue first, most overdue first, with "overdue=Nh in <status>"; the export carries overdue_hours. TestATaskPastItsStatussWaitLimitIsListedOverdueFirst and the negative-limit row in TestAMachineWithABadExitIsRefused pass; 6 guards mutation-checked, and a redundant export guard was deleted. make check green.
