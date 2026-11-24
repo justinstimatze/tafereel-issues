@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"checking-skips-delegate","section":"done-when","base":"f412e84759f57be17f1070a7b709f343cde38d89","fence":1,"texts":{"text":"12bfd02cd6dc31a51016293dc71c4421c89538baaeff038e52a8e15e9562fceb"}}
+{"v":1,"kind":"status","task":"checking-skips-delegate","fence":1,"status":"Backlog"}
