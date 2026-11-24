@@ -1,0 +1,2 @@
+d76b3da7129c0a8b2644a91c3999b5b9
+Built and ticked; ready for an independent verify. Read ReadySpans in internal/kernel/lease.go and IdleHours, merge and subtract in internal/view/stats.go; run the two tests named in the evidence. Limits: only agents that have held a lease appear (one that never claimed is not counted), and "may take" uses today's assignee and delegate.
