@@ -1,0 +1,2 @@
+56ee87233cb063e3295191229f6da39b
+go test ./internal/view -run Closed: TestAClosedTasksBriefFirstLineNamesTheCloseItsOutcomeAndWhoClosedIt passes; with the close block disabled it fails (mutation-checked). make check green.
