@@ -1,0 +1,2 @@
+e7030fca6b4fec6529ac1e8147eba07a
+kernel.Citation already reads every " · " segment after the claim. TestVerifyRefusesADoneWhenCitingAnUnmergedPullRequest covers a citation in a later segment with prose after it.
