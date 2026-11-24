@@ -1,2 +1,0 @@
-4dd2f6942fec166a9104c95f3a474a00
-Fixed in commit 5e2601e: internal/linear/apply.go queue() withdraws only a ready marker the importer signed (kernel.Repo.QueuedBy reads marker authors). Cause and a limit (a ready put back by a worker's release is no longer withdrawn from Linear) are in PLAN.md M5.5. Needs an independent verify.

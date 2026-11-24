@@ -1,0 +1,2 @@
+ac2cd96a2041dd4ac473092d92803839
+commit:792c90b on main. TestAWorkerClaimsItsOwnFilingWithoutAPlanner passes under make check; 5 mutants killed (filer check, done-when check, never-queued check, worker role, the own-filing path).
