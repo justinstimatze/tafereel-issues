@@ -1,0 +1,2 @@
+4b7ec92fbae07ea080f7bfd2f6a5bba3
+Built and ticked; ready for an independent verify. Read StrandedBranches in internal/derive/derive.go and the derive case in cmd/tafereel/main.go; run go test ./internal/derive. "Files it once" rests on kernel.Derive's hashed ids (its own tests); the new test checks that the source is the branch name. Not run against a live repo yet, and nothing schedules it: a bridge or cron must call derive -adapter branch-stranded.
