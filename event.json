@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"checking-skips-delegate","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"checking-skips-delegate","fence":1,"texts":{"text":"8d5efcc6ce79c58a0c1be9d486bf10da13ac4ff6ab9cd575774e8269fcc9d9bb"}}
