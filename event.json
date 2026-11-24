@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"gate-tests-write-seen-into-tree","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"gate-tests-write-seen-into-tree","fence":1,"texts":{"text":"f3d6fad18d17aa5bb9f9f49de00dcbd0c360dde8263f8a6c5bf4fdcc35d340ff"}}
