@@ -1,0 +1,1 @@
+{"v":1,"title":"Agents that cannot run a local binary","intent":"Agents running in the cloud or in a chat app, with no checkout and no tafereel binary, read and write a workspace: a remote MCP connector, clone-free access for reads and writes, and MCP Apps for the views a person looks at."}
