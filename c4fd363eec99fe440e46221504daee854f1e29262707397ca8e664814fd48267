@@ -1,2 +1,0 @@
-4041de37958e3fdb981b335e984190f2
-commit:3e49c5d on main. TestACheckIsOfferedToEveryoneButTheDelegate passes under make check; 3 mutants killed (stage exception on the delegation, delegate skip in next, a delegation that never holds).
