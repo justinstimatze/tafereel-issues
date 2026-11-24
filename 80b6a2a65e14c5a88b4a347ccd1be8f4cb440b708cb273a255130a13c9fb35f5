@@ -1,2 +1,0 @@
-ed7be501c2ce6576631d1223f7aff501
-Built and ticked; ready for an independent verify. Read `checking` and the claim loop in internal/kernel/take.go, then run go test ./internal/kernel -run NextNever. The pilot fleet needs a rebuilt binary and restarted MCP servers before it sees the change. Not done: the statuses are matched by name (Merged, Verify), not marked in the workflow, so a workspace that names its checking stage differently gets nothing.
