@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"done-when-citations-resolve","fence":1,"ref":"commit:d9f8488","texts":{"text":"d14e6a7133abcd37b9fe86b9988d4c90b64b764fcbd6be995f805d3216dcaf5e"}}
+{"v":1,"kind":"patch","task":"done-when-citations-resolve","section":"done-when","base":"ca7739f21b71f8b95ec072c26eb9667349f64a13","fence":1,"texts":{"text":"3dbdc5f6699e5dd0769dae013966f2c88c88327095ff0f9c21d6aa61a0846d7d"}}
