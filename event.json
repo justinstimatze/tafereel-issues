@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stats-per-agent","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"stats-per-agent","fence":1,"ref":"commit:0ee99e7","texts":{"text":"7e2c23fe186f77442be623caba5015d434e151a1d01ebc95a1b133dfbfe11adc"}}
