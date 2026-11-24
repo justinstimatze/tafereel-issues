@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"done-audit-sample","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"798e021ac4c921fc6916a5495e8ab586521bff0cb8317cafce7b5a9d851c807e","sections.spec":"8fe4cb240093fd1236b03d5a12b873de6dd976fc81b6d965f097494bd603d2ca"}}
+{"v":1,"kind":"status","task":"pr-citation-must-be-merged","fence":1,"status":"In Progress"}
