@@ -1,0 +1,2 @@
+30836a04a43a710644cf6a84da4fa0f1
+- [x] importing an issue whose description differs from an agent's pushed section only by Linear's rewrites (a file name made a link to itself, escaped punctuation, bold) writes no patch and opens no contest, while a real link or edit still counts, tested · commit:0d1bba7ea272d06465dd5d44e2dba869c0addd8f
