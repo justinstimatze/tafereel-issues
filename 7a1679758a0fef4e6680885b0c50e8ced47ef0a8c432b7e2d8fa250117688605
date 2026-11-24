@@ -1,0 +1,2 @@
+9f55f1c2977c3fae716e19ab851394ac
+TestTheFilerClosesItsOwnUnclaimedFilingAndNoOtherWorkerMay in internal/kernel/derive_test.go: the filer closes its unclaimed filing and the fold keeps it; another worker is refused ErrRole; the filer is refused while another worker holds a live lease and allowed once it expires. Five mutants killed. make check green.
