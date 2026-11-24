@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"mcp-says-when-stale","fence":1,"ref":"commit:f34cf8fff6e88fbadc68530a26b3e8ebf90642fc","texts":{"text":"23abedc0626fac4e716cab25d19d0738d7db14b12f69dc3e9300bd2b5ef05e70"}}
+{"v":1,"kind":"patch","task":"mcp-says-when-stale","section":"done-when","base":"fd33ff265f6e7ed2f698d04b5eb7392809af3330","fence":1,"texts":{"text":"b74e17296a2b193fa3bab434f536129db853ec67b23d04ee24e8cef7e8fbb193"}}
