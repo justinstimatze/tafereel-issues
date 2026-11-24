@@ -1,4 +1,0 @@
-27d65a711e232120beb8b54261a833cc
-A pushed branch with commits citing a task and no pull request becomes a derived gap
-
-Agents push work to a branch and stop before opening a pull request; the work is invisible to reviewers and to the tracker. derive already turns stale pull requests into tasks; a stranded branch is the same failure one step earlier.
