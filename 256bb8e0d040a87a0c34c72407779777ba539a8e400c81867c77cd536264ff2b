@@ -1,0 +1,2 @@
+eb94a6183eee7e39dc0b2f310ba9e5e9
+go test ./internal/gate -run NotReady passes: claimed-until, expired-awaiting-reap, done/closed, no done-when, not queued and not filed each get their own message, all still errors.Is ErrNotReady. Five mutants (generic message, each case removed) fail it. make check green.
