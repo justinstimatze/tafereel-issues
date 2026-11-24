@@ -1,2 +1,0 @@
-6acabd2045fc9be1d3666ee8c2658b6b
-- [x] the cause of a ready that returned ok and did not reach the next reader is named in PLAN.md, and a test reproduces it red before the fix and green after · TestAReadyGivenInTafereelOutlivesAnImportThatOnlyReadsItsIssue · commit:5e2601e
