@@ -1,2 +1,0 @@
-a3d2a21ab0ddab7230e2c175c3055f47
-- [x] in Merged or Verify, next skips a task for its delegate and offers it to other agents, a claim by id from another agent is allowed, and in other statuses a delegation still reserves the task, tested · TestACheckIsOfferedToEveryoneButTheDelegate · commit:3e49c5d
