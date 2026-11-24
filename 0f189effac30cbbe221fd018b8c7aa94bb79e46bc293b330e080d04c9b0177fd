@@ -1,4 +1,0 @@
-89c9fdb1746940c31034329fe5179cd7
-stats reports how long agents sat idle while ready work they could take existed
-
-A fleet can park its workers while the queue holds work any of them may take. The share of time each agent held no lease while such work was ready is the waste number to drive down.
