@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"done-audit-sample","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"done-audit-sample","fence":1,"ref":"commit:dd5e1fc1375bb867d456bde00fa073259be8283b","texts":{"text":"d6bfb075699a29e2ef43489a75f429d7718b77130d12e05262c8fd1a21518c86"}}
