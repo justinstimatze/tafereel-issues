@@ -1,0 +1,1 @@
+{"v":1,"title":"Hardening the git store","intent":"The store and the sync around it keep working unattended: failures alert someone, disk and ref growth stay bounded, and a bridge that stops is noticed within one cycle."}
