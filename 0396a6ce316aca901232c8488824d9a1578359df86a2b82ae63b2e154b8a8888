@@ -1,0 +1,4 @@
+5f6fd02b93d4319a757ca7d331404f71
+next never offers an agent a task it would be refused to verify
+
+On the pilot fleet, next offered an agent the verification of a task it had built. The agent could only release it untouched. Verify already refuses a former holder when independent verification is on; next should skip the same tasks for that agent.
