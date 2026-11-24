@@ -1,0 +1,1 @@
+{"v":1,"title":"Agents do better on tafereel than on Linear","intent":"Show, with numbers, that agents working in tafereel waste less than on Linear: fewer filings per shipped outcome, fewer duplicates, fewer stale claims, fewer refused verifies, fewer tool calls per task. Fix the friction agents report along the way. Measured weekly on the pilot fleet and on this workspace."}
