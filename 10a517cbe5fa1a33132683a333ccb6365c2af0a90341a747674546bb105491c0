@@ -1,0 +1,2 @@
+1f3b9510e759b0af24af029193455d4f
+The test's dir now comes from flusherDir, whose cleanup retries RemoveAll for up to 30 s until the detached flusher stops writing. `go test ./cmd/tafereel -run TestCLIWritesShareOneFlushToTheRemote -count=20` passed (62.8 s) with `go test ./internal/... -count=1` running beside it, and left no tafereel-flush-* dirs behind.
