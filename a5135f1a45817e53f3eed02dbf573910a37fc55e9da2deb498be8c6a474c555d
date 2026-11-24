@@ -1,0 +1,2 @@
+70f293da34b0bc73b9e07d86ab349fae
+Built and ticked; ready for an independent verify. Read kernel.WaitLimit/Overdue in internal/kernel/status.go and the sort in internal/view/backlog.go; run go test ./internal/view -run TestATaskPastItsStatussWaitLimitIsListedOverdueFirst. Not yet used: no workspace policy sets wait_hours, so the pilot sees no overdue marks until a person adds limits with grant -workflow.
