@@ -1,2 +1,0 @@
-0a256904a01f64a269d5941e94f1ef10
-Patch, evidence, handoff and comment were already recorded as read (TestAnAgentsOwnWritesAreNotNewsToIt). Own claim and renew were not: they now go through the gate and advance the cursor only when it was current. go test ./internal/gate -run OwnLease passes; mutants (no cursor save; no staleness guard) both fail it. make check green.
