@@ -1,0 +1,4 @@
+620d0d5833cf5bdb6079781659487139
+Prompt-cache hit rate per agent turn is measured on the dogfood run
+
+PLAN.md M2.5. Read from the per-tool call logs and the session usage, cached against fresh tokens per turn.
