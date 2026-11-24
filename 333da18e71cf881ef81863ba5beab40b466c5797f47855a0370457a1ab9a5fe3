@@ -1,0 +1,2 @@
+3356437445f243e9ee55cc6fd7b84a02
+Built and ticked; ready for an independent verify. Read same and unmark in internal/linear/plan.go, then run go test ./internal/linear -run 'SectionEdit|MarkdownRewrites'. The fix stops new contests. It does not clear contests already open: those need an agent with the judge role, and the pilot fleet has none.
