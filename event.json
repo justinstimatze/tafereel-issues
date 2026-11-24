@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"filer-closes-own-filing","fence":1,"ref":"commit:948a757","texts":{"text":"7a1679758a0fef4e6680885b0c50e8ced47ef0a8c432b7e2d8fa250117688605"}}
+{"v":1,"kind":"patch","task":"filer-closes-own-filing","section":"done-when","base":"df2901d072bdd87cdc8d69fe76d40634ca82b40e","fence":1,"texts":{"text":"db02d593d4953d841ee9c0ac54c71044af5446f096ffa9d04aef45e5e90e116a"}}
