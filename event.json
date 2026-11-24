@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"mcp-says-when-stale","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"mcp-says-when-stale","fence":1,"ref":"commit:f34cf8fff6e88fbadc68530a26b3e8ebf90642fc","texts":{"text":"23abedc0626fac4e716cab25d19d0738d7db14b12f69dc3e9300bd2b5ef05e70"}}
