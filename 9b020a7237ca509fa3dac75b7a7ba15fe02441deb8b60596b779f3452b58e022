@@ -1,0 +1,2 @@
+2da431181c7ea62d54c4015777b480b6
+- [x] tafereel can draw a reproducible random sample of Done tasks for a period, and a failed re-check reopens the task with the reason and is counted in stats, tested · commit:dd5e1fc1375bb867d456bde00fa073259be8283b
