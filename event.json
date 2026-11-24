@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"pr-citation-must-be-merged","fence":1,"ref":"commit:4be3f0ccfbe1896e7a0dc6fdc22328ce2844699b","texts":{"text":"1eec9d763c3796f07f928670316cbb9fa95255fa668ae9e769a3343b7b497c5b"}}
+{"v":1,"kind":"patch","task":"pr-citation-must-be-merged","section":"done-when","base":"f3bedbb473e86b17fc5048c333687085b9e0fa59","fence":1,"texts":{"text":"b4377b12c4917818850a1be30132b80dc0cb4ddbc31a98cf12ff1d8be75442b9"}}
