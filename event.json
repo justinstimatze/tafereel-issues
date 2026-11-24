@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"mcp-says-when-stale","section":"done-when","base":"fd33ff265f6e7ed2f698d04b5eb7392809af3330","fence":1,"texts":{"text":"b74e17296a2b193fa3bab434f536129db853ec67b23d04ee24e8cef7e8fbb193"}}
+{"v":1,"kind":"status","task":"mcp-says-when-stale","fence":1,"status":"Backlog"}
