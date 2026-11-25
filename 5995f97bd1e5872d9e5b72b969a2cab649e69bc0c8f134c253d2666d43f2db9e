@@ -1,0 +1,2 @@
+5709635462e729a38d69e17ff9701d8d
+- [x] a test where fleet A raises a tangle and releases, then fleet B pulses: both tasks carry one note naming the other side, and a reply on either task shows in the other fleet's brief · path:internal/mcpserver/tangle_test.go@a0e13ba36b0a4c3109a1c9827b3037329e22eb6c

@@ -1,2 +1,0 @@
-6f8bd235ae6210d22c206259736ce727
-go test ./internal/mcpserver -run TestATangleNotesBothTasksOnceAndARepliesReachTheOtherFleetsBrief passes: fleet a raises the tangle and releases, fleet b pulses; t1 and t2 each carry exactly one note naming the other; b's comment on t2 shows in t1's brief and a's comment on t1 in t2's. make check green. Mutation-checked three ways, each red: NoteTangles writes nothing (0 notes), no existing-note check (2 notes), brief without the thread (reply missing). Note: the claim was taken after the commit, out of order.
