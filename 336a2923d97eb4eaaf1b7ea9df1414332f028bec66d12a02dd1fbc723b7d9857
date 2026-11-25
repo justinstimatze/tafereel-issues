@@ -1,0 +1,2 @@
+7cb5f23f0d4b8c397721113d32317d86
+go test ./internal/kernel -run TestLostRaceReadsReasonsNotRefNames passes with two new rows taken from the real refusal (stale info lane beside atomic push failed = lost race; atomic push failed alone = not); make check green. Mutation: removing the "atomic push failed" case turns the first new row red.
