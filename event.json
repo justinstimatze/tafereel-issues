@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"done-waits-for-done-when-commits","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"done-waits-for-done-when-commits","fence":1,"texts":{"text":"5daf23cb35b4f5c62472e25816fc9dae2d9c455829cbeed25bbc405a528227a0"}}
