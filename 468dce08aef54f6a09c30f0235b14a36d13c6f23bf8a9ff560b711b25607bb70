@@ -1,3 +1,0 @@
-080432b3700387ee1b650796c8172420
-- [x] A runner claims, runs and releases each ready task, handing back one its command abandoned with the exit code and output tail, and stops at an empty queue or the limit; contract-named tests, mutation-checked · path:cmd/tafereel/agent_test.go@a6d5cac14186a64149126c0dd7f8b7d77f77fcc8
-- [x] it renews while the command runs, tested; PLAN M9 records it with its limits; make check green · path:PLAN.md@a6d5cac14186a64149126c0dd7f8b7d77f77fcc8
