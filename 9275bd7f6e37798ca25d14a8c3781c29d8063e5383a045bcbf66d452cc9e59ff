@@ -1,4 +1,0 @@
-2c5e78ed73995d99a8a9e6840603a749
-- [ ] A held patch that only ticks done-when lines leaves no mark; one that changes a claim marks the task with its writer; a later rewrite outside a lease clears it (a contract-named fold test, mutation-checked)
-- [ ] The brief names the rewriter while the task is not Done
-- [ ] DESIGN.md and PLAN.md say so, make check green, pushed to main

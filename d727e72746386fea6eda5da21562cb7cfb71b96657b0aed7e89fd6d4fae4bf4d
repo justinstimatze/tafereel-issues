@@ -1,0 +1,2 @@
+280f461535988a233abd197c63813989
+Kernel.Claims strips ticks and citations; the fold sets Task.ClaimsRewritten on a fenced done-when patch that changes Claims, clears it on an unfenced one; the brief names it while not Done. TestAHolderRewritingItsDoneWhenClaimsIsFlaggedButTickingIsNot and TestBriefNamesAHolderWhoRewroteTheDoneWhenClaims pass; 5 mutants (claims compare, clear, fence check, citation strip, brief line) each turn a test red. make check green; pushed to main.
