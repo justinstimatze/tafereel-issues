@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"fenced-events-shown","fence":1,"ref":"commit:f56e554d646fcb545024d93a4e6bdc1e65ece552","texts":{"text":"9a7020559937d56a31d8704fe6d26d50cd8e6991fcfe74ab5fdc6a6dcac79134"}}
+{"v":1,"kind":"patch","task":"fenced-events-shown","section":"done-when","base":"5e32537ab455f301bcbf50915f3568e176994bf0","fence":1,"texts":{"text":"9bd581334edeaed3dcb046a45108d1c0b723e3039415d8001b94a48eb793ae39"}}
