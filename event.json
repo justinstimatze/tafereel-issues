@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"a-person-adds-a-person","fence":1,"ref":"commit:06f74d37676d4178c3ecd7108e5449f33d68135b","texts":{"text":"e89d4908d83caef8a592e24d2829f6fb76bf63d42967b18c803a39f4d1195b33"}}
+{"v":1,"kind":"patch","task":"a-person-adds-a-person","section":"done-when","base":"2ba3accb308cf8735ff9f7cd64f7face31a48fbd","fence":1,"texts":{"text":"ac0606dc34caa23b467f002e3ab5fd6b32ba0a9c543a762e31330261d563d016"}}
