@@ -1,0 +1,4 @@
+327ac6fed1ac56d58da39105a1726366
+Ready and claim refusals name the real cause
+
+In the staged two-fleet trial, readying a task already ready refused with "moved since read ... brief to read it again, then retry", which loops: the real cause is that it is already ready (prioritize changes its priority). Three claims of a task another fleet had just claimed refused with "not on the ready queue; a planner readies it", because the claimer's clone was a sync behind. Say "already ready at priority N" and "claimed by X" (after a fetch, when the local view says ready).

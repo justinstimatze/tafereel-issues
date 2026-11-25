@@ -1,0 +1,2 @@
+8e2e5be03b0980ef36f7fa29da1b8bb4
+- [ ] tests show ready on a ready task refused as already ready, and a claim lost to another clone's claim refused naming the holder

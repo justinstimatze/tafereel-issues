@@ -1,2 +1,0 @@
-00640cba3c7c9ba02e1b447097fb0f8c
-- [ ] a test where two agents file the same id from two clones shows the loser a refusal or a pulse line naming the winner, and its text is not lost
