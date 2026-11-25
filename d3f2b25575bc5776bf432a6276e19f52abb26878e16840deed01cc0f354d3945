@@ -1,4 +1,0 @@
-8686028dda2b1dd5a8d6b08115873a7e
-The CLI's file names the task id it needs and prints the one it made
-
-In the staged two-fleet trial all four planner subagents first ran file without -task and got "event: task id \"\" invalid", which never says -task is required; on success file prints an event hash, not the task id, and ready prints nothing. Every verb's -h also prints all ~60 shared flags. Refuse with "file needs -task <id>", print the task id on success, and say what ready did.
