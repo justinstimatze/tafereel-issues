@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"drop-agent-run","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"drop-agent-run","fence":1,"texts":{"text":"72cb151f24a0b776a23224050851b935eb09b4c3f26aa7cd2e7cf8ef6803d8c6"}}
