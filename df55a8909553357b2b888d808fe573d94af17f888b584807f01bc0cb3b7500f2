@@ -1,0 +1,2 @@
+dbaff738a9f18370bf083bb3ca0b2ab1
+Built in commit 51966e3 (tangle.go, pulse/store wiring, -scope / scopes on claim). Verifier: read internal/kernel/tangle_test.go and internal/mcpserver/tangle_test.go, check PLAN.md M7's second box and its Limits, and confirm commit 51966e3dc9a04d3770b8ea53b4119ee92df0ad2a is on main. Known limits: fleet = name suffix after @, exact-string scope overlap, next declares no scopes, the hook raises no tangles. The two-fleet trial must give each fleet its own @ suffix or nothing will fire.
