@@ -1,0 +1,2 @@
+146fc5c6031c0afa29381e9ecf25e932
+Client now reports Linear's extensions reason (TestALinearErrorCarriesTheReasonFromItsExtensions, 3 mutants killed). The next live push printed: title must be shorter than or equal to 512 characters.
