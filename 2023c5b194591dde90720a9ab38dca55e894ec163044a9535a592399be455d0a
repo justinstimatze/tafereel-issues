@@ -1,2 +1,0 @@
-a59f62afc1e341f2c8a32610fbad4a56
-Fixed in 02bc356 at cmd/tafereel/main.go (patch case): need(ok, "-section wants name=text"), like file. Test in TestTheCLITakesAShortNameForTheTask, mutant `_ = ok` killed. Verifier: run that test and the mutant. Not done: patch still ignores -text when -section has =; it is not an error, just unused.
