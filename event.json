@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"enroll-one-secret","section":"done-when","base":"7ee845838497bd4538791cb747ce4335eb35ff44","fence":1,"texts":{"text":"46b9f3532025a51b114558905fce0191984b1e9b2caffdc973756950865a30bb"}}
+{"v":1,"kind":"status","task":"enroll-one-secret","fence":1,"status":"Backlog"}
