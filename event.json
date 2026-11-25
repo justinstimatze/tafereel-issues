@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"merged-release-stays-out","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"90a01b09e0f7f3d6a22d8f1d4dde1420681e67751b9d357241feef19a2199dbe","sections.spec":"0035a4e67f0644389bb838eea670448f3576126f1fdf017978089a52366b0752"}}
+{"v":1,"kind":"status","task":"merged-release-stays-out","fence":1,"status":"In Progress"}
