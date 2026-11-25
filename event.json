@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"claim-rewrite-mark-sticks","fence":1,"texts":{"text":"bc4ffde6a10019d6ebe9104211efcb6a88dfd2e964183e8c58f46dfc3de74465"}}
+{"v":1,"kind":"file","task":"ci-runner-first-run","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2f5d0816f8f79d5799377a653bbbd9a01b1e023c6d0e69465069a374ca14556c","sections.spec":"26b875ee617d21f2465fb40683c6fa6ce19cf8695a1488b8ad72644198151c5e"}}
