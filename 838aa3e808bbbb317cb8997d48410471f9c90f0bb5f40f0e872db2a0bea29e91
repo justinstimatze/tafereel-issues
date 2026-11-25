@@ -1,0 +1,2 @@
+08a478b41887b38f7537e6bf94fe8c9f
+Shipped in "next offers a Merged or Verify task only to a verifier" (530bcce). The verifier checks: TestNextOffersACheckOnlyToAVerifier on main, the PLAN M5 box after TestNextNeverOffersAnAgentTheCheckOfWorkItHeld, and the DESIGN "Who may take a task" paragraph. Not done: a workspace with no verifier agent sees its checks only through claim by id.

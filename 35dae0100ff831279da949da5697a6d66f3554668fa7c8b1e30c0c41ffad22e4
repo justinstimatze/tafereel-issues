@@ -1,2 +1,0 @@
-fa10a17c444295a300fab07fc6c543cd
-The done-when changed from "out of the ready queue" to "next offers it only to a verifier". Merged and Verify tasks stay ready on purpose, because next hands them to a verifier as checks. The harm was that a plain worker got them as new work. A version that kept every status past In Progress off the queue was tried and dropped: it would also have hidden Dark tasks, whose flag flip is real work, and In Review tasks that a reviewer sends back.
