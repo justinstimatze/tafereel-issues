@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"bridge-failure-alerts","fence":1,"texts":{"text":"c0af93fdc26d45b092e2117dc79d62db11be152206d9254480c4edcd8d75ab07"}}
+{"v":1,"kind":"file","task":"long-title-create","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"23f60b4b87225e2dcf2ea92bcfb14a94e10cd7d743db1a2435dd029db10647f6","sections.spec":"8dd13bb7c32491a7290c52f82d281f8e94d8aa6d3ada3009ce0f9e99c3a25c66"}}
