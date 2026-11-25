@@ -1,2 +1,0 @@
-2394696ff23b42ef848e1b5fde6a4daa
-- [x] next offers a released task in Merged or Verify only to an agent holding the verifier role, never to a plain worker, while Dark and other active statuses are offered as before, tested · path:internal/kernel/take_test.go@530bcce2ac13dfff17b4249e355564451c2730d9
