@@ -1,2 +1,0 @@
-7a5bd0e22df000b31f92ecc7ce560d84
-Renew refuses an agent that may no longer work (internal/kernel/lease.go); grant -expires in cmd/tafereel/main.go (expiryOf). TestAWriteAfterTheDelegationExpiresIsRefused and TestGrantExpiresSetsTheDelegationsExpiry pass; 4 mutants killed: renew's role check, Can's expiry check, the expiry not stored, the past-expiry refusal. make check exit 0, make build exit 0.
