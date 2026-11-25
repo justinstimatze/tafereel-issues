@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"enroll-one-secret","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"enroll-one-secret","fence":1,"ref":"commit:6ecd966dcb9d5eee8ee4ea6e690272853c5eea6d","texts":{"text":"d786a1cca66971b5441174a3969df731e375614f96715b3d01763b1bd82751ce"}}
