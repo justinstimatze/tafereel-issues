@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"log-order-by-one-kind","fence":1,"texts":{"text":"56cecfb13d10e8758371a81d47daee9bf6807d9cb8be9a7ddc76217c343046ec"}}
+{"v":1,"kind":"file","task":"missing-commit-hint-says-fetch","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"643c09e4ae197ba938d2ac92666827472fd8287863c50a55400d5e9cdee50f7f","sections.spec":"ba8288ed53a86d43c913580ca9a3b444b3465a056c8815f5eb6c2efff36925d9"}}
