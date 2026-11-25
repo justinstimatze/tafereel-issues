@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"bridge-failure-alerts","fence":1,"ref":"commit:552b39333032316af3d5d55d50a0c561a67268aa","texts":{"text":"48c5a7d49a737d8d0227cbf187afa03189e1751a94385ba783054f31e31d7b14"}}
+{"v":1,"kind":"patch","task":"bridge-failure-alerts","section":"done-when","base":"ebbab3d968ef9995b2a13b3c511d208613c1242c","fence":1,"texts":{"text":"59e3c742496afe6daf44d791f3e3926ab2b52e11dd686ffbba9e5bba85233372"}}
