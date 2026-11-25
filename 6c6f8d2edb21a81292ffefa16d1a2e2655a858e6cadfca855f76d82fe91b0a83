@@ -1,2 +1,0 @@
-366fac902eeedb28bf4e80efb6f65827
-make check green. TestOverlappingScopesFromTwoFleetsRaiseOneTangleEachOnceUntilALeaseChanges (kernel) and TestThePulseRaisesAnotherFleetsOverlappingClaimOnceEvenAfterTheHook (mcpserver) pass; 11 mutants each killed: same-fleet check, known-key suppression, old-lease expiry ignored, live-lease expiry, fleet filter, task+epoch key vs oid, MCP scopes pass-through, separate claim cursor, tangles in pulse output, Scope trailer parse, claim cursor save.
