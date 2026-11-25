@@ -1,2 +1,0 @@
-0fec285bffe6a611a679e6e6edcdda8f
-go test ./internal/gate -run TestAKeyShapedStringInAWriteOrHandoffIsRefusedWithoutEchoingIt passes; make check green. 4 mutants killed: Append's keyShaped(eventTexts(e)) -> keyShaped(nil); Release's keyShaped(map{handoff}) -> keyShaped(nil); eventTexts' section line -> _, _ = n, v; the GitHub token body {36} -> {0} (prose naming a prefix then refused).
