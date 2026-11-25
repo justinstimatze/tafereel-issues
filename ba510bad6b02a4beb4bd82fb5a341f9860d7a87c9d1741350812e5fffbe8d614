@@ -1,0 +1,2 @@
+3395b6d5e793378f75cebb664a952621
+- [x] Verify's refusal of an uncited ticked line gives the typed form of a loose citation, file: as path:, or else the accepted kinds; tested and mutation-checked · path:internal/kernel/citefix_test.go@41e65d7141b7c22a93766c37f390de1188a0780c

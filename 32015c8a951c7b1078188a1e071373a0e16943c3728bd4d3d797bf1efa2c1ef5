@@ -1,2 +1,0 @@
-5dd641ddf5961bb1ed0214d83b27ef97
-go test ./internal/kernel -run TestAnUncitedTickSaysHowToCiteIt passes; make check green (TestACitationMayBeAnySegmentAfterTheClaim's exact match loosened to a prefix, since the refusal now carries the fix). 3 mutants killed: DoneWhenProblems dropping CitationFix; the file: branch guarded false; the spaced-kind branch guarded false.
