@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"not-before","section":"done-when","base":"79cda09ec2147d84f3da8d6bdea520d5999bc73f","texts":{"text":"73e41ac744eebb3dde2c44f2fdeaf6b492af721afde72bdfdbda73e6078d9096"}}
+{"v":1,"kind":"evidence","task":"done-marker-keeps-history","fence":1,"ref":"commit:33dc494eeef0f0e14f3f162719895ce6d1c59d84","texts":{"text":"0abbe97bd8ce1a76b4bab6f964d2068ff4db1f789ed94ddd3a8a916405ee0bc8"}}
