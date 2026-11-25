@@ -1,2 +1,0 @@
-b73ece052e91dbaf3222b95e67ef994a
-- [ ] a person adds a second person with grant -person, who then grants their own agent, and an agent of the first cannot be granted by the second; tested through the CLI and mutation-checked

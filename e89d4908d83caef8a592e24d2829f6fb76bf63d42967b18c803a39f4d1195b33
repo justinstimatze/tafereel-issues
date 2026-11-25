@@ -1,0 +1,2 @@
+306908594c3ba6f209a424121562e9bf
+make check green. TestAPersonAddsATeammateWhoGrantsOnlyTheirOwnAgents (cmd/tafereel) passes through the built CLI: ana adds ben with grant -person, ben grants w1@ben, ben is refused granting w2@ana (acts for) and refused replacing ana's key. Mutants killed: key-takeover guard in checkTransition, the People write in grant, the acts-for rule. A CLI-side key parse survived because the policy check already refuses a bad key, so it was deleted.
