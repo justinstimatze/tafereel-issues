@@ -1,9 +1,0 @@
-0aabdf76cb37a63a9060a1e94f6d7a73
-Gate.Release in internal/gate/gate.go now calls ownRelease after a release succeeds. ownRelease marks the agent's handoff as read, matched by author and text. If the agent had read the lease it handed back, it also marks the new lease as read.
-
-Test: TestAnAgentsOwnReleaseIsNotReportedAsMissed in internal/gate/causes_test.go. The agent reads, claims and releases the task; Missed must then return "". Three mutants, each killed:
-1. ownRelease skipped entirely.
-2. The handoff match forced false.
-3. The lease update forced off. The failure showed "lease: ready".
-
-make check is green. Pushed to main. Found live: my own evidence after a release came back with my handoff listed under "missed".
