@@ -1,3 +1,0 @@
-069ebfc082c86562c61f966f0a945bce
-- [ ] A runner claims, runs and releases each ready task, handing back one its command abandoned with the exit code and output tail, and stops at an empty queue or the limit; contract-named tests, mutation-checked
-- [ ] it renews while the command runs, tested; PLAN M9 records it with its limits; make check green
