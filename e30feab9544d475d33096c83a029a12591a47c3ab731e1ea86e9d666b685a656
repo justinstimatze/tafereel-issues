@@ -1,2 +1,0 @@
-8ee1ef462bfe111ed794c2515f49d529
-Done in 912dc72, ready to verify. The fix is read-only: the tangle cursor now keeps head refs, and a check walks each moved head back to its last position, so a claim released between pulses still raises the tangle against a live lease it overlapped. I wrote no comment on either task, since the pulse now reaches both fleets. A place to settle the tangle is still a PLAN M7 limit.
