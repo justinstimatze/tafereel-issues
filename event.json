@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"cli-file-says-its-id","objective":"across-fleets","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"486577c166381b8b61a931d75f4fbaa9228fa1f8177aa5ce9fd2316a2bbef5cb","sections.spec":"d3f2b25575bc5776bf432a6276e19f52abb26878e16840deed01cc0f354d3945"}}
+{"v":1,"kind":"status","task":"tangle-reaches-both-fleets","fence":1,"status":"In Progress"}
