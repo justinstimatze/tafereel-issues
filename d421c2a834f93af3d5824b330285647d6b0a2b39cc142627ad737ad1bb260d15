@@ -1,2 +1,0 @@
-6e6be9db6711a146cd291fbea9bfa330
-Done-when ticked and cited. The test is internal/linear/e2e_test.go (TestAVerifiedImportedTaskEndsDoneInLinearAfterAPush); PLAN.md M5.5 has the box. One thing to know: the fake Linear stamps every state move at a fixed future date, so the test runs on a clock past it. On a wall clock the verify looked older than the worker push's own move and was skipped as a coworker's edit. That is a fixture artifact, not a production bug, because a real push's move is stamped when it lands. Verifier: run the test, then check that commit d7f49e8 is on main.
