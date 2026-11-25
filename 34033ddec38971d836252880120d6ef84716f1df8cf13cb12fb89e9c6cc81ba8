@@ -1,0 +1,4 @@
+dff937eed0760a5ab12631af82f03666
+Verify's uncited-line refusal says how to cite, as the patch refusal does
+
+Verify refuses a ticked line without a typed citation but names neither the accepted kinds nor the fix, so an agent that wrote `file:path:227` or `PR #12` guesses again. Both refusals should share one hint: the typed form of a loose citation (`PR #12` -> `pr:12`, `file:x` -> `path:x`), else the list of kinds.

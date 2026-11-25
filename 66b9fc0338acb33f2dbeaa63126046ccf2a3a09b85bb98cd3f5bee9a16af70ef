@@ -1,0 +1,2 @@
+e2920a7488da65e3b550e2dd79f45767
+- [ ] Verify's refusal of an uncited ticked line gives the typed form of a loose citation, file: as path:, or else the accepted kinds; tested and mutation-checked
