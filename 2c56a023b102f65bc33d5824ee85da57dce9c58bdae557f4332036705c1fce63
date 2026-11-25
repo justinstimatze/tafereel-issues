@@ -1,0 +1,2 @@
+6f90c806b8eb728518033847290100c4
+- [ ] patch with a -section that has no = is refused and writes nothing, tested and mutation-checked
