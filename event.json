@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"idle-split-in-flight","fence":1,"texts":{"text":"19eab776d8440154549c5ff20be909d3d7a0afbb07667a59da8bdce43645209f"}}
+{"v":1,"kind":"file","task":"drop-in-flight-split","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2cee402fe9788200b1f3f386843c98aea26f5e653a70cfa63aa6f6572a5519b6","sections.spec":"3478b70ed9861af3c4655ef406c3e7b565feb8d95dbc1b8948b6f32452a433c4"}}
