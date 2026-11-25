@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"empty-pulse-says-so","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"empty-pulse-says-so","fence":1,"texts":{"text":"17c4e326cfec6a664d22394eff9267181e14020221a711684bef9105b588dfec"}}
