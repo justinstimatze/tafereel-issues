@@ -1,0 +1,4 @@
+f579e1a7d24e4533e6b0b21c1864f906
+Run two fleets on overlapping work in one workspace
+
+Multi-fleet has never run: the two live workspaces share no scope. Run two small fleets of subagents under separate identities on tasks that touch the same files, in the dogfood workspace, and record what happens: claim conflicts, contests, tangles, duplicate filings, and where one fleet's work invalidated the other's. A few agents per fleet is enough; this host cannot run many sessions at once.
