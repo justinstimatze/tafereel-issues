@@ -1,4 +1,0 @@
-b5d6afd538369d61e04014998638dff7
-Scope leases and one tangle per overlap
-
-DESIGN.md "Across fleets" has scope leases (refs/tafereel/scopes/<objective>/<scope-hash>) and a reconciler that finds tangles, but none of it is built: two fleets today collide only at the task claim. Build the smallest version: a claim may name the semantic scopes it will touch (strings such as a route, a table, a public function); two live leases from different fleets with overlapping scopes raise one tangle, once, kept quiet until either lease changes. Blast-radius computation from a reference graph comes later; scopes are declared for now.
