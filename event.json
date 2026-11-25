@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"merged-release-stays-out","fence":1,"ref":"commit:530bcce2ac13dfff17b4249e355564451c2730d9","texts":{"text":"34a4e9aa7dc374cd2da018f573352d343ebcee45b318a9c6cae6dcc4e8ff5e0b"}}
+{"v":1,"kind":"patch","task":"merged-release-stays-out","section":"done-when","base":"9b8ff051745c251ac1b899db2b36b637c21e5220","fence":1,"texts":{"text":"d48baa0ccee3049e54bc73d6d025de18d709f7b6fd19827b7a63782f3df136fb"}}
