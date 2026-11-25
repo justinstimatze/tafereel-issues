@@ -1,0 +1,4 @@
+e56693cf95b217782200061d525bf037
+Run two fleets on overlapping work in one workspace
+
+Multi-fleet has never run: the two live workspaces share no scope. A fleet is one person's agents, so the trial needs two people; it runs in a throwaway workspace with two stand-in people, never in the dogfood workspace. Run two small fleets of subagents under separate identities on tasks that touch the same scope, and record what happens: claim conflicts, contests, tangles, duplicate filings, and where one fleet's work invalidated the other's. A few agents per fleet is enough; this host cannot run many sessions at once. This is a staged check of the mechanisms, not a measure of how real teams collide; that needs a second real person and is a separate PLAN.md box.
