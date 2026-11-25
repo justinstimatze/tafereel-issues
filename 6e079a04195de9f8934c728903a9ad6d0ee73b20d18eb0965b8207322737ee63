@@ -1,2 +1,0 @@
-de4ab77dd6ba9dbdfe00377bfefbd445
-- [x] a CLI test shows file without -task refused naming -task, and file and ready print the task id on success · path:cmd/tafereel/file_test.go@cb8a82c61bddfed6346e079372b9b76d7f68844b
