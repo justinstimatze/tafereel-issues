@@ -1,0 +1,4 @@
+de8f689d301ad70cde0573506db7b653
+Take out the in-flight split of idle hours
+
+In flight is the union of every released task's wait, so one task an agent released and never finished marks every later hour as in flight. On a real fleet most released tasks wait on a promotion to the main branch at all times, and some were released untouched because the agent's own loop narrowed its focus, so the split reported almost no idle time whatever the agent did. Waiting on a promotion also does not stop an agent taking other work. Restore the single idle number and record under its PLAN entry that it counts all ready work the agent may take, including work outside a focus its own loop applies, which the store does not hold.
