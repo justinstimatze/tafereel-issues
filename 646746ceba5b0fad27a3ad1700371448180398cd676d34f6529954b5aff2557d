@@ -1,0 +1,2 @@
+d8db770eb2473fb01a1736d3e24435ed
+Done-when is rewritten from investigation-only to the fix, since the one-line change was the proposal. The test now uses flusherDir (commit d3dcf0e). The flake was not reproduced: 30 of 30 alone, 20 of 20 in a container; it was seen once under make check load, so the fix rests on reading startFlush, not on a failing run. Not changed: TestTheDesktopBundleLaunchesPersonalMode (gate_test.go:191) clones from a URL and writes, so it may start a flusher on t.TempDir too; file it if it ever flakes.
