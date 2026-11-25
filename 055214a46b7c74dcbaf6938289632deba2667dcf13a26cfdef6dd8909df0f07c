@@ -1,0 +1,4 @@
+a6747d11e31d86ee7ec600df3b97b972
+A transition right after a write is not lost to this clone's own lane flush
+
+A release seconds after evidence and a patch failed with "push failed after 2 attempt(s)": the lane refs were refused as "stale info" (the background flush had pushed them) and git marked the batch's other refs "atomic push failed". lostRace counts stale info as a move but returns false on the unknown collateral reason, so flushedLanes never ran and the push was treated as a host failure. Count "atomic push failed" as collateral, like "missing necessary objects".
