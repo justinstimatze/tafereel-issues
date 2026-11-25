@@ -1,0 +1,2 @@
+b705e015df8f437d4fcaf30b80fdc2aa
+make check green. TestReleasedWorkInFlightIsCountedApartFromIdle passes; four mutants killed by test failure: dropping the in-flight subtraction, and ending in flight at the next claim, the Done, and the close. stats on this workspace prints the split line.
