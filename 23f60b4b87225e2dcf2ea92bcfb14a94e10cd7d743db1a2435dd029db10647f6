@@ -1,0 +1,3 @@
+75ebd187ab14cbc9532e7936a954a0e8
+- [ ] A Linear error's own reason from its extensions appears in the push's error, tested against the fake
+- [ ] A spec first line longer than Linear's title limit creates the issue with a shortened title and the whole line in the description, tested against the fake

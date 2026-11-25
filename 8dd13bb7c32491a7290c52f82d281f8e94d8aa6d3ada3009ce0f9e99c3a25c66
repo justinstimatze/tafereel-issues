@@ -1,0 +1,4 @@
+346e37e3ae9222bf387417ec62b4cb96
+A task whose spec is one long line still gets its Linear issue
+
+A push creates a Linear issue for an agent's filed task with the spec's first line as the title. An agent filed a task whose spec is a single 776-byte line, and every push since fails with Linear's bare "Argument Validation Error", which says nothing about the cause. The client drops the reason Linear sends in the error's extensions.
