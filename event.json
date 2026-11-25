@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"missing-commit-hint-says-fetch","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"missing-commit-hint-says-fetch","fence":1,"ref":"commit:8a97d0accc36dc210e0a8809f7251aa95ebf0526","texts":{"text":"637ac0706a370d81230d9fd62a9d35c1f122967e64b52ff0ce64fa76a81e8cba"}}
