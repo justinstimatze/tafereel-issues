@@ -1,0 +1,2 @@
+ae3ee12798ff1f40735ce0b8e45ea1d4
+TestConcurrentSyncsInOneCloneAreNotAnOutage (internal/kernel/remote_test.go) runs six syncs at once on one clone for six rounds and checks the clone matches origin. Before the fix it failed every run with the trial's "remote origin unreachable ... incorrect old value provided". After the fix: green 10/10. Mutation: removing the retry turns it red 5/5. make check passes.
