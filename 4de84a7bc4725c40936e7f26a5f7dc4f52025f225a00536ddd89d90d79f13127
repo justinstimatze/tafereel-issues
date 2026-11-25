@@ -1,2 +1,0 @@
-7569a59e79bc16d86ed1c744b4838283
-Already built: f34cf8f ("A server whose binary is rebuilt says so on every result", TestAServerWhoseBinaryIsRebuiltSaysSoOnEveryResult) puts a rebuilt note on every MCP result, pulse included. The pilot server that ran stale started the day before that commit, so it had no way to warn. Closing as done elsewhere; no new code.
