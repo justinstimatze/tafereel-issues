@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"own-release-not-missed","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"own-release-not-missed","fence":1,"ref":"commit:218b25dbc533899df720ea9e421ad8db835ad476","texts":{"text":"df89a3ba80988195ba9d862e1e66190e36264fc91e131b7a77119f27d956b6d5"}}
