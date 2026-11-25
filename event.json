@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"flaky-repro-laptop","fence":2,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"flaky-repro-laptop","fence":2,"texts":{"text":"f5003d829b17bbf97fba6f56726cacf68c9847d22e90701fee5b916db42387bb"}}
