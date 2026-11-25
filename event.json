@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"bridge-failure-alerts","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"bridge-failure-alerts","fence":1,"ref":"commit:552b39333032316af3d5d55d50a0c561a67268aa","texts":{"text":"48c5a7d49a737d8d0227cbf187afa03189e1751a94385ba783054f31e31d7b14"}}
