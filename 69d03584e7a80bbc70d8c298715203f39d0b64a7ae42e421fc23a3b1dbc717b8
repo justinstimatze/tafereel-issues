@@ -1,0 +1,3 @@
+abb09c505d02016ddc600d6c6ef2c62c
+- [x] export lists waiting_on_main from the checkout, in both the CLI's JSON lines and the MCP export, with a contract-named test that fails without it; mutation-checked · path:internal/kernel/take_test.go@3841fdd3f5948e945422ddb4a550aedb98222f69
+- [x] the export schema and PLAN record it with its cost; make check green · path:PLAN.md@3841fdd3f5948e945422ddb4a550aedb98222f69
