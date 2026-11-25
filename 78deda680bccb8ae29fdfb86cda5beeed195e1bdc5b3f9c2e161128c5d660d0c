@@ -1,0 +1,12 @@
+b931d68159b4a70f7adcfe750d19f82a
+Done in commit b13a240 ("An import leaves a newcomer's own delegated tickets takeable"). In internal/linear/fill.go, issueFields leaves an unmatched Linear delegate unset when the assignee is someone the workspace knows. With an unknown assignee too, the ticket stays @outside.
+
+Test: TestANewcomersImportLeavesTheirOwnDelegatedTicketsTakeable.
+
+To check the mutation, in internal/linear/fill.go replace
+`} else if a := set["assignee"]; a != "" && a != kernel.Outsider {`
+with
+`} else if a := set["assignee"]; false && a != "" && a != kernel.Outsider {`
+and run `go test ./internal/linear/ -run Newcomer`. It must fail. Then reverse that exact replacement.
+
+Limit: a later import fills the unset delegate once an agent with that alias is invited, and from then on only that agent may take the ticket.
