@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"flaky-repro-laptop","fence":2,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"flaky-repro-laptop","fence":2,"ref":"commit:6a32911","texts":{"text":"67ffa421fb94e347d35c9014b203679d6055f4fad05d886786765eebbec3d161"}}
