@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"tangle-reaches-both-fleets","section":"done-when","base":"a9a4f456ce4ab24cddca1b999bdfc4d783f50327","fence":1,"texts":{"text":"e708f8d26aa7ca09828a7a5194d0102823bd83294636ac6835c6653082dc8b40"}}
+{"v":1,"kind":"status","task":"tangle-reaches-both-fleets","fence":1,"status":"Backlog"}
