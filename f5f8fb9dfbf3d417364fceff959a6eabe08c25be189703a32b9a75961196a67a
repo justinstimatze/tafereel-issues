@@ -1,3 +1,0 @@
-bed9fe357649a62b72a1b4387b57bd72
-- [x] agent run and its tests are gone, with one example loop in deploy/ in their place; make check green · path:deploy/examples/claude-loop.sh@d80e1f045edaff60bee02ccbf322531dcff36597
-- [x] M9 is rewritten around reaching the workspace, not running agents, and DESIGN lists running agents as deliberately not in tafereel · path:PLAN.md@d80e1f045edaff60bee02ccbf322531dcff36597
