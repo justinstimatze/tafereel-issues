@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"done-waits-for-done-when-commits","section":"done-when","base":"18586a93084a0289ef9faccef14e5192aeceb5da","fence":1,"texts":{"text":"64c97a73aa4f3c6bc894712b10829e69dfd5add51648989eacd76bbfe6f8a6cf"}}
+{"v":1,"kind":"status","task":"done-waits-for-done-when-commits","fence":1,"status":"Backlog"}
