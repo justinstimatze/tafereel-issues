@@ -1,0 +1,2 @@
+678904ec6da18be1e47004e74d1d66c3
+Title cut at a word with an ellipsis, full line leads the description, and the import reads it back as the same spec (TestASpecLineTooLongForALinearTitleIsCreatedWholeAndReadBackUnchanged, 5 mutants killed; the fake now refuses titles over 512 as Linear does). Live: the next bridge run created the issue that had failed every push, and the run was clean.
