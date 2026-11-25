@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"two-fleet-trial","section":"spec","base":"787488db6c8a11cf9ee0c5e2d5606f36e414bb68","fence":1,"texts":{"text":"012f5ca958f24a8e6f2928252933f187ed923c9894f756fc268c70c30c212bf4"}}
+{"v":1,"kind":"status","task":"two-fleet-trial","fence":1,"status":"Backlog"}
