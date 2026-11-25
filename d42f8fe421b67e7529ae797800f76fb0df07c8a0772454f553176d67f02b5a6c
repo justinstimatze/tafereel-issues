@@ -1,4 +1,0 @@
-aa34bf0e00758ded7b0e2306923efb78
-Next stops offering a task back to the agent that just released it
-
-An agent whose own loop narrows its focus (a person's priorities for the night, say) releases a task next offered it untouched, and next offers the same task again on its next call, so the loop has to pick around it by hand every time. ClaimNext should skip a ready task whose last lease was the asking agent's and ended in a release, until something changes on it: its newest event is after that release and was written by someone else. The task stays claimable by name, and the not-ready message counts what was skipped this way so the agent knows it is there.

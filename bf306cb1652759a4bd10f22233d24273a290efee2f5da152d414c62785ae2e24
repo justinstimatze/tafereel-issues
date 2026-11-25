@@ -1,3 +1,0 @@
-83cff9f4aa8b63d84e37813d23eb750d
-- [ ] ClaimNext skips a task the asking agent released until someone else writes to it, with a contract-named test that fails without the guard
-- [ ] the not-ready message counts tasks skipped this way; PLAN records it; make check green

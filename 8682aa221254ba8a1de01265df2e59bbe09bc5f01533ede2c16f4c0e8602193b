@@ -1,0 +1,2 @@
+e4aca92c71755f29c3453c21d14b05cf
+ClaimNext skips a task the asking agent released until someone else writes to it (changedSince in internal/kernel/take.go). TestNextSkipsATaskTheAgentReleasedUntilSomeoneElseWritesToIt passes; mutants killed: changedSince always true, and dropping the LastBy != agent clause. TestNextNeverOffersAnAgentTheCheckOfWorkItHeld updated so redo has a later write by another. make check exit 0, make build exit 0.
