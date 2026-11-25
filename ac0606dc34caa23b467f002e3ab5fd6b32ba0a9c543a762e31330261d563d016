@@ -1,0 +1,2 @@
+ae3aea21a012bc1d763885c04813f91a
+- [x] a person adds a second person with grant -person, who then grants their own agent, and an agent of the first cannot be granted by the second; tested through the CLI and mutation-checked · path:cmd/tafereel/person_test.go@06f74d37676d4178c3ecd7108e5449f33d68135b
