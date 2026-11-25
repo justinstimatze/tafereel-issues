@@ -1,2 +1,0 @@
-6300ad51533f116c909342bc71e90cce
-Built earlier in f34cf8f: every MCP result carries a rebuilt note (TestAServerWhoseBinaryIsRebuiltSaysSoOnEveryResult). The stale server started before that commit.

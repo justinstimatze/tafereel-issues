@@ -1,0 +1,2 @@
+20b220e1da75cda18f6a4db81108035e
+Export raises kind "fenced" decisions for unfinished tasks with NotDone and fenced events, naming the repair; schema updated. TestAnExportRaisesAVerdictLostToFencedWork; mutants (drop the NotDone condition, drop appending them) both fail it. make check green.
