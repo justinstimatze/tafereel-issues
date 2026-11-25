@@ -1,0 +1,2 @@
+06cc0cb919313089534b26d79f43dd24
+- [x] A done-when patch that newly ticks a line without a typed citation is refused naming the line and the typed form of a near miss; a line already ticked passes; tested and mutation-checked · path:internal/gate/tick_test.go@bebcf7b44d4804f6027568f25661e10652fd68ac

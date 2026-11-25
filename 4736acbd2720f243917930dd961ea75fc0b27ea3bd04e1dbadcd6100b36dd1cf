@@ -1,2 +1,0 @@
-5a8dad590ef4cbdbceaea3c54e2cc320
-go test ./internal/gate -run TestAPatchTickingALineWithoutATypedCitationIsRefusedThere passes; make check green. 4 mutants killed: gate.go `if len(uncited) > 0 {` -> `if false && ...`; cite.go `|| before[line] {` -> `|| false {`; looseCitation call -> ""; the Citation ok -> ok && false.
