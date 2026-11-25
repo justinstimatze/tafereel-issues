@@ -1,0 +1,2 @@
+9c46b19d9b64f0e27a7cee7205d69860
+Scope leases and tangles landed (commit 51966e3). A fleet is the part of an agent's name after `@`, so the trial's two fleets need different suffixes (for example `w1@fleeta` and `w1@fleetb`); agents sharing one suffix never tangle. Claim with `-scope` / `scopes`, since `next` declares none. Tangles show in the MCP and CLI pulse, not in the hook.
