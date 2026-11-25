@@ -1,2 +1,0 @@
-8f43c03f8b1fcef8fd62c08572e16be6
-TestVerifyingATaskOffTheQueueKeepsItsLeaseHistory fails on the old parent choice (mutant cmp.Or(claim, ready): exit 1) and passes with cmp.Or(head, claim, ready); make check green. Live: a scan of done markers found 2 parentless ones here (empty-pulse-says-so, not-before) with 7 and 3 fenced events behind them. not-before was re-ticked and verified by review@justin; its new done marker chains to the old one instead of starting a fresh chain. empty-pulse-says-so counts again through a later claim's epoch 1.
