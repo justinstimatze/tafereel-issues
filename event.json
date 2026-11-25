@@ -1,1 +1,1 @@
-{"v":1,"kind":"fields","task":"flaky-verify-sync-cleanup","add":{"labels":["runner"]}}
+{"v":1,"kind":"evidence","task":"flaky-verify-sync-cleanup","fence":1,"texts":{"text":"64762811ae5689b4a103fcdd8d5db1a61149f0fa1d1b669af90a0e5d8da473cc"}}
