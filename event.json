@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-skips-own-release","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"next-skips-own-release","fence":1,"ref":"commit:0fdd38f75561873fe33236b7805cd2d0d5cac15d","texts":{"text":"8682aa221254ba8a1de01265df2e59bbe09bc5f01533ede2c16f4c0e8602193b"}}
