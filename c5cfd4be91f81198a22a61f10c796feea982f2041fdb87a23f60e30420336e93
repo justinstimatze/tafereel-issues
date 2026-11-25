@@ -1,2 +1,0 @@
-040d34ed49f93f39fb9ac28f3f2bbc5f
-- [x] A write, a batch or a release handoff whose text holds a key-shaped string is refused naming the kind and field, never the value; tested and mutation-checked · path:internal/gate/secrets_test.go@f45c999bf85dcc7b60262164b32f5c680c445819
