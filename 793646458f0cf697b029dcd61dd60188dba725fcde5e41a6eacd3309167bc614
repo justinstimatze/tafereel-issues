@@ -1,0 +1,2 @@
+b4b62dad2fe2f916988fd7824b7fbb80
+- [ ] a test running two syncs on one clone at once prints no unreachable warning and leaves the clone matching origin

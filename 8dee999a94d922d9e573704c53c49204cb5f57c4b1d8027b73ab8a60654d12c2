@@ -1,2 +1,0 @@
-b78d2e21eb46d0a14162d7450ab189de
-- [ ] a test patching an existing section without its base gets a note naming the current version, and a patch on the current base gets none
