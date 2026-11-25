@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"enroll-one-secret","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"38cd1f721ed6182857b60725862539f05a359d191ed381c12473b869cc6607b4","sections.spec":"e200ecaaf558b7f5590e3150e3927d96108db50d0119923a79ad3bc6ccea7ff6"}}
+{"v":1,"kind":"status","task":"enroll-one-secret","fence":1,"status":"In Progress"}
