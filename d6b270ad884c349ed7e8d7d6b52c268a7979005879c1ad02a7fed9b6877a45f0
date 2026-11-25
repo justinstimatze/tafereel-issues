@@ -1,4 +1,0 @@
-5cd37041f284a11959dee4e27b177edd
-- [x] A held patch that only ticks done-when lines leaves no mark; one that changes a claim marks the task with its writer; a later rewrite outside a lease clears it (a contract-named fold test, mutation-checked) · path:internal/kernel/rewrite_test.go@50332b2b104b520d51b0f83efa84918c24a6ab0a
-- [x] The brief names the rewriter while the task is not Done · path:internal/view/view_test.go@50332b2b104b520d51b0f83efa84918c24a6ab0a
-- [x] DESIGN.md and PLAN.md say so, make check green, pushed to main · commit:50332b2b104b520d51b0f83efa84918c24a6ab0a
