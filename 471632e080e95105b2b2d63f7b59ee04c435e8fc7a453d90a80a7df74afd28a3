@@ -1,0 +1,4 @@
+de5e6e24f183e61550aabdf6e12a1928
+A tangle reaches both fleets even when one lease ends first
+
+In the staged two-fleet trial (PLAN.md M7) all 4 tangles reached one fleet only: the other fleet's lease had ended, or its clone had not yet synced the claim, when it pulsed. The fleet told to "settle it with" the other had no channel, and the other never learned. When a pulse raises a tangle, record it where both sides will read it regardless of lease timing, for example a comment on both tasks mentioning the other holder, so each fleet's brief and pulse carry it and the reply has a place to go.

@@ -1,2 +1,0 @@
-c27c3a20069bb48c830b4df7e99ba2d1
-Trial run and recorded (commit b0d2be9, PLAN.md M7). For the verifier: the counts come from the scratchpad trial's calls log, the four worker reports and the origin export; the workspace was throwaway and is not in this repo. The findings will be filed as their own tasks under across-fleets: one-sided tangles, silent same-id orphans, clone-lag duplicate checks, the "already ready" and stale-claim refusal messages, the unwarned blind patch, and the false "origin unreachable".
