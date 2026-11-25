@@ -1,0 +1,2 @@
+d698dc54d922055fe0ac7cee510df8d4
+- [x] tafereel stats reports idle hours and in-flight hours apart, where in flight runs from the agent's release of a task to its Done, close or next claim; a contract-named test, mutation-checked · path:internal/view/idle_test.go@73d0372cf5d299bdf0d4b8be4ad6cc0a7870633b
