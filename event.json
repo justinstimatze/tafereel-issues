@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"release-after-evidence-not-lost","objective":"across-fleets","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e1ab0cb6d6406595a754458d3817069706df85b0e993cebaebb1194352e95974","sections.spec":"055214a46b7c74dcbaf6938289632deba2667dcf13a26cfdef6dd8909df0f07c"}}
+{"v":1,"kind":"status","task":"release-after-evidence-not-lost","fence":1,"status":"In Progress"}
