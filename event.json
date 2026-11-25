@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"bridge-failure-alerts","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"bridge-failure-alerts","fence":1,"texts":{"text":"c0af93fdc26d45b092e2117dc79d62db11be152206d9254480c4edcd8d75ab07"}}
