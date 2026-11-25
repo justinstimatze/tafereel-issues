@@ -1,4 +1,0 @@
-633502a92e8f6836605528ec6264226e
-Concurrent syncs in one clone are not reported as an unreachable origin
-
-In the staged two-fleet trial, two agents reading through one clone at once failed a fetch with "incorrect old value provided" on refs/tafereel-sync/*, and tafereel printed "remote origin unreachable ... writes will fail until origin is reachable" while every write reached origin. Treat a lost race on the sync refs as a sync someone else is doing (retry once or skip), not an outage.
