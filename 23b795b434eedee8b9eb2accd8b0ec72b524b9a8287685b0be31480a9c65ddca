@@ -1,0 +1,4 @@
+577641ee7090453d3c889f88736c377d
+A filing that loses a same-id race is not lost silently
+
+In the staged two-fleet trial two planners chose the same task id a second apart. Both filings exited 0; the fold kept the later one only as an orphan ("task already filed") and its spec and done-when were dropped with no word to its filer. The write-time check reads the filer's own clone, which syncs in the background, so it cannot see the race. Either make filing an id exclusive like a claim (one ref created in the push), or tell the filer at its next read that its filing was orphaned and by whom. Prefer whichever deletes more.
