@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tracker-baseline","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"tracker-baseline","section":"done-when","base":"85096bb47fe905f69c0dd1c6fd1c72fb131be2a4","fence":1,"texts":{"text":"0feda4a9f516d4c1ba51c544aec9d4ca0eb512da66d7da6d1b036d4185820136"}}
