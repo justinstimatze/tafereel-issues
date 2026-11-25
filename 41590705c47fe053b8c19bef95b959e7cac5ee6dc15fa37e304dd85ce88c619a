@@ -1,0 +1,3 @@
+8535ba4d4919365b0c0864cfc6b909a6
+- [ ] TestAWriteAfterTheDelegationExpiresIsRefused: evidence before the expiry lands, after it is dropped, and renew after it is refused; mutation-checked
+- [ ] grant -expires sets the delegation's expiry, tested; M9's expiry box ticked with the limit recorded; make check green

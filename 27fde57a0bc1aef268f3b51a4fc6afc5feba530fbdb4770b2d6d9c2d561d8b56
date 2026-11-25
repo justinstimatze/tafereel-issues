@@ -1,0 +1,4 @@
+869aea28ac7e67f93ce9b7c3b9a78a2b
+A runner whose delegation expires mid-task is fenced, and grant can set the expiry
+
+M9's third box. The policy's delegation already has an expiry that Can honours, and the fold judges each event by its own time, so a write after the expiry is dropped. Two gaps: renew does not check the worker role, so an agent past its expiry can keep its lease alive and hold the task, and no command sets the expiry. Renew refuses an agent that may no longer work; grant takes -expires as days (7d), a duration (36h) or a date. Release stays open to an expired holder, so it can still hand the task back. Record under M9 that the fold trusts an event's signed time, so a key holder could backdate; the gate refuses at write time and the fold cannot.
