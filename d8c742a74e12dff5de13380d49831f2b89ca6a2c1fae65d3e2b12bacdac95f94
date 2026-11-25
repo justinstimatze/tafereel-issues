@@ -1,0 +1,4 @@
+d1a105c32f64e1b26c02454cfc0f48da
+- [x] The cause is named with the file and line of the code that writes after the test ends: startFlush starts a detached sync into the clone · path:cmd/tafereel/hook.go@d3dcf0e9df64c90c59f92590e735ea32ceacaab8
+- [x] The test's temp dir is flusherDir, which retries removal until the flusher is done · path:cmd/tafereel/gate_test.go@d3dcf0e9df64c90c59f92590e735ea32ceacaab8
+- [x] The runs before the change are recorded as evidence, and make check is green after it · commit:d3dcf0e9df64c90c59f92590e735ea32ceacaab8
