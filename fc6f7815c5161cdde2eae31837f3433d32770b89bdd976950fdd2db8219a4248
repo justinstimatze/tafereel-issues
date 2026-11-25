@@ -1,0 +1,3 @@
+6bd9c0cba1d95c9760e5338ee5a93970
+- [ ] agent run and its tests are gone, with one example loop in deploy/ in their place; make check green
+- [ ] M9 is rewritten around reaching the workspace, not running agents, and DESIGN lists running agents as deliberately not in tafereel
