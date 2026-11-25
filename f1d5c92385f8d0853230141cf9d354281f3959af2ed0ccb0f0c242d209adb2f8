@@ -1,3 +1,0 @@
-257b2f6ca922832aab34a3cf11f6c778
-- [x] Verifying a task off the queue leaves the worker's leased work counted after Done, tested and mutation-checked · path:internal/kernel/policy_test.go@33dc494eeef0f0e14f3f162719895ce6d1c59d84
-- [x] The tasks already hit in this workspace are Done again · commit:33dc494eeef0f0e14f3f162719895ce6d1c59d84
