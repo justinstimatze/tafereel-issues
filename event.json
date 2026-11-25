@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"flaky-verify-sync-cleanup","fence":2,"ref":"commit:63775e1","texts":{"text":"da0e32101bed3068515a74d8e4f51d9ffe3a7430f337ad64d88ec19b75da3aa7"}}
+{"v":1,"kind":"status","task":"flaky-verify-sync-cleanup","fence":2,"status":"Backlog"}
