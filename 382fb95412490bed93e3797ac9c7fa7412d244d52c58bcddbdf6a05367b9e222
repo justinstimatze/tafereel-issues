@@ -1,0 +1,13 @@
+30dd913b27748d2c94ad4cd655abab21
+The baseline for the pilot's three weeks before the move is in the pilot fleet's private config directory, the same one that holds bridge.sh: baseline.py and its output, baseline-2026-10-26.tsv. The first stats-*.txt from tafereel sits beside them.
+
+To verify:
+1. Source the env file the bridge sources.
+2. Run `python3 -I baseline.py weeks 2026-10-26 3`. It is read-only and takes about 62 requests.
+3. Compare its table with the .tsv. Counts may drift a little as old issues change.
+
+Check of the rules: in baseline.py, change the "verify refused" condition's `("Verify", "In Review")` to `("NoSuchState",)`. The verify refused column must go to 0. Reverse it after.
+
+Do not copy any of the counts into this workspace.
+
+Next: m6-numbers-against-old-tracker compares these against the pilot's tafereel week starting 2026-11-23, run after 2026-11-30.

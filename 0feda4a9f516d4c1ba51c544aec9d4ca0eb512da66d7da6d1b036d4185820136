@@ -1,2 +1,0 @@
-bc205b2df503a0f1b171ca0adc767b02
-- [x] A script computes filings per Done, duplicates, stale claims and refused verifies from the backup, and its output sits beside the pilot's weekly tafereel counts · run:baseline.py (pilot's private config directory; read from the tracker's API, not a backup file)
