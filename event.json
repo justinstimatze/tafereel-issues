@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"delegation-expiry-fences-runner","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"delegation-expiry-fences-runner","fence":1,"ref":"commit:6bec8a51417c0e79e82533406f13bf02b7064d80","texts":{"text":"44e347805ac13fb3a70decc448941892f021fc8f8158352fea06111c71a1e258"}}
