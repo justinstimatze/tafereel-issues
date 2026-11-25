@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"mcp-says-when-stale","fence":1,"texts":{"text":"d8b3ccc5d39f9e0041027d76be75a9dab8e42b80937645d9a4f873d9302fe777"}}
+{"v":1,"kind":"status","task":"verify-closes-end-to-end","fence":1,"status":"In Progress"}
