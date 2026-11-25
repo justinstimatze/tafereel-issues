@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tangle-reaches-both-fleets","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"tangle-reaches-both-fleets","fence":1,"ref":"commit:912dc72bca4525120ae83f202466709675caf2ec","texts":{"text":"87cf980b0854d8785c8c90b0b1f94f4de00af39e5e135803d3028a4428780f58"}}
