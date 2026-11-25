@@ -1,2 +1,0 @@
-11ebf9cfa36bfb64fd787d6e7b501b84
-go test ./cmd/tafereel -run TestFileWithoutATaskNamesTheFlagAndFileAndReadyPrintTheTaskID passes; make check green. Mutation-checked three ways, each red: dropping the -task need (the old "task id \"\" invalid" returns), dropping the "filed" prefix (only the event hash prints), changing the ready text.
