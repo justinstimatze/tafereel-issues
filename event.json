@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"done-waits-for-done-when-commits","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"db9845ac6a42f5518ecadea5c7e8d56f3c7c1b8131535c320c39f7635f7fe042","sections.spec":"47bf6de750403b93b8e563849cfe2cdefcf48c77ef21b0df2995e6d24c4a3d03"}}
+{"v":1,"kind":"status","task":"done-waits-for-done-when-commits","fence":1,"status":"In Progress"}
