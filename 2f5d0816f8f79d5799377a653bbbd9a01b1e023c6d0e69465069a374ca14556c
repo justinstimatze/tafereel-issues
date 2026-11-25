@@ -1,0 +1,2 @@
+1c46591e534d1c6ebd59362fd2ef801d
+- [ ] go test ./internal/kernel passes in the Action's checkout, recorded as evidence by ci@justin

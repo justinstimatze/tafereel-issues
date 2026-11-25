@@ -1,2 +1,0 @@
-f3770b4e9ee07eb8231e712a4b8b016a
-Shipped in one commit (see evidence). The done-when kept its claims; only ticks were added. To verify: run TestAFormerHolderCannotRewriteTheClaimsUnflaggedOrEraseTheFlag and read heldBy in internal/kernel/fold.go. Left as designed: the mark never blocks verify, and the brief stops showing it once the task is Done.
