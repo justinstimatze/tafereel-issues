@@ -1,0 +1,2 @@
+100dcdf08d039ae7bea520610c8a586f
+- [x] patch with a -section that has no = is refused and writes nothing, tested and mutation-checked · path:cmd/tafereel/key_test.go@02bc356524ea72b5253b57018d6e86a71c3ba286
