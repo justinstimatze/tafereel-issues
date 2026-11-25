@@ -1,4 +1,0 @@
-2b83fbaeb1fb90439048829813cbc73c
-Enrol an agent with one command and hand it one secret
-
-Today an agent on another host needs five settings to reach a workspace: the clone URL, its agent id, a key file on disk, the pinned root keys and a token, and a person has to run keygen and grant by hand. That keeps agents on hosts that only take environment variables (CI secrets, managed-agent vaults, containers) out. `tafereel enroll -agent x@person [-roles worker] [-expires 30d] -clone <url>` run by a person mints the key, signs the delegation into the policy and prints one value, TAFEREEL_SECRET, holding the URL, agent id, key and roots. Every verb and `tafereel mcp` read it when their own flags and variables are unset. Re-enrolling the same agent rotates its key, so a leaked secret is cut off by enrolling again. The HTTPS token stays the host's own credential (TAFEREEL_GITHUB_TOKEN). Record-side only: enrol starts nothing.
