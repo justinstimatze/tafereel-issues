@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"cli-patch-needs-text","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2c56a023b102f65bc33d5824ee85da57dce9c58bdae557f4332036705c1fce63","sections.spec":"7aef5f9eb7f070c5d0c6a446a1f2a21d0d0efe75cdc3ffd9e92422bd975ac9d1"}}
+{"v":1,"kind":"status","task":"cli-patch-needs-text","fence":1,"status":"In Progress"}
