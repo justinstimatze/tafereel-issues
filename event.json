@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"next-skips-own-release","fence":1,"texts":{"text":"fe77a01ed933a152eb7b58950e155c29433df98164c62cc7063db3074c099927"}}
+{"v":1,"kind":"file","task":"delegation-expiry-fences-runner","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"41590705c47fe053b8c19bef95b959e7cac5ee6dc15fa37e304dd85ce88c619a","sections.spec":"27fde57a0bc1aef268f3b51a4fc6afc5feba530fbdb4770b2d6d9c2d561d8b56"}}
