@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"log-order-by-one-kind","fence":1,"ref":"commit:7afb57c0547eb47d13f471f0adbe02480272a828","texts":{"text":"1d41913be03cb95fd4e721b152155e6f7bad09c175e581ec4afa83145538dd93"}}
+{"v":1,"kind":"patch","task":"log-order-by-one-kind","section":"done-when","base":"b507b0861405a3459919a1a6c88f3e9732975f3a","fence":1,"texts":{"text":"a3080d859dc986083f44a216cb9adc03f2315aa0fd9a9b19d6f06744f9ec785d"}}
