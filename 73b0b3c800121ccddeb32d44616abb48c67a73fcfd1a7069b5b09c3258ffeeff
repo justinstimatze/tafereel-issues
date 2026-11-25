@@ -1,0 +1,2 @@
+93ecfafecc1c9f1a101888f16add47b0
+- [x] A pulse with nothing new prints one line saying so, tested · path:internal/mcpserver/server_test.go@01135eb3a7b163a16883571d7a81ef9cf1c121e7
