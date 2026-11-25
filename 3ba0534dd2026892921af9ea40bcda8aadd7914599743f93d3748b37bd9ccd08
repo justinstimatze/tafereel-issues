@@ -1,2 +1,0 @@
-245fe04d5a8c0483c9096e3148420fcc
-The cmd/tafereel tests run the built binary with the environment of whoever runs them. With an enrolled agent's TAFEREEL_SECRET set, as in any runner, the binary pins that workspace's roots and TestVerifySyncsFirstEvenWhenNoSyncIsDue fails at its first file with 'role not held' (seen by box@justin in flaky-repro-laptop; reproduced by setting the secret by hand, and gone without it). Clear every TAFEREEL_ variable once in a TestMain, and drop the per-test TAFEREEL_AGENT= and TAFEREEL_KEY= blanks it makes redundant.

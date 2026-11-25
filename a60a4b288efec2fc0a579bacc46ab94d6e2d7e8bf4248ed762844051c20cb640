@@ -1,3 +1,0 @@
-a6bb81bbe78fd8a5ba8ebcb055221635
-A test proves the suite sees no TAFEREEL_ variable even when its runner sets TAFEREEL_SECRET, and turns red when the clearing is removed
-The gate test passes with an enrolled secret in the environment
