@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"cli-patch-needs-text","fence":1,"ref":"commit:02bc356524ea72b5253b57018d6e86a71c3ba286","texts":{"text":"4bfcce82855b7e1c32b34e076264c1db587b92a3907d0374a4d843b04e2a6547"}}
+{"v":1,"kind":"patch","task":"cli-patch-needs-text","section":"done-when","base":"e9bfe6b8f8b6c5305c2f65d9b93289787879b970","fence":1,"texts":{"text":"fe5db0d0851cb5b61bb2f8c57dfdfbec45f70e19bde4be28aefee6c524237f7e"}}
