@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"log-order-by-one-kind","section":"done-when","base":"b507b0861405a3459919a1a6c88f3e9732975f3a","fence":1,"texts":{"text":"a3080d859dc986083f44a216cb9adc03f2315aa0fd9a9b19d6f06744f9ec785d"}}
+{"v":1,"kind":"status","task":"log-order-by-one-kind","fence":1,"status":"Backlog"}
