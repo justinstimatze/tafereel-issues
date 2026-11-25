@@ -1,0 +1,4 @@
+161064df72bf78455e6a872ce9930e02
+A person adds another person from the CLI
+
+Every teammate runs their own fleet, and a fleet is one person's agents, but the CLI cannot add a second person: grant only ever adds the signer, and a signer must already be a person unless it signs the first policy version. The kernel already lets any person of the current policy change its people (the open decision's default). Add `grant -person <id> -person-key <authorized key>`, signed by an existing person; that person's agents are then granted by them alone, as now.
