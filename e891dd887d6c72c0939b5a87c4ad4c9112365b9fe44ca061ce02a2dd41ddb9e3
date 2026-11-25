@@ -1,8 +1,0 @@
-daa79248d6877fcec5b79a2ac3eb9b59
-Changed internal/linear/fill.go. An unmatched delegate is left unset when the assignee resolved to someone the workspace knows. The import counts it as "delegate (no agent with that alias; the assignee's agents may take it)". With an unknown assignee it stays @outside.
-
-TestANewcomersImportLeavesTheirOwnDelegatedTicketsTakeable imports two tickets with the same unknown delegate. One has a known assignee and ends with no delegate, takeable by v1@pat. The other has an unknown assignee and stays @outside, not takeable.
-
-Mutation check: replacing the new branch's condition with `false && ...` made the test fail with "the newcomer's ticket holds map[assignee:pat delegate:@outside]". Restoring it made the test pass again.
-
-make check is green. The commit is pushed to main.
