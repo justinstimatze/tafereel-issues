@@ -1,2 +1,0 @@
-757af18fd5efcd4837dcbcda1305bb9f
-fold.go: a done-when claim rewrite sets ClaimsRewritten when it is fenced or heldBy(fences, agent, at) finds a tenure by that agent starting at or before it; otherwise it clears. TestAFormerHolderCannotRewriteTheClaimsUnflaggedOrEraseTheFlag covers a rewrite before ever holding (no mark), after releasing (mark), again after that (mark kept, moved), and by a never-holder (cleared). Mutants: dropping heldBy, and dropping the Start bound, both turn it red. make check green; pushed to main.
