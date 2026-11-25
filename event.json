@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"delegation-expiry-fences-runner","section":"done-when","base":"50d4de9b2a163e38875ed7dcd18b96ee1ae33636","fence":1,"texts":{"text":"37ccc2799fd039a3039c4b9782189a1da9464953fe9f09ab8967b00db9a9edf8"}}
+{"v":1,"kind":"status","task":"delegation-expiry-fences-runner","fence":1,"status":"Backlog"}
