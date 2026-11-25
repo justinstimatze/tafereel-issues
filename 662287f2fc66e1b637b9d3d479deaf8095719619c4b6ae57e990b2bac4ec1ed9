@@ -1,0 +1,3 @@
+454a7d6e0256abb7445c6b000f847a41
+- [ ] after -retire, an event signed with the retired key and stamped before RetiredAt, pushed to the agent's lane, is dropped on read while its pre-retirement events still count, tested and mutation-checked
+- [ ] PLAN's enrolment limit and DESIGN's Joining from anywhere say the gap is closed for retire and remains for expiry
