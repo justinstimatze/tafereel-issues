@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"enroll-one-secret","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"enroll-one-secret","fence":1,"texts":{"text":"81faf8ebb19c27b9d39995c019582bfaf7bf70332cd742fdc6343f460005e578"}}
