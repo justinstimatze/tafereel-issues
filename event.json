@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"idle-split-in-flight","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"8e23606ecc96ddab293cc35f58c00adad84f8da90aab8db3ca804342d5d03ab0","sections.spec":"ca92bb6ba38b250ff025d79940fb9abb354f22ce3497422575393142404e0924"}}
+{"v":1,"kind":"status","task":"idle-split-in-flight","fence":1,"status":"In Progress"}
