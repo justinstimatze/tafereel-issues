@@ -1,0 +1,2 @@
+c9fa542cd24b5b5f4be606fafff83235
+Done, waiting on a verifier. bridge.sh marks a clean run; watchdog.sh (cron, 5 past each 10 min) raises one desktop notice when no clean run has finished in 12 min. Both scripts live beside the bridge's keys, outside the repo; the PLAN box records the tests. A verifier checks the PLAN box and commit on main.
