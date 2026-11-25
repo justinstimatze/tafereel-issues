@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"bridge-failure-alerts","ref":"commit:1a0cfb1758eddc55113816d17c1fa5a4c20e71e8","texts":{"text":"9af7aed34017814182e90e8ce86377dc21368222bce3914f51ca8e7acb08ceac"}}
+{"v":1,"kind":"file","task":"title-section-refused","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1717018b3f476366d0b24c0db5747407d40c4968a4555fc2728024954910e7c2","sections.spec":"98b8f32eac598858b8386949bb4787f20106a17eef70556c2d2b9e4ceb48fab2"}}
