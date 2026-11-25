@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"two-fleet-trial","fence":1,"ref":"commit:b0d2be9feed6c9e64343004718a68d420de6f12e","texts":{"text":"18473ebcd63f6610509c6badb9ae448107adce39b4d0783d2c0e1edf825ba5a6"}}
+{"v":1,"kind":"patch","task":"two-fleet-trial","section":"done-when","base":"67472d6ab857ea625257e5ea95f85fe182ea269a","fence":1,"texts":{"text":"d18f8f6f7742ba292803e10e2908cdbe0dd929aab54d7fecbc51e553269be24d"}}
