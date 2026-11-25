@@ -1,4 +1,0 @@
-69a508c7ed069ff320b65a4e9dd8542a
-The MCP server says when it runs an old build
-
-A long-lived MCP server keeps running the binary it started with after a rebuild, and nothing tells the agent: a fix shipped to main does not reach it, and its writes can fail in ways the new build would not. The server should notice its executable changed on disk and say so on pulse, naming the restart.

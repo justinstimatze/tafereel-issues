@@ -1,0 +1,4 @@
+a72a5133fb27ff876310fafcf2131991
+A Done task with fenced-out work raises a decision
+
+The log now lists fenced-out events, but only an agent that reads that task's log sees them. A verdict that stopped counting because its worker's done-when tick was fenced out should surface without anyone knowing to look: as a decision in pulse and the export, naming the task and the repair (tick again, verify again).
