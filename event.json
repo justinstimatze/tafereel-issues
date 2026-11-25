@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"enroll-one-secret","fence":1,"texts":{"text":"81faf8ebb19c27b9d39995c019582bfaf7bf70332cd742fdc6343f460005e578"}}
+{"v":1,"kind":"file","task":"retire-pins-lane-tip","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"662287f2fc66e1b637b9d3d479deaf8095719619c4b6ae57e990b2bac4ec1ed9","sections.spec":"a409d5d5e0a909bb9aecfd3857bd40870e5feaea169349af3582bad3f362e969"}}
