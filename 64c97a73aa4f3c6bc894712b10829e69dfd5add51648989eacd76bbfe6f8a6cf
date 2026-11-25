@@ -1,0 +1,2 @@
+3932ce79efd54f3c440db5632d358e0e
+- [x] Verify refuses while a commit cited only in a done-when line is off main, and passes once it lands; tested and mutation-checked · path:internal/gate/onmain_test.go@fce25b803e44849168d1e1539c031d5ab4888da8
