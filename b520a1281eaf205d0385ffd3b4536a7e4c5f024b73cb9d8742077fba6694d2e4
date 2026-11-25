@@ -1,0 +1,4 @@
+b23af50cba9a7edbeaf6070616eaede9
+The log reads one kind of entry when order names it
+
+The log tool's order schema reads "newest, oldest, or kind: sections, rejected, contests, handoffs, evidence", and pilot agents passed order sections, handoffs or evidence about a dozen times, each refused. They want one kind of entry. order sections, rejected, contests, handoffs, comments or evidence now shows only that kind, newest first, paged like any other order.
