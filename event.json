@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"blind-patch-warns","fence":1,"ref":"commit:bd04c8665ff4750ef9686615e0602b551f75e83c","texts":{"text":"4a136c6b26ba0d4d84badca3b7ba36812b3c08e32efe136ce0a6a261cf88d943"}}
+{"v":1,"kind":"patch","task":"blind-patch-warns","section":"done-when","base":"3d95c4d7d901d083825b15f4d0d6b1f6feb3e00c","fence":1,"texts":{"text":"cd6febe9090dbd0cb2f4a6f0dd05673abb0ab0e41bf57f6683090645b65e5981"}}
