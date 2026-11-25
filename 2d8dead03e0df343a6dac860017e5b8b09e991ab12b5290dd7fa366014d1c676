@@ -1,0 +1,4 @@
+637d86cc109010192041a4af1427e86c
+A write whose text holds a key-shaped string is refused
+
+Every event is published when the workspace opens, and a pasted API key or private key in a comment, handoff, evidence or section is then permanent. The gate refuses text that matches the well-known key formats gitleaks also recognises (GitHub tokens, Anthropic and Linear keys, AWS access key ids, Slack tokens, Google API keys, PEM private key headers). The refusal names the kind and the field and never echoes the value. Patterns are a short list in internal/gate, not a dependency: go.mod stays as it is.
