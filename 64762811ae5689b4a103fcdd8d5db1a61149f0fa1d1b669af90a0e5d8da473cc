@@ -1,8 +1,0 @@
-a7f89c85cd0681abe6c7170a77a877b3
-Static reading only. I could not run `go test -count=20`, because the Bash tool needed approval and nobody was there to give it. So there is no repeated-run evidence for the failure rate. Chain of cause, from the code:
-1. cmd/tafereel/gate_test.go:131-132: TestVerifySyncsFirstEvenWhenNoSyncIsDue uses `root := t.TempDir()`. Clones a and b and origin.git are all under it.
-2. The test runs the real binary: `file` (line 161) and `evidence` (line 170) in clone b. Each write verb ends with `startFlush(r)` (cmd/tafereel/main.go:312, also 319 and 371).
-3. cmd/tafereel/hook.go:111-138 (startFlush): if the clone has pending lane events, it writes the marker file tafereel-flush-pending into the clone's git dir (line 123). It then starts a detached `tafereel sync -repo <b> -after <FlushDelay>` (line 134) and calls Process.Release(), so nobody waits for it. The default FlushAfter is 2s (internal/kernel/remote.go:592).
-4. The test's explicit `tf("b","p","sync")` at line 173 does flush b. But the `evidence` write at line 170 can leave a flusher still pending, and the earlier `file` flusher may still be mid-run. These processes outlive the test and fetch or push into root/b. The marker is cleared by clearFlushMark (hook.go:142-146), which also writes to b.
-5. When the test returns, t.TempDir cleanup runs RemoveAll(root/b) while a flusher is still writing git objects or refs there. That gives `unlinkat .../001/b: directory not empty`. The failure depends on timing, so it is rare.
-6. The same hazard is already handled for other tests by flusherDir (gate_test.go:110-127), whose comment describes this exact failure. This test was not switched to it.
