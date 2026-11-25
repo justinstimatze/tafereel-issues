@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"done-waits-for-done-when-commits","fence":1,"texts":{"text":"5daf23cb35b4f5c62472e25816fc9dae2d9c455829cbeed25bbc405a528227a0"}}
+{"v":1,"kind":"file","task":"verify-names-citation-fix","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"66b9fc0338acb33f2dbeaa63126046ccf2a3a09b85bb98cd3f5bee9a16af70ef","sections.spec":"34033ddec38971d836252880120d6ef84716f1df8cf13cb12fb89e9c6cc81ba8"}}
