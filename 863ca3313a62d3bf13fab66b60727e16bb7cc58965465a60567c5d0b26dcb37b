@@ -1,2 +1,0 @@
-dadf1dfa4605c5b6424960beb0c21d26
-Follow-up in commit 9a5c5222d9a3373424003fa54943e104d9615cd5: the skip had no end, so a task delegated to one agent and released half done never came back to it from next. It now lapses after ReleasedRest (12 hours), or sooner when someone else writes to the task. The test covers the lapse; mutant (drop `now-c.At < ReleasedRest &&`) killed. make check green on rerun; one earlier run failed TestVerifySyncsFirstEvenWhenNoSyncIsDue in TempDir cleanup (directory not empty), unrelated and passing 3 of 3 alone: a flaky test worth its own task.

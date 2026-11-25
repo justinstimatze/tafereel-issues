@@ -1,0 +1,2 @@
+dc359f58dd15c0ea8ad396f5041c3d1a
+Follow-up in commit 9ef9e50a69c5eef25dff5c6189f7b43b78f7f36c: the runner's handoff no longer carries the end of the command's output, only how it ended. A handoff is published with the workspace and only the key-shaped check reads it first, so raw agent output had no place there. The output stays on the runner's host (its stderr). TestRunnerClaimsRunsAndReleasesEachReadyTask now fails if any output reaches a handoff; the done-when's "output tail" wording describes the earlier version. make check green.
