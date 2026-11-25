@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"drop-in-flight-split","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"drop-in-flight-split","fence":1,"ref":"commit:2c8dc659b58c0868ccf2d10d38e7d84e47d92eaf","texts":{"text":"6b55f0a66753bd2e01b2e1894efe7e006f8b4190bada130c1d4e53f4dcad6300"}}
