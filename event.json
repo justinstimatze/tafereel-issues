@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"flaky-verify-sync-cleanup","fence":3,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"flaky-verify-sync-cleanup","fence":3,"texts":{"text":"646746ceba5b0fad27a3ad1700371448180398cd676d34f6529954b5aff2557d"}}
