@@ -1,2 +1,0 @@
-36c8ea6855227fb41909a46cc2843fa7
-- [ ] A release of a task whose named status is Merged leaves it out of the ready queue and next does not offer it, through the gate, tested

@@ -1,4 +1,0 @@
-2e1f06ce77193ab1a10e1bfa1ffb30fb
-Releasing a task whose status is Merged does not put it back in the ready queue
-
-A holder released a task with its status set to Merged, and the release made it ready again, so next could hand finished work out a second time. A planner had to unready it by hand.

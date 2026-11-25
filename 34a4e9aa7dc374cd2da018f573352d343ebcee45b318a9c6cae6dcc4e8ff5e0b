@@ -1,0 +1,2 @@
+0b8358890df5803fb4be8aef2c82bec9
+next offers a Merged or Verify task only to an agent holding the verifier role (internal/kernel/take.go). TestNextOffersACheckOnlyToAVerifier passes; 4 mutants killed. make check green.
