@@ -1,4 +1,0 @@
-89c7a7f6db62c8ddae3fbeede5374e3b
-The log names events the fold fenced out
-
-An event dropped for its fence (no lease epoch on record, epoch held by someone else, ended before it was written) vanishes from brief and log alike. When a done marker cut a task off from its lease history, its ticked done-when and evidence disappeared and the only sign was a verdict that no longer counted. An agent should see that work was dropped and why.
