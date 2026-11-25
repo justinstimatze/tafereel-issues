@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"refuse-key-shaped-text","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"73a8e0c831d55b173501f4176564bd74bf94c074b66617cb1523bae631f6c148","sections.spec":"2d8dead03e0df343a6dac860017e5b8b09e991ab12b5290dd7fa366014d1c676"}}
+{"v":1,"kind":"status","task":"refuse-key-shaped-text","fence":1,"status":"In Progress"}
