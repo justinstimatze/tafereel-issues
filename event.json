@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"flaky-repro-laptop","fence":1,"texts":{"text":"a5cb142a3527173aca5e010d90b560aa1be3de78ef960e0979cd1ceb2ba53c32"}}
+{"v":1,"kind":"status","task":"flaky-verify-sync-cleanup","fence":2,"status":"In Progress"}
