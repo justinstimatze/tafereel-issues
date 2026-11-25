@@ -1,2 +1,0 @@
-dab2723f688a4f6aaad293f011b8677d
-Closing as not needed. No session has had two subagents needing leases at once: helpers work under the parent's lease, and the verifier already has its own granted id (review@justin, through review.sh). If parallel subagents ever need leases, grant each an id the same way. A test was added and then reverted, because the gate's fence tests already cover it.
