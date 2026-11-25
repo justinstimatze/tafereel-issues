@@ -1,2 +1,0 @@
-436322e6a5f4b02a4085bb7200ef8f81
-- [x] Filing or patching a section named title is refused with a message saying the title is the spec's first line, through the gate so the CLI and MCP refuse alike, tested · path:internal/gate/size_test.go@5675d517b48a90181d18442a3832e0408a511067
