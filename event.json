@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"fenced-done-raises-decision","section":"done-when","base":"a7f04cd7c260be1f66264b57f721f8baeca40963","fence":1,"texts":{"text":"50cf5f2999e233638b8b104932ed9f3adc38e5c4099657369b704346e661c12e"}}
+{"v":1,"kind":"status","task":"fenced-done-raises-decision","fence":1,"status":"Backlog"}
