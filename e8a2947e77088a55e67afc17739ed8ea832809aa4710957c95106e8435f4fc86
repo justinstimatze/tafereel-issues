@@ -1,2 +1,0 @@
-b6747c08d4ef9026776645eac1a62ede
-tafereel agent run in cmd/tafereel/agent.go. TestRunnerClaimsRunsAndReleasesEachReadyTask, TestRunnerStopsWhenTheQueueIsEmptyOrTheLimitIsReached and TestRunnerRenewsWhileTheCommandRuns pass; 5 mutants killed (no hand back, no renew, no limit, no output tail, releasing a task the command let go). make check exit 0, make build exit 0. Note: the commit message says the two-word dispatch fix applied to existing commands; in fact only linear was two-word before, and the bug was introduced and fixed within this change.
