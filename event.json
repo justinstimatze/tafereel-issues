@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"ready-needs-checklist","fence":1,"ref":"commit:a679173c22c6a4bfeb8f9118a82970771f36e11f","texts":{"text":"9235897997fc09717844fe2729c5afcb5bc4d40cfa495bc8fac1b40e0f4008a7"}}
+{"v":1,"kind":"patch","task":"ready-needs-checklist","section":"done-when","base":"8ec34619fc340b544f7e86c56f19481a2bbd16fb","fence":1,"texts":{"text":"f96c77c38cd025dd3ad7c49151e90e22fa6da1dafebac1122d5ea37d4dc576a6"}}
