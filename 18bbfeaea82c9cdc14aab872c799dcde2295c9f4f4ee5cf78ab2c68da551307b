@@ -1,2 +1,0 @@
-600a85cea05f2a42e39773d59079f234
-go test ./internal/gate -run 'SameId|OwnFiling': ok. TestASameIdFilingFromAnotherCloneIsRefusedNamingTheWinner: the second clone's filing is refused with "already filed by a@justin", and no orphan remains after both clones sync. Four guards were mutation-checked, each turning a test red: the gate reservation, the sync that names the winner, the filer's own retry, and ReadyOwn on a filed head. make check: all 8 packages ok.
