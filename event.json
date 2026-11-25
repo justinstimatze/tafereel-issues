@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"empty-pulse-says-so","section":"done-when","base":"1330650bee04225f39ab6bc8f91f24cdfe1bdc13","fence":1,"texts":{"text":"73b0b3c800121ccddeb32d44616abb48c67a73fcfd1a7069b5b09c3258ffeeff"}}
+{"v":1,"kind":"status","task":"empty-pulse-says-so","fence":1,"status":"Backlog"}
