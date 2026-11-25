@@ -1,2 +1,0 @@
-350943f0050c89e8c6617dfce39d3148
-Fold keeps fenced events on Task.Fenced with kind, section and reason; log renders "fenced out <id> by <agent> at <t>, not applied: <reason>". Tests TestExpiredLeaseIsReapedAndOldHolderIsFencedWithItsTaskShowingWhy and TestLogNamesEachFencedOutEventWithItsReason; mutants (drop the attach, drop the log line) each fail them. make check green.

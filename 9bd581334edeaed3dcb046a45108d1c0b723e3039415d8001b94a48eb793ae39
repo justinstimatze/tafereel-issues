@@ -1,0 +1,2 @@
+7f989c2a861cffc7f3742428ec2ff3ee
+- [x] tafereel log lists each fenced-out event of a task with the fence reason, tested and mutation-checked · path:internal/view/brief.go@f56e554d646fcb545024d93a4e6bdc1e65ece552
