@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"next-skips-own-release","fence":1,"ref":"commit:0fdd38f75561873fe33236b7805cd2d0d5cac15d","texts":{"text":"8682aa221254ba8a1de01265df2e59bbe09bc5f01533ede2c16f4c0e8602193b"}}
+{"v":1,"kind":"patch","task":"next-skips-own-release","section":"done-when","base":"41f6e4d0d55374673a720a52ee653428779c78be","fence":1,"texts":{"text":"dddeaa7166a229089350155141f17fe8c0f22f2505b7d4e7b927d71848497a37"}}
