@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"blind-patch-warns","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"blind-patch-warns","fence":1,"ref":"commit:bd04c8665ff4750ef9686615e0602b551f75e83c","texts":{"text":"4a136c6b26ba0d4d84badca3b7ba36812b3c08e32efe136ce0a6a261cf88d943"}}
