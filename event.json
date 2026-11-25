@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"flaky-verify-sync-cleanup","fence":3,"texts":{"text":"646746ceba5b0fad27a3ad1700371448180398cd676d34f6529954b5aff2557d"}}
+{"v":1,"kind":"file","task":"flag-holder-claim-rewrite","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"9275bd7f6e37798ca25d14a8c3781c29d8063e5383a045bcbf66d452cc9e59ff","sections.spec":"76fb10ccb8e4309ff4f63a7c56f3c59716291612f2bff6ecdd9697cdb1dbe350"}}
