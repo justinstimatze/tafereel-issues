@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"agent-run-runner","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"agent-run-runner","fence":1,"texts":{"text":"438e3d3ef769f89c30ae9f17ff8901b3c181f0e2ed4015a2326fbeeedb8c97e5"}}
