@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"empty-pulse-says-so","fence":1,"ref":"commit:01135eb3a7b163a16883571d7a81ef9cf1c121e7","texts":{"text":"47e522ecaf024c1835beb20bbd0bed239b5f4e62278cf68d38f8f4356b6c4bc9"}}
+{"v":1,"kind":"patch","task":"empty-pulse-says-so","section":"done-when","base":"1330650bee04225f39ab6bc8f91f24cdfe1bdc13","fence":1,"texts":{"text":"73b0b3c800121ccddeb32d44616abb48c67a73fcfd1a7069b5b09c3258ffeeff"}}
