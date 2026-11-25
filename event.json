@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"release-after-evidence-not-lost","fence":1,"ref":"commit:1afb65ab7dd08e911e6d97f77b3a13ad39902c54","texts":{"text":"336a2923d97eb4eaaf1b7ea9df1414332f028bec66d12a02dd1fbc723b7d9857"}}
+{"v":1,"kind":"patch","task":"release-after-evidence-not-lost","section":"done-when","base":"5c0ecf40d90ed0502db7b1da93978ea8c8f32518","fence":1,"texts":{"text":"ce4805c49a2c4637da4427133351f78a090eac39b2d3eb409762a01733ab672e"}}
