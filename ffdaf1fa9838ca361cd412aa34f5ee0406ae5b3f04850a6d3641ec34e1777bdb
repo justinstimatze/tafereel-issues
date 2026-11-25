@@ -1,2 +1,0 @@
-8c2e3828801c88f195383c47f3213125
-TestTheSuiteIgnoresTheTafereelSettingsOfWhoeverRunsIt passes; with the leak back (the Unsetenv replaced by a no-op) it fails with 'TAFEREEL_SECRET reached the tests'. TestVerifySyncsFirstEvenWhenNoSyncIsDue passes with box@justin's secret exported. make check green.

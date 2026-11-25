@@ -1,0 +1,3 @@
+9ca50292408ed812688f6f627ea42308
+[x] A test proves the suite sees no TAFEREEL_ variable even when its runner sets TAFEREEL_SECRET, and turns red when the clearing is removed · path:cmd/tafereel/main_test.go@6a32911177624163319a2de01d186faec2d444e3
+[x] The gate test passes with an enrolled secret in the environment · path:cmd/tafereel/gate_test.go@6a32911177624163319a2de01d186faec2d444e3
