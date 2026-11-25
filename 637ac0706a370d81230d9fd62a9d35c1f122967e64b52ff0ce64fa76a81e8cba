@@ -1,2 +1,0 @@
-215d4c0c0b33075529392468791a2d53
-go test ./internal/mcpserver -run TestEvidenceCitingAMissingCommitIsRefusedOverMCPSayingToFetchIt passes; make check green. Mutant killed: in internal/gate/next.go the ErrBadRef hint's start `"fetch the commit into the checkout named above` replaced by the old `"cite as kind:value, such as commit:<sha> or run:<id>, and retry; the checkout named above`.

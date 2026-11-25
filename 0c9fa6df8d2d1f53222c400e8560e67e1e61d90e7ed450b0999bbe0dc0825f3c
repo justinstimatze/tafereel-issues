@@ -1,0 +1,2 @@
+ddd43ebf40ebbd99e3c55c4970f815b9
+- [x] Evidence refused for a commit missing from the checkout names the fetch to run in that checkout, not a citation format; tested and mutation-checked · path:internal/mcpserver/server_test.go@8a97d0accc36dc210e0a8809f7251aa95ebf0526
