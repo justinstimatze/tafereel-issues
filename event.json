@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"blind-patch-warns","section":"done-when","base":"3d95c4d7d901d083825b15f4d0d6b1f6feb3e00c","fence":1,"texts":{"text":"cd6febe9090dbd0cb2f4a6f0dd05673abb0ab0e41bf57f6683090645b65e5981"}}
+{"v":1,"kind":"status","task":"blind-patch-warns","fence":1,"status":"Backlog"}
