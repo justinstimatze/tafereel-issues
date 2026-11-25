@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"workspace-text-scan","fence":1,"ref":"run:~/.config/tafereel/dogfood/scan.sh","texts":{"text":"c2a74818e53f0dd4373b973267c5ea1bf7d3a2427b1d7e642dc47707f8642366"}}
+{"v":1,"kind":"patch","task":"workspace-text-scan","section":"done-when","base":"670b87519e1ae4b515e368347a20134f420c70fa","fence":1,"texts":{"text":"efad68717c7e87b9e82f08ddbdaaf9e90db5e54c46b36a5e3e12a0daa4fa2352"}}
