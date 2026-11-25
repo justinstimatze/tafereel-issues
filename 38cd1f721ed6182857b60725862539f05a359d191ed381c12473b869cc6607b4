@@ -1,0 +1,4 @@
+4897bde8a384f933058bb6949210b7b7
+- [ ] enroll writes the delegation and prints one secret; with only that secret set, a fresh process writes an event that verifies as the agent under the pinned roots, tested and mutation-checked
+- [ ] a malformed secret is refused with a reason, and re-enrolling rotates the key so the old secret's writes stop counting, tested
+- [ ] PLAN M9 and DESIGN say how an agent anywhere joins
