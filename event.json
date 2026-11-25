@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"export-waiting-on-main","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"export-waiting-on-main","fence":1,"ref":"commit:3841fdd3f5948e945422ddb4a550aedb98222f69","texts":{"text":"a9e1ac301cde1ca2eae9a1e380eb57dc1d7220049c61fc1ae8269dedd73be479"}}
