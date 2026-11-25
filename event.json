@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"done-waits-for-done-when-commits","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"done-waits-for-done-when-commits","fence":1,"ref":"commit:fce25b803e44849168d1e1539c031d5ab4888da8","texts":{"text":"66f77665ec6ece195b40042e678c06e68ad6e70956e3070b761c5a77639f9e9a"}}
