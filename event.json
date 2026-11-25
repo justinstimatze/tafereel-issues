@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"log-order-by-one-kind","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"507d624b6413ef65ec0dfd85f4e66df2e795734fa2d9e4aee634b49b5dd0ce95","sections.spec":"b520a1281eaf205d0385ffd3b4536a7e4c5f024b73cb9d8742077fba6694d2e4"}}
+{"v":1,"kind":"status","task":"log-order-by-one-kind","fence":1,"status":"In Progress"}
