@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"tests-ignore-runner-env","section":"done-when","base":"ef5a4d2bb5f1daeef35106875eecbdf461968ea1","texts":{"text":"eb06f8de74e14bab92a95fbc43f0af5779f48ca25f2a9ee7f92ed47c3286ebcb"}}
+{"v":1,"kind":"file","task":"ready-needs-checklist","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"d55cad6bcaaaff4ade35e82700fc0a36c52c58211dd8715c7ed4efb40a8456d5","sections.spec":"7d17b10ecbea70b54020df87cbfb9893495fa27d515b1fc43f480fa4c8694c29"}}
