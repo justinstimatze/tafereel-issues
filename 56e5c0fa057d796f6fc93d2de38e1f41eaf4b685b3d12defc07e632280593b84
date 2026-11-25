@@ -1,0 +1,4 @@
+da9b36e44aae9f8b47d0ac72ae8891da
+tafereel agent run: an agent that starts without a person
+
+M9's runner. `tafereel agent run [-labels x] [-objective o] [-mine] [-limit n] -- <command...>` loops: take the next ready task through the gate's own next, write its brief to a file and record it as read, run the command with TAFEREEL_TASK, TAFEREEL_BRIEF and the agent's own settings (repo, agent, key, roots, the binary) in its environment so tafereel calls it makes sign as the same agent, renew the lease on a timer while it runs, and when it exits release the task with a handoff naming the exit code and the end of its output, unless the command already let it go. It exits when next has nothing for it or after -limit tasks, and with an error when a renew is refused for the agent's role (its delegation expired or was revoked), stopping the command. One process, one lease at a time, no daemon.
