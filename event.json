@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"flaky-verify-sync-cleanup","fence":3,"ref":"commit:d3dcf0e9df64c90c59f92590e735ea32ceacaab8","texts":{"text":"62157d390d322b5171df6254872eb4075050f4566b374173e1bc0b1f6ffbfd52"}}
+{"v":1,"kind":"patch","task":"flaky-verify-sync-cleanup","section":"done-when","base":"8ebbd026a95e35ef2aa502131ccf55c0505ace45","fence":3,"texts":{"text":"d8c742a74e12dff5de13380d49831f2b89ca6a2c1fae65d3e2b12bacdac95f94"}}
