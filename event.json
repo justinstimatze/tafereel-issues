@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"verify-names-citation-fix","fence":1,"texts":{"text":"8cb8d22cad6e407cb9f8f5c891ff03fbfb3f221945ca2e144812ba5d60eb2553"}}
+{"v":1,"kind":"file","task":"log-order-by-one-kind","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"507d624b6413ef65ec0dfd85f4e66df2e795734fa2d9e4aee634b49b5dd0ce95","sections.spec":"b520a1281eaf205d0385ffd3b4536a7e4c5f024b73cb9d8742077fba6694d2e4"}}
