@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"agent-run-runner","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"d36320d0130c0fd1d91b8486c0e3ff432c0482eb7ff0ce43c5277ace24b7a425","sections.spec":"56e5c0fa057d796f6fc93d2de38e1f41eaf4b685b3d12defc07e632280593b84"}}
+{"v":1,"kind":"status","task":"agent-run-runner","fence":1,"status":"In Progress"}
