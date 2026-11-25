@@ -1,4 +1,0 @@
-25ec2c676bce62bf285201d26fc0b859
-A tangle gives both fleets a place to reply
-
-A tangle now reaches both fleets' pulse, including when one lease ended before the other fleet looked. The line still says "settle it with" a holder who may have released and left, and there is nowhere for the two sides to talk it out. Give the tangle a place both sides read and can answer, for example a comment on each task naming the other task and holder, written once by whichever pulse raises it first. The reply then lands where the other fleet's brief shows it. Keep the pulse hot path free of network calls: write only when a tangle is new.

@@ -1,0 +1,2 @@
+c3cd6c4416913ee952a21e50e786de3b
+TestReadyOnAReadyTaskAndALostClaimNameTheRealCause (internal/gate, two clones of one origin) passes; make check green across 8 packages. Mutation-checked: removing the already-ready check brings back "moved since read"; removing the fetch in whyNotReady brings back "not on the ready queue".
