@@ -1,4 +1,0 @@
-1bfbc2221bba09b34bbdc1fedec06acb
-Find why TestVerifySyncsFirstEvenWhenNoSyncIsDue sometimes fails in temp-dir cleanup
-
-One run of make check failed this test with `TempDir RemoveAll cleanup: unlinkat .../001/b: directory not empty`; it passed 3 of 3 runs alone. The test is in cmd/tafereel/gate_test.go. Read it and the code it drives, run it repeatedly (`go test ./cmd/tafereel/ -run TestVerifySyncsFirstEvenWhenNoSyncIsDue -count=20`), and say what writes into the clone directory after the test returns: most likely a background sync or flush process the CLI starts, outliving the test. Investigation only: change no file. Record what you ran and found as evidence, and name the cause and a fix in your handoff.

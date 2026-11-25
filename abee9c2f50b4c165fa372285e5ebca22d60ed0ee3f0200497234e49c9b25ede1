@@ -1,3 +1,0 @@
-d7722d84e12d9bb62f2dd7759bc3a58f
-- [ ] The cause is named with the file and line of the code that writes after the test ends, and the runs that support it are recorded as evidence
-- [ ] A fix is proposed in the handoff, with no file changed
