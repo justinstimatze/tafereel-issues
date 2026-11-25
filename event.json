@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"tick-needs-typed-citation-at-patch","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b737cfb712e43ddb2dec8cb93c4a2e784cd533bca2dd344c968621f513b583b5","sections.spec":"76b2e36d8b13df76700e18151a01749636f4ed1bb1a08b1adb19c2b0e96fd7f2"}}
+{"v":1,"kind":"status","task":"tick-needs-typed-citation-at-patch","fence":1,"status":"In Progress"}
