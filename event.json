@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"own-release-not-missed","section":"done-when","base":"faa34f4c67ca7f6e68ea3237100f5cf1bf4ef490","fence":1,"texts":{"text":"d338c025b05422ed60259e55b77a8308bfa941f3368acb9b925ea92154fd26fa"}}
+{"v":1,"kind":"status","task":"own-release-not-missed","fence":1,"status":"Backlog"}
