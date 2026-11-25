@@ -1,2 +1,0 @@
-5d54424c1f91393a79f14bc933515dc3
-Gate.Append refuses a filing or patch with a section named title (internal/gate/size.go titleSection, wired in gate.go beside overlong). TestATitleSectionIsRefusedAndToldWhereTheTitleGoes passes; 5 mutants killed; make check green.
