@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"cli-patch-needs-text","fence":1,"texts":{"text":"2023c5b194591dde90720a9ab38dca55e894ec163044a9535a592399be455d0a"}}
+{"v":1,"kind":"file","task":"fenced-events-shown","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"edfc1efa4f38aaf0fb1034ed4f5f13f2739c4a42ea6d3ab2c9b298f9558acb6a","sections.spec":"c0ef647c549140a45571f78855312dc5e7a1bb5038875e7043ed5ecdb184b1ba"}}
