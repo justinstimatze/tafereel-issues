@@ -1,4 +1,0 @@
-dff04277abdd8b7e516f17ac6ed28ec8
-Done waits for every commit the done-when cites, not only evidence refs
-
-Verify's on-main check (kernel.OffMain) reads only the commit refs of evidence entries. A done-when line cited `commit:<sha>` directly, with no evidence entry for that commit, is never checked, so on the pilot fleet a task went Done while one cited commit was still off main. OffMain should also read each ticked done-when line's typed commit citation. The Merged move (Landed) uses the same function and gains the same check.

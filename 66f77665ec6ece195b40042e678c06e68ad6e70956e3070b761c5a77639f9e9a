@@ -1,0 +1,2 @@
+b0ad82e1358ef6b18f04a0abe79030e1
+go test ./internal/gate -run TestDoneWaits -count=1 passes (both on-main tests); make check green. Mutant killed: in internal/kernel/filing.go `if kind, oid, ok := Citation(line); ok && kind == "commit" {` -> `false && ok && ...`.
