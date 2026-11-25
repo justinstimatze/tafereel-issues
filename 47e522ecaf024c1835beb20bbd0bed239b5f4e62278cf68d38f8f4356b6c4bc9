@@ -1,0 +1,2 @@
+456688bad12ed8f62f270d820178b0d8
+go test ./internal/mcpserver -run TestAnUnchangedPulseSaysNothingMoved -count=1: ok. The commit is on origin/main.

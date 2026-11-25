@@ -1,2 +1,0 @@
-8727139f05af1d0cf7c2143abcb63238
-Shipped in "A filing with a title section is refused" (5675d51). The verifier checks: TestATitleSectionIsRefusedAndToldWhereTheTitleGoes on main, and the PLAN box after the overlong-section one. The kernel already rejects capitalised section names, so only a lowercase title is checked. The import's batch is not checked.
