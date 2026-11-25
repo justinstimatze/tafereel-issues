@@ -1,0 +1,3 @@
+634ed1253008d6a3ba5de07067c3924c
+- [ ] Readying a task whose done-when has no '- [ ]' line is refused with the fix, tested and mutation-checked
+- [ ] PLAN and DESIGN say a queued task's done-when is a checklist
