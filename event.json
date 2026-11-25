@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"verify-closes-end-to-end","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"verify-closes-end-to-end","fence":1,"ref":"commit:d7f49e865af5f62b9a01bd1763e3559c79bcb4fd","texts":{"text":"f65e958297aaa217349e4a7e058159c8ae15aa275f86918a6683a7f2ff44e558"}}
