@@ -1,2 +1,0 @@
-01705218fbfaa9c2f2a2a97706a2f3df
-go test ./internal/linear/ -run TestAVerifiedImportedTaskEndsDoneInLinearAfterAPush passes; make check green. Four mutants in push.go killed: the Done target, evidence standing in for Done, the owed check on a target state, the edited-in-Linear skip.
