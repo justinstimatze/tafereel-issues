@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"fenced-done-raises-decision","fence":1,"ref":"commit:a81665ca161d5b959a8f394593eaab6c93fa0565","texts":{"text":"bdd90106b6b07c2ab5cb63e4d41ba00f3790ce60269f063fbbaa666d31ffe65b"}}
+{"v":1,"kind":"patch","task":"fenced-done-raises-decision","section":"done-when","base":"a7f04cd7c260be1f66264b57f721f8baeca40963","fence":1,"texts":{"text":"50cf5f2999e233638b8b104932ed9f3adc38e5c4099657369b704346e661c12e"}}
