@@ -1,3 +1,0 @@
-96081b8850e329b86e0c161bcb0545e7
-- [x] TestAWriteAfterTheDelegationExpiresIsRefused: evidence before the expiry lands, after it is dropped, and renew after it is refused; mutation-checked · path:internal/kernel/policy_test.go@6bec8a51417c0e79e82533406f13bf02b7064d80
-- [x] grant -expires sets the delegation's expiry, tested; M9's expiry box ticked with the limit recorded; make check green · path:PLAN.md@6bec8a51417c0e79e82533406f13bf02b7064d80
