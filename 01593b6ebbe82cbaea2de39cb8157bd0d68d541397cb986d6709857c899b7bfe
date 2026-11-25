@@ -1,0 +1,19 @@
+1c3116b81aa84a6578709d56a16474d2
+baseline.py lives in the pilot fleet's private config directory, beside its bridge. It is not committed because it names the pilot's teams. It reads the old tracker read-only over GraphQL with the import's own key.
+
+Per week it counts:
+- filed
+- Done
+- closed as duplicate (duplicate state type) and closed otherwise
+- reopened (Done moved back)
+- taken back (In Progress to Todo or Backlog)
+- verify refused (Verify or In Review back to In Progress, Todo or Backlog)
+
+Run for the three weeks before the move, from 2026-10-26: 62 requests, with one issue's history cut at 100 entries. The output, counts only, is baseline-2026-10-26.tsv in that directory. The pilot's first `tafereel stats -since 7d` sits beside it as stats-2026-11-25.txt. No counts go in this public workspace.
+
+Limits:
+- The cutover week from 2026-11-16 is excluded: it holds the migration's bulk reopens and closes, not fleet behaviour.
+- The pilot's first tafereel week is all import, so the first comparable week starts 2026-11-23.
+- The source is the tracker's API, not a backup file.
+
+Process: I ran the script before claiming this task, then claimed it before recording any of this.
