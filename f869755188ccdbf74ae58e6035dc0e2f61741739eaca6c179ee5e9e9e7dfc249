@@ -1,0 +1,3 @@
+7860597e079bb0da4cbe9193489bc586
+- [x] Evidence records the go test command, the pass and fail counts out of 20, and the first failure's message or none · fact:evidence 2cf3366b: 20 passed, 0 failed, first failure none, at commit:6a32911
+- [ ] The task is released with a handoff saying whether the failure reproduced
