@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"flaky-verify-sync-cleanup","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"abee9c2f50b4c165fa372285e5ebca22d60ed0ee3f0200497234e49c9b25ede1","sections.spec":"dcca897e87582c4860c864f3035b89ad4ba95ae723a20615f1b76e650d0c6bd9"}}
+{"v":1,"kind":"fields","task":"flaky-verify-sync-cleanup","add":{"labels":["runner"]}}
