@@ -1,4 +1,0 @@
-40ace8d03eae14b7070e975e6ef6eefa
-A done-when patch that ticks a line without a typed citation is refused then, not at verify
-
-On the pilot fleet most refused verifies were a worker's ticked line with no typed citation (no ` · ` segment, or one written `PR #12`, `run 345`, `test ...`), found only when the verifier was refused, one round trip later, and often followed by a second refusal because the worker's fix moved the task under the verifier. The gate should refuse the worker's own patch instead, naming each newly ticked line and, for a near miss, the typed form (`pr:12`, `run:345`). A line already ticked in the current version passes, so an agent editing one line of a long imported done-when is not blocked by others. The import's batch is unchanged.

@@ -1,2 +1,0 @@
-722ae37d497393d97b581d0a64a86477
-- [ ] A done-when patch that newly ticks a line without a typed citation is refused naming the line and the typed form of a near miss; a line already ticked passes; tested and mutation-checked
