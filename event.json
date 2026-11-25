@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"two-fleet-trial","objective":"across-fleets","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"3d968775ca40cd3f0bbe6b24d8b7c54be98d765f2441d8222f8f9d9e7a4c24b4","sections.spec":"1e9e426a2dadcce45f813bbca2215fcffeafbd622174d40c23e350ca1bdcdf3b"}}
+{"v":1,"kind":"status","task":"stale-server-warns","fence":1,"status":"In Progress"}
