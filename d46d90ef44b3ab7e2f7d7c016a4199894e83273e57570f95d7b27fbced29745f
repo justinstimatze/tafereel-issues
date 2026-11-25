@@ -1,2 +1,0 @@
-38ca6a00d072067fdc79b718ba65bcf8
-Removed cmd/tafereel/agent.go and agent_test.go and the agent run wiring in main.go (two-word dispatch is linear-only again); added deploy/examples/claude-loop.sh (bash -n clean, not run as a script: its loop is the one the two unattended runs used, invoked by hand). PLAN M9 rewritten as "Agents from anywhere reach the workspace", DESIGN "What is deliberately not in it" gains "Running agents". make check green (gofmt, vet, go test ./...).
