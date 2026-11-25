@@ -1,2 +1,0 @@
-c354f46817d1234411ddd89cdf7c795f
-The done-when claim-rewrite mark is cleared by any claim rewrite written outside a lease, so the agent that rewrote the claims can release the task and rewrite them again to erase it; it can also release, rewrite outside a lease and claim again so no mark is set. Treat a claim rewrite by any agent that held the task in any epoch up to then as a holder's rewrite; only an agent that never held it clears the mark.
