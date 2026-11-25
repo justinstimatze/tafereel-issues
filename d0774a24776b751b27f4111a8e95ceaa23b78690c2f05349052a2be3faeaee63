@@ -1,0 +1,4 @@
+311917fee0f251064516c5252e9f5866
+A patch that lands contested says so
+
+In the staged two-fleet trial a second holder patched the plan section without a base over the first holder's plan. The write was kept only as contested, yet the patch printed a version id and no warning (gate.ownWrite already knows: "it lands contested"). When the writer's own read shows the section exists and the base does not match, say so in the result, naming the current version and its author.
