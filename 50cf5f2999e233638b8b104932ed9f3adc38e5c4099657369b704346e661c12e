@@ -1,0 +1,2 @@
+911190ff04148ee4cbd695b001325261
+- [x] a task whose recorded verdict does not count and which has fenced-out events shows as a decision with the repair named, tested and mutation-checked · path:internal/view/export.go@a81665ca161d5b959a8f394593eaab6c93fa0565
