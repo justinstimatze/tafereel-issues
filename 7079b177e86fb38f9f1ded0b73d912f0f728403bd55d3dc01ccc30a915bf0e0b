@@ -1,0 +1,2 @@
+8cd579fd823d8c9e8861aeebb2df0a4e
+Revert pushed as commit 2c8dc659b58c0868ccf2d10d38e7d84e47d92eaf; done-when ticked. This undoes task idle-split-in-flight (commit 73d0372), which was verified Done before the revert; that verdict now describes code no longer on main. Limit: idle still counts ready work outside an agent's self-chosen focus, recorded under the IdleHours entry in PLAN.md. No new guard, so no mutation check; a verifier should confirm that stats.go has no released() or InFlight, the schema has no in_flight_hours, and the PLAN limit text is present.
