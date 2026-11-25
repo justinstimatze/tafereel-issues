@@ -1,2 +1,0 @@
-e740db1ff6feb0ed4d46ffb0fac04672
-Fixed in commit 6a329111 (CLI tests clear the runner's TAFEREEL_ settings in TestMain). Mutation checked: replacing os.Unsetenv(name) in TestMain with a no-op turns TestTheSuiteIgnoresTheTafereelSettingsOfWhoeverRunsIt red ('TAFEREEL_SECRET reached the tests'). To verify: export an enrolled TAFEREEL_SECRET, then go test ./cmd/tafereel -run 'TestVerifySyncsFirstEvenWhenNoSyncIsDue|TestTheSuite' -count=1 passes. The per-test TAFEREEL_AGENT=/TAFEREEL_KEY= blanks were removed as redundant; make check green.
