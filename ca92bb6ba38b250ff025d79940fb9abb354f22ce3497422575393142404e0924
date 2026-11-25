@@ -1,0 +1,4 @@
+2879dd43bb735189f87e7f398e137e2f
+Stats splits idle hours from hours waiting on the agent's own released work
+
+The idle line counts every hour an agent held no lease while a task it may take sat ready. An agent that released its task while its pull request waits on CI or a merge queue shows those hours as idle, so the line read as agents waiting for a person when they were waiting on their own work in flight. Count time from an agent's release of a task until that task is Done, closed or claimed again as in flight, apart from idle.
