@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"missing-commit-hint-says-fetch","fence":1,"ref":"commit:8a97d0accc36dc210e0a8809f7251aa95ebf0526","texts":{"text":"637ac0706a370d81230d9fd62a9d35c1f122967e64b52ff0ce64fa76a81e8cba"}}
+{"v":1,"kind":"patch","task":"missing-commit-hint-says-fetch","section":"done-when","base":"b909160b88fe86a29606994d0a988d6aaeed16a6","fence":1,"texts":{"text":"0c9fa6df8d2d1f53222c400e8560e67e1e61d90e7ed450b0999bbe0dc0825f3c"}}
