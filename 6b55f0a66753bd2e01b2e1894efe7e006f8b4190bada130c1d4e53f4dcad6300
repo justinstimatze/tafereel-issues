@@ -1,0 +1,2 @@
+e0887128666881921ebf9c753ce2accf
+Reverted the in-flight split from task idle-split-in-flight (commit 73d0372): IdleHours returns one map again, released() and TestReleasedWorkInFlightIsCountedApartFromIdle are gone, the in_flight_hours field left the result schema. PLAN.md records that idle counts ready work outside a focus the agent's own loop applies. make check exit 0, make build exit 0.
