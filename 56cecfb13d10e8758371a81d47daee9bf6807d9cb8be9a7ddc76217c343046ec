@@ -1,2 +1,0 @@
-afdb7cb982075e19113e50c4812ebf41
-Done in 7afb57c: view.LogKinds are valid log orders (internal/view/brief.go logEntries tags each entry with its kind and keeps only that kind, newest first); the MCP schema text for order now names them. Test: TestALogOrderNamingAKindReadsOnlyThatKind. Mutation to re-check: in internal/view/brief.go replace `return e.kind != order })` with `return false })`, run the test (must fail), reverse exactly. Limits: fenced entries have no order of their own; comments sit under "comments", not "handoffs".
