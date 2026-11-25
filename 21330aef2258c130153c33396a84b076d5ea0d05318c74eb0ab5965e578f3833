@@ -1,2 +1,0 @@
-1b26e0eeeecf699c4f710468a19d0ecb
-- [x] a test where two agents file the same id from two clones shows the loser a refusal or a pulse line naming the winner, and its text is not lost · path:internal/gate/samefiling_test.go@7e535f64b697deedf6073aa7a848b3bec0eadcc8

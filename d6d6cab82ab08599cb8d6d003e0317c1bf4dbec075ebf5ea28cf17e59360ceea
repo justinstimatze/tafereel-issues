@@ -1,0 +1,2 @@
+08b3d1a8d7a92d61ad9055d8168fdc4e
+Done in 7e535f6, ready to verify. An agent's filing now reserves the id by creating the task's head with a filed marker in an atomic transaction pushed to origin. The loser is refused naming the winner before its text is written, so nothing is orphaned. I chose the exclusive-ref option over a pulse note: it uses no new ref prefix, and the CLI pulse stays fold-free. Derived and imported batches don't reserve.
