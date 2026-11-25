@@ -1,0 +1,2 @@
+25127cce84b1906f3a202a39e4a5f968
+- [x] tafereel_log with order set to a kind (sections, handoffs, evidence and the rest) shows only that kind, newest first, and pages; tested and mutation-checked · path:internal/view/view_test.go@7afb57c0547eb47d13f471f0adbe02480272a828
