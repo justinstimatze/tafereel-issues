@@ -1,0 +1,2 @@
+071f4458cb037fc613b01ebd4917e4ef
+waiting_on_main added in commit 0223e5767e5a88fb8f6cf4d3867a8505c4983058; this commit batches the ancestry check (offBranch in internal/kernel/filing.go) after measuring the first version add 8.4 s to an export of a 5,700-task workspace; batched it adds 0.12 s (0.91 s against 0.79 s warm). TestWaitingOnMainListsTheChecksAPromotionReleases and TestTheExportAsLinesHoldsWhatTheObjectHolds pass, with verify's and landed's off-main tests; 6 mutants killed. make check exit 0, make build exit 0.

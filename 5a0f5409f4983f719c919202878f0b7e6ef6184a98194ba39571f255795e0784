@@ -1,3 +1,0 @@
-b045f179cb5409dfdc8f56b262ec78b7
-- [ ] export lists waiting_on_main from the checkout, in both the CLI's JSON lines and the MCP export, with a contract-named test that fails without it; mutation-checked
-- [ ] the export schema and PLAN record it with its cost; make check green

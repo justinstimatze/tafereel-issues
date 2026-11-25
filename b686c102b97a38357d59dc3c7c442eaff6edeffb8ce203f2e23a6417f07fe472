@@ -1,4 +1,0 @@
-3b9eef03a5f46466ffab391c24561185
-The export names the work waiting for its commits to reach main
-
-A fleet that merges to a branch and promotes it to main in batches piles up tasks in Merged or Verify that no one can verify until the promotion, and nothing shows them as one wait: a person sees many stalled tasks, not one decision. The export (JSON and JSON lines) gains waiting_on_main: the ids of tasks waiting to be checked whose cited commits the code checkout's default branch lacks, the same check verify refuses on (kernel.OffMain). It needs a code checkout and is left out without one. Pulse is left alone: it is on the instant path and this is a git call per waiting task.
