@@ -1,2 +1,0 @@
-114ca58c8d909aa3dedcb01b1bacdd2a
-Filed ahead of need: tafereel makes no model calls of its own, so there is nothing to memoize. Refile if it ever does.
