@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"ci-runner-first-run","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2f5d0816f8f79d5799377a653bbbd9a01b1e023c6d0e69465069a374ca14556c","sections.spec":"26b875ee617d21f2465fb40683c6fa6ce19cf8695a1488b8ad72644198151c5e"}}
+{"v":1,"kind":"fields","task":"ci-runner-first-run","add":{"labels":["runner"]}}
