@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"cli-file-says-its-id","fence":1,"texts":{"text":"6a78e6439e50e8a917aefefec81a23cd63e5480aadc706b35a97c0613cf0fd93"}}
+{"v":1,"kind":"file","task":"release-after-evidence-not-lost","objective":"across-fleets","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e1ab0cb6d6406595a754458d3817069706df85b0e993cebaebb1194352e95974","sections.spec":"055214a46b7c74dcbaf6938289632deba2667dcf13a26cfdef6dd8909df0f07c"}}
