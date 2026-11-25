@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"empty-pulse-says-so","fence":1,"texts":{"text":"17c4e326cfec6a664d22394eff9267181e14020221a711684bef9105b588dfec"}}
+{"v":1,"kind":"file","task":"done-marker-keeps-history","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"bf7e0a2231daa91aaf2d36e846c6922834522ba307dc7d8bdcdc0b3aa0d4a2d3","sections.spec":"9a416f416b8dc4a0dd31c0349bf0c7af8bc4674ddfc36d741177e1a283790085"}}
