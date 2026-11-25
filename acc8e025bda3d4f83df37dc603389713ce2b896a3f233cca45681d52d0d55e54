@@ -1,0 +1,3 @@
+8aaffb249bc9cf7193a8ba238d1a1d54
+- [ ] A claim rewrite outside a lease by an agent that held the task earlier sets the mark and does not clear it; one by an agent that never held it clears it (contract-named fold test, mutation-checked)
+- [ ] DESIGN.md and PLAN.md say so, make check green, pushed to main

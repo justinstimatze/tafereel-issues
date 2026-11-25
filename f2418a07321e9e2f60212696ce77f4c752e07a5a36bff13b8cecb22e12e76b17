@@ -1,2 +1,0 @@
-29c6ef399e017c5f2a8892621e07d6fb
-Shipped in one commit (see evidence). The done-when kept its original claims; only ticks were added, so this task carries no rewrite mark itself. To verify: run the two named tests, and confirm that a fenced done-when patch which only ticks lines leaves Task.ClaimsRewritten nil (fold.go, KindPatch case). Not done on purpose: the export does not carry the mark, and verify does not refuse on it. The verifier judges it from the brief.
