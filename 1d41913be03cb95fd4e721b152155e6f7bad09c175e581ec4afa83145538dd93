@@ -1,0 +1,2 @@
+357a20098fb6dd6c20a5a1a4ec0b1025
+go test ./internal/view -run TestALogOrderNamingAKindReadsOnlyThatKind passes; make check green. 3 mutants killed in internal/view/brief.go: the filter predicate `return e.kind != order })` -> `return false })`; dropping `order = LogNewest` after the filter; LogOrders without LogKinds. (Dropping DeleteFunc's result survived because it compacts in place; not a real removal of the filter.)
