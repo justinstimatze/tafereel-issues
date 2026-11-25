@@ -1,0 +1,2 @@
+fef93c7959c252dc98497c0d08777885
+- [ ] tafereel_pulse over MCP carries a line naming the restart when the server's executable on disk differs from the one it started as, tested and mutation-checked

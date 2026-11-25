@@ -1,2 +1,0 @@
-9f8608a570b709a1b599881ba6944f62
-Done and on main (f56e554). The fold keeps each fenced-out event on Task.Fenced with kind, section and reason; tafereel log lists them as "fenced out ... not applied: <reason>". Verifier: run go test ./internal/kernel -run TestExpiredLeaseIsReaped and ./internal/view -run TestLogNamesEach, and check the done-when citation. Note the local MCP server needs a restart to show the new log line.
