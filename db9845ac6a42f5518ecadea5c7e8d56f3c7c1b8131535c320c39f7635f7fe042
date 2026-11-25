@@ -1,0 +1,2 @@
+7379e63494bef9dfdb262edcd4a8567a
+- [ ] Verify refuses while a commit cited only in a done-when line is off main, and passes once it lands; tested and mutation-checked
