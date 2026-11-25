@@ -1,0 +1,4 @@
+af3f944c7fdb725d62c0f2e2f7a80e74
+- [x] enroll writes the delegation and prints one secret; with only that secret set, a fresh process writes an event that verifies as the agent under the pinned roots, tested and mutation-checked · path:cmd/tafereel/secret_test.go@6ecd966dcb9d5eee8ee4ea6e690272853c5eea6d
+- [x] a malformed secret is refused with a reason, and a leaked secret is ended (grant -agent x -retire; re-enrolling is refused, since a new key would unverify the agent's history) so its later writes stop counting, tested · path:cmd/tafereel/secret_test.go@6ecd966dcb9d5eee8ee4ea6e690272853c5eea6d
+- [x] PLAN M9 and DESIGN say how an agent anywhere joins · path:DESIGN.md@6ecd966dcb9d5eee8ee4ea6e690272853c5eea6d
