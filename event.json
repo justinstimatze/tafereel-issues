@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"fenced-done-raises-decision","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"fenced-done-raises-decision","fence":1,"ref":"commit:a81665ca161d5b959a8f394593eaab6c93fa0565","texts":{"text":"bdd90106b6b07c2ab5cb63e4d41ba00f3790ce60269f063fbbaa666d31ffe65b"}}
