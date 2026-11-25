@@ -1,2 +1,0 @@
-5a0e394652cd4ab314520ece8dc6d8d0
-Built in commit 06f74d3: grant -person/-person-key (cmd/tafereel/main.go), and checkTransition now refuses one person changing another's key (internal/kernel/policy.go). Verifier: read cmd/tafereel/person_test.go, run it, check README/DESIGN/PLAN M7 lines, confirm 06f74d37676d4178c3ecd7108e5449f33d68135b is on main. Not changed: the open decision on who may add or remove people keeps its default (any person).

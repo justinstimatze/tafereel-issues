@@ -1,0 +1,2 @@
+b9480d0854859a272bf91149e7f07536
+Closes the verifier's two-step takeover (remove a person, re-add the id under another key): removed people are retired with their key in the policy and return only with it. TestARemovedPersonReturnsOnlyWithTheirOwnKey passes; 6 mutants killed (rekey of a retired id, removal without retiring, dropping a retired id, WritePolicy's auto-retire, leaving the list on return, the one-step key guard). make check green.
