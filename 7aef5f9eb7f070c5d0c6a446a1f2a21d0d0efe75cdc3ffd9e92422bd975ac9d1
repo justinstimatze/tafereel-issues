@@ -1,4 +1,0 @@
-932b8ef4824137310b9a021e2e5423d6
-The CLI patch refuses a section named without its text
-
-`tafereel patch -section done-when -text ...` wrote an empty section: patch takes its text only after `=` in -section and dropped -text, so a repair blanked the done-when instead of being refused.

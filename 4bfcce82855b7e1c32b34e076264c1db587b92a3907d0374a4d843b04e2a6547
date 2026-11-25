@@ -1,0 +1,2 @@
+edb24a884df51f77997e81ad7c34e681
+TestTheCLITakesAShortNameForTheTask: `patch -section spec -text lost` is refused with "-section wants name=text". The mutant replacing that check with `_ = ok` fails it (key_test.go:45, the patch was written). make check green; pushed to main.
