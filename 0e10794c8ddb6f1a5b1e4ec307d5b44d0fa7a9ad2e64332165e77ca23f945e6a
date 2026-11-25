@@ -1,2 +1,0 @@
-7dbab9f8c960feef33b0c0f3efda9a70
-Run `go test ./cmd/tafereel -run TestVerifySyncsFirstEvenWhenNoSyncIsDue -count=20` from the code checkout inside a container, as one command with nothing chained, and record how many of the 20 runs failed and the first failure's message. This feeds flaky-verify-sync-cleanup: whether the temp-dir cleanup failure reproduces on a fresh filesystem. Read-only: change no code.
