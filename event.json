@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"flag-holder-claim-rewrite","fence":1,"ref":"commit:50332b2b104b520d51b0f83efa84918c24a6ab0a","texts":{"text":"d727e72746386fea6eda5da21562cb7cfb71b96657b0aed7e89fd6d4fae4bf4d"}}
+{"v":1,"kind":"patch","task":"flag-holder-claim-rewrite","section":"done-when","base":"fa520ff6c54a4c3cc75e863ec3314faec64743b6","fence":1,"texts":{"text":"d6b270ad884c349ed7e8d7d6b52c268a7979005879c1ad02a7fed9b6877a45f0"}}
