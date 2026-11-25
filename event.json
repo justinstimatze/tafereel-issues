@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"refuse-key-shaped-text","fence":1,"ref":"commit:f45c999bf85dcc7b60262164b32f5c680c445819","texts":{"text":"15e9a79d4e7265e5b58ddfdf08d7c4fe6e041327f46d1ab97e9528cfdae73470"}}
+{"v":1,"kind":"patch","task":"refuse-key-shaped-text","section":"done-when","base":"7c36654ff5e0ea08f063740e1c7d8b83d19ea2c6","fence":1,"texts":{"text":"c5cfd4be91f81198a22a61f10c796feea982f2041fdb87a23f60e30420336e93"}}
