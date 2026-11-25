@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"flaky-verify-sync-cleanup","fence":1,"texts":{"text":"919cf495a45816b2aab242c2c901142cae55ef0af89000d886ac7bde0e6943b7"}}
+{"v":1,"kind":"file","task":"drop-agent-run","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"fc6f7815c5161cdde2eae31837f3433d32770b89bdd976950fdd2db8219a4248","sections.spec":"02ac82c23a5d7b4e5561dd24007374890a7e6dc45492a93da14f29a0352ae632"}}
