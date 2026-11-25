@@ -1,6 +1,0 @@
-5e7dff793a5a284d60aacdb2ee437ae2
-Retiring an agent pins its lane tip, so a leaked key cannot backdate past it
-
-Gated: do this before an enrolled agent's secret sits in a CI store next to a push token (the GitHub Action on tafereel-issues is the first such host). Until then leave it unready.
-
-`grant -agent x -retire` sets RetiredAt, and Can compares each event's own signed time against it (internal/kernel/policy.go), so whoever holds the leaked key and can push may stamp writes before the retirement. Make -retire sync first, then record the agent's lane tip(s) in the delegation; readers drop any commit on that agent's lanes that is not an ancestor of a pinned tip, whatever time it carries (internal/kernel/reader.go readRange walks commits by oid already). Commit ancestry is content-addressed, so it cannot be backdated. Cost: a legitimate write that lands between the retiring person's sync and the policy write is dropped; say so in the refusal reason. Expiry keeps its signed-time gap: there is no moment to pin.
