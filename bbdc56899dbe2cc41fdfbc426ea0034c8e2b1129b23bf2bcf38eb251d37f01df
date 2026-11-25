@@ -1,2 +1,0 @@
-632386e84998b1676800f464e41d7645
-Done, waiting on a verifier. The client appends Linear's extensions.userPresentableMessage to the error. render cuts a spec first line over 512 characters at a word with an ellipsis and leads the description with the whole line; Sections reads that back as the same spec. Limit, recorded in PLAN: a later spec edit reaches Linear as a comment. Verifier: run go test ./internal/linear -run 'TestALinearErrorCarries|TestASpecLineTooLong' and check both commits are on main.
