@@ -1,0 +1,2 @@
+1d58e0d89a594f9a3386413cbb870d1a
+Watchdog tested: backdated clean mark gave one notice, none on a repeat, none after a simulated sleep, cleared on a clean mark. Live: a push failed in the 16:50 run, the 16:55 watchdog raised the notice. PLAN box in this commit.
