@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"verify-names-citation-fix","section":"done-when","base":"2d5e96d8a3d5c05693d39a348a50c4ef67bf8cd6","fence":1,"texts":{"text":"ba510bad6b02a4beb4bd82fb5a341f9860d7a87c9d1741350812e5fffbe8d614"}}
+{"v":1,"kind":"status","task":"verify-names-citation-fix","fence":1,"status":"Backlog"}
