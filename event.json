@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"flaky-verify-sync-cleanup","section":"done-when","base":"8ebbd026a95e35ef2aa502131ccf55c0505ace45","fence":3,"texts":{"text":"d8c742a74e12dff5de13380d49831f2b89ca6a2c1fae65d3e2b12bacdac95f94"}}
+{"v":1,"kind":"status","task":"flaky-verify-sync-cleanup","fence":3,"status":"Backlog"}
