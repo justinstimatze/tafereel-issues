@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"cli-patch-needs-text","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"cli-patch-needs-text","fence":1,"ref":"commit:02bc356524ea72b5253b57018d6e86a71c3ba286","texts":{"text":"4bfcce82855b7e1c32b34e076264c1db587b92a3907d0374a4d843b04e2a6547"}}
