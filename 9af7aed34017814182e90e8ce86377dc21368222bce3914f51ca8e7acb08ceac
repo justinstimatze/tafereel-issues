@@ -1,2 +1,0 @@
-780bf995d3712537a0061bcf0dd75a31
-Follow-up after verify: the notice goes before any disk write and cron discards the watchdog's output, because a full disk kills a cron line that appends to the log. A dispatch message to the tafereel session was added. Run by hand at 17:15: desktop notice and dispatch message both arrived.

@@ -1,0 +1,4 @@
+e2d826daf1aa21398232e7b8d614db5b
+A filing with a title section is refused and told where the title goes
+
+An agent filed tasks with a `title` section, which nothing reads: the backlog, the pulse and the Linear issue take the spec's first line as the title, so those tasks showed spec prose as their title and one Linear create failed on a 776-character title.

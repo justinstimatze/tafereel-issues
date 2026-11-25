@@ -1,0 +1,2 @@
+a2e7cbde62991e2e6b34d3bafa5fa9cf
+- [ ] Filing or patching a section named title is refused with a message saying the title is the spec's first line, through the gate so the CLI and MCP refuse alike, tested
