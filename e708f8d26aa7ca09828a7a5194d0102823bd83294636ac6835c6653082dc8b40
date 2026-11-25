@@ -1,0 +1,2 @@
+5c5d1464be09b48adeb16925864a1333
+- [x] a test where fleet A raises a tangle and releases before fleet B pulses still shows the tangle to B, once · path:internal/kernel/tangle_test.go@912dc72bca4525120ae83f202466709675caf2ec

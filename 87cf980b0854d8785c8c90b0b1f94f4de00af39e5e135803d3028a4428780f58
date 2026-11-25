@@ -1,2 +1,0 @@
-8cabfac2f772a413253b9b81c040dc1e
-go test ./internal/kernel -run Tangle: ok. TestATangleReachesTheOtherFleetAfterTheFirstReleasesOnce passes, and each guard (head refs in the cursor, overlap in time, cut to end, already-shown key) turns it red when removed. make check: all 8 packages ok.
