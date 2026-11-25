@@ -1,4 +1,0 @@
-8f38db210effb9aeb4a4fe3f1bd4b3ff
-Evidence citing a commit the checkout lacks says to fetch it
-
-The refusal for evidence whose commit: ref is not in the code checkout tells the agent to "cite as kind:value", advice for a malformed ref, though the ref is well formed. Pilot agents hit it about a dozen times. The next step should say to fetch the commit into that checkout (git -C <checkout> fetch) and retry, or cite a run when the commit lives in another repository.
