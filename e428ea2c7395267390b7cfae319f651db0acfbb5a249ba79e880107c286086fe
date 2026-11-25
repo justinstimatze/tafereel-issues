@@ -1,0 +1,4 @@
+04c3f91bc379211c5fcecbe0ea97026c
+An agent's own release is not reported to it as missed
+
+After a release, the agent's next write on the task (an evidence it forgot, a comment) came back with its own handoff and the lease it handed back listed as "changed since your last read". Appends and claims already record the agent's own writes as read; the release did not.

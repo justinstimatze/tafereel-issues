@@ -1,0 +1,2 @@
+9fcee03a3b46bc25c935a4f226c7ef56
+- [ ] After an agent reads, claims and releases a task, its next diff of that task is empty, tested and mutation-checked
