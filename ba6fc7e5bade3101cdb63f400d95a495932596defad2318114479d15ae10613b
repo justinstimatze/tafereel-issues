@@ -1,3 +1,0 @@
-12b20c01cce389d163f6b57cc43855a3
-- [x] A claim rewrite outside a lease by an agent that held the task earlier sets the mark and does not clear it; one by an agent that never held it clears it (contract-named fold test, mutation-checked) · path:internal/kernel/rewrite_test.go@e9210a061438cacd08eb37b9668e2a4ad6497e37
-- [x] DESIGN.md and PLAN.md say so, make check green, pushed to main · commit:e9210a061438cacd08eb37b9668e2a4ad6497e37
