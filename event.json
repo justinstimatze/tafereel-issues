@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"drop-agent-run","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"drop-agent-run","fence":1,"ref":"commit:d80e1f045edaff60bee02ccbf322531dcff36597","texts":{"text":"d46d90ef44b3ab7e2f7d7c016a4199894e83273e57570f95d7b27fbced29745f"}}
