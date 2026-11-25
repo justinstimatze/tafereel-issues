@@ -1,2 +1,0 @@
-fa7e1b41161aecea1393f19844cc17bf
-Built and pushed (commit f34cf8f). tafereel mcp stats its own executable at start (Config.Binary, set from os.Executable in cmd/tafereel/main.go). The logCalls middleware appends a note to every tool result once the size or modification time differs. If the binary is missing at start, the check is turned off. Verifier: read rebuilt() in internal/mcpserver/server.go and run internal/mcpserver/rebuilt_test.go. Sessions already running keep the old server and won't show the note until their first restart after this build.
