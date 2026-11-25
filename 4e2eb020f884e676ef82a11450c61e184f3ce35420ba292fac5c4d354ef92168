@@ -1,2 +1,0 @@
-bf012c94fecc0f72ec56ef57ef9fb6e3
-Done on main (a81665c). The export's decisions now carry kind "fenced" for an unfinished task whose verdict stopped counting while some of its events were fenced out, naming the repair. It is in the export, so the dashboard and status-line panel see it; pulse does not list decisions at all, so it is not there. Verifier: go test ./internal/view -run TestAnExportRaisesAVerdictLostToFencedWork, and check docs/export.schema.json names kind fenced.
