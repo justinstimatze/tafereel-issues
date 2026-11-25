@@ -1,2 +1,0 @@
-6f352fcfd38d231e3403ffc9a617b642
-TestTaskWithoutDoneWhenFilesButCannotBeQueued: a task filed with done-when 'brief p95 under 5 ms' is refused by CheckReady with ErrNoDoneWhen naming '- [ ]'; mutant (the item-count check made unreachable: == 0 to < 0) turns it red. MCP fixtures that readied plain-line done-whens were rewritten as checklists. make check green.
