@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"refuse-key-shaped-text","section":"done-when","base":"fbad03a3470b704c40fb13b75434e337c58e764a","fence":1,"texts":{"text":"9c160666ba708972b344795d2346d6ee9c20278cf3dd9b4d575a7834629f7110"}}
+{"v":1,"kind":"status","task":"refuse-key-shaped-text","fence":1,"status":"Backlog"}
