@@ -1,4 +1,0 @@
-6762040b7db7dcf5f1b110dce9aad46f
-Verifying a task with no ready or claimed marker keeps its lease history
-
-The done marker chained to the ready marker or the verifier's claim. A task with neither (taken off the queue, or a verdict that stopped counting and was replaced) got a done marker with no parent, so the fold fenced out the worker's ticked done-when and evidence, and the verdict stopped counting. Two tasks here and three on the pilot fleet were hit.

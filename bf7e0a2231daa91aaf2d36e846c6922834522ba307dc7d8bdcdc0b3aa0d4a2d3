@@ -1,3 +1,0 @@
-9b2242cd03b20da4db818bac36181a99
-- [ ] Verifying a task off the queue leaves the worker's leased work counted after Done, tested and mutation-checked
-- [ ] The tasks already hit in this workspace are Done again
