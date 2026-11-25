@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"next-skips-own-release","section":"done-when","base":"41f6e4d0d55374673a720a52ee653428779c78be","fence":1,"texts":{"text":"dddeaa7166a229089350155141f17fe8c0f22f2505b7d4e7b927d71848497a37"}}
+{"v":1,"kind":"status","task":"next-skips-own-release","fence":1,"status":"Backlog"}
