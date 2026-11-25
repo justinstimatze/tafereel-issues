@@ -1,2 +1,0 @@
-4bf7c7ff98ed084ebbc3814f77dcca65
-TestABlindPatchSaysItLandsContestedNamingTheCurrentVersion (internal/gate/causes_test.go) passes; make check green across 8 packages. Mutation-checked: disabling the base comparison in gate.Append leaves the blind patch with no note and the test red. The note reaches MCP (WriteOut.Note) and the CLI (note: lines).
