@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"agent-run-runner","fence":1,"texts":{"text":"438e3d3ef769f89c30ae9f17ff8901b3c181f0e2ed4015a2326fbeeedb8c97e5"}}
+{"v":1,"kind":"file","task":"export-waiting-on-main","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"5a0f5409f4983f719c919202878f0b7e6ef6184a98194ba39571f255795e0784","sections.spec":"b686c102b97a38357d59dc3c7c442eaff6edeffb8ce203f2e23a6417f07fe472"}}
