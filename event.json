@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"server-memory-limit-and-compact-verdicts","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"07f416a9ce62b112910d019566fcf58f88be6557d74916eacead0ee09f15ba62","sections.spec":"3536ef1818a26a0395c840880f7fcbe27d3a7214fa898ceff80daf242d55e3ef"}}
+{"v":1,"kind":"status","task":"server-memory-limit-and-compact-verdicts","fence":1,"status":"In Progress"}
