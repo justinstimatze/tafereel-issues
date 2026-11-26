@@ -1,6 +1,0 @@
-5de669450ffaecebd3310147f757df17
-Done in commit 94e60d66 on main. A task's fold now depends only on its own events (internal/kernel/order.go). kernel.Refold (refold.go) folds the touched tasks against the rest. The server's reader runs Slim (slim.go): finished tasks held slim, an index instead of events and texts, refolds per task, and Whole for a named finished task. Snapshots now record their tips, so a slim reader refolds from an older one.
-
-Verifier, check first: (1) run TestATaskFoldedAgainAloneMatchesTheWholeFold and TestASlimReaderMatchesAFullReadAfterEveryWrite. (2) Remove one fallback in Refold and see a test go red. (3) The PLAN M2.5 bullet carries the measured numbers.
-
-Left, as recorded under Limits there: a cold start still folds everything once. The open tasks' texts are the floor, about 40 MB live. Live servers pick this up only after a restart.
