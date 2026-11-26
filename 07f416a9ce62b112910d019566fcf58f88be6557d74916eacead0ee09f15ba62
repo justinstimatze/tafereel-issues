@@ -1,4 +1,0 @@
-f13f408667dfa3b8cb17ed0f62cfbccc
-- [ ] the verdict cache keys an entry by a fixed-size digest and loads its file only when a signature is first looked up, tested
-- [ ] after a refold the server sets a soft memory limit a little above the live heap, and leaves one the operator set through GOMEMLIMIT alone, tested
-- [ ] server RSS on the 5,704-task copy measured before and after and recorded in PLAN.md; make check green
