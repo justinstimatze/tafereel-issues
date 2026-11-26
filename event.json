@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"server-memory-limit-and-compact-verdicts","section":"done-when","base":"246163803754e07b4219814ffc5256916eb63257","fence":1,"texts":{"text":"a035c269140465aef881d86530572ff644cc289b6d4991102a6ef4296a532100"}}
+{"v":1,"kind":"status","task":"server-memory-limit-and-compact-verdicts","fence":1,"status":"Backlog"}
