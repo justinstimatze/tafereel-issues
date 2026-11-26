@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"server-per-task-refold","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"server-per-task-refold","fence":1,"ref":"commit:94e60d6601edadfa02f6932cc7ee633316eb536a","texts":{"text":"f89f00ddfa8f34e9825459eb8c017fc2c637212f5ef043e86d467a86a785a43b"}}
