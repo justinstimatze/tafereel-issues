@@ -1,0 +1,5 @@
+109368cfad7b1ec79e29a247caa871d9
+- [x] a cached event no longer keeps its commit's bytes alive, tested · path:internal/kernel/memory_test.go@218ae2dd0a91bbf2c72c9189fd1a6f9980355332
+- [x] the snapshot is encoded straight to its file, with no whole-snapshot buffer, tested · path:internal/kernel/memory_test.go@218ae2dd0a91bbf2c72c9189fd1a6f9980355332
+- [x] the MCP server returns freed memory to the OS after a read that refolded, tested · path:internal/mcpserver/memory_test.go@218ae2dd0a91bbf2c72c9189fd1a6f9980355332
+- [x] RSS of a server-like cold read before and after, measured on a 5,700-task workspace and recorded in PLAN.md; make check green · commit:218ae2dd0a91bbf2c72c9189fd1a6f9980355332
