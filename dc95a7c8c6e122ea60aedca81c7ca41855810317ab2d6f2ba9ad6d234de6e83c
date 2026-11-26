@@ -1,2 +1,0 @@
-01ae8f4f61c7ea577b3fce6241a12e16
-Shipped in commit 204b4ef1. Verified records are keyed by sha256 of "<oid> <pub hex>" and loaded on the first has/add (snapshot.go Verified.load); releaseMemory in mcpserver/server.go frees memory and sets debug.SetMemoryLimit to 1.25x live + 32 MB unless GOMEMLIMIT is set. Measured gain is small (194 to 188 MB) because the incremental fold's caches are most of what is live; the payoff is once the server keeps only open work. Verifier: run the two tests named in PLAN.md M2.5 and check the GOMEMLIMIT branch.
