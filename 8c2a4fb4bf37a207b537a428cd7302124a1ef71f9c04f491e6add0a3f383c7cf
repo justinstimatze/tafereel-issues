@@ -1,0 +1,2 @@
+8f818e34f8a38766cfd760420753a731
+Done in commit b62bbdb0 on main. internal/gate/cite.go now refuses a home-relative or absolute path: citation, with or without a checkout. The reason names the fix: cite it relative to the code root, or as fact: or url:. I chose refusing over resolving ~ because a ~ path means a different file on each verifier's host. Verifier: run TestAHomeRelativeOrAbsolutePathCitationIsRefusedWithTheFix, then drop the strings.HasPrefix(p, "~") check and watch it go red.
