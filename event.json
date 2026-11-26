@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"mcp-server-memory","fence":1,"ref":"commit:218ae2dd0a91bbf2c72c9189fd1a6f9980355332","texts":{"text":"1d1ad65fd14cb84295f1d54a8d7388eec760be5d8374d6209e464ba0f2914bbf"}}
+{"v":1,"kind":"patch","task":"mcp-server-memory","section":"done-when","base":"478f7b8d841703f01656d4a997b8b05c315ca1bd","fence":1,"texts":{"text":"a8f88a005ee14a85b5656135729509151d961eaca87f3c378bd2a7c9127bb388"}}
