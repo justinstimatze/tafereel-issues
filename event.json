@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"server-memory-limit-and-compact-verdicts","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"server-memory-limit-and-compact-verdicts","fence":1,"texts":{"text":"dc95a7c8c6e122ea60aedca81c7ca41855810317ab2d6f2ba9ad6d234de6e83c"}}
