@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"server-memory-limit-and-compact-verdicts","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"server-memory-limit-and-compact-verdicts","fence":1,"ref":"commit:204b4ef195c54b122721f153ef763275bc5e7053","texts":{"text":"71171b6bcd5754cb39719d7f3d4ed4dd282450fe71d472c7984099f26a684dad"}}
