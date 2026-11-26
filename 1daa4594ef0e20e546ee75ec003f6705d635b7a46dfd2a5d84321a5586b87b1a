@@ -1,4 +1,0 @@
-d5a1812f4c7c543473e70d69738132f0
-- [x] next passes over a ready task whose done-when is fully ticked; a test shows it · path:internal/kernel/take_test.go@763a478543e255c977b42adf9773e31261d35042
-- [x] next passes over a ready task whose status says it waits on merge to main; a test shows it · path:internal/kernel/take_test.go@763a478543e255c977b42adf9773e31261d35042
-- [x] A verifier can still claim and verify such a task · path:internal/kernel/take.go@763a478543e255c977b42adf9773e31261d35042
