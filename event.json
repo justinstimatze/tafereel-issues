@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"mcp-server-memory","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"mcp-server-memory","fence":1,"ref":"commit:218ae2dd0a91bbf2c72c9189fd1a6f9980355332","texts":{"text":"1d1ad65fd14cb84295f1d54a8d7388eec760be5d8374d6209e464ba0f2914bbf"}}
