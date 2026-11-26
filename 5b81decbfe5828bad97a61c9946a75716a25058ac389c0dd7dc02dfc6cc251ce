@@ -1,0 +1,4 @@
+a288e4b2c905c686ae910ecfbd2ee215
+- [ ] next passes over a check whose commits main lacks and offers it once they land, tested
+- [ ] next passes over a task with an unfinished blocker, named either in its blocked-by or in the blocker's blocks, and offers it once the blocker is finished, tested
+- [ ] both are counted as waiting in next's refusal and still claimable by name; make check green

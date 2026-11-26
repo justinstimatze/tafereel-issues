@@ -1,0 +1,4 @@
+df8254db345f03697dfe312ba12a444b
+next offers work no agent can do yet, so each agent claims it, finds it cannot start and releases it.
+
+Two cases: a check (Merged or Verify) whose cited commits the checkout's main branch lacks, which no verifier can pass until a promotion to main (the export already lists these as waiting_on_main); and a task with an unfinished blocker, named in its own blocked-by or in another task's blocks list (the Linear import fills blocks). next should pass over both, count them in its refusal as waiting, and still let an agent claim either by name.
