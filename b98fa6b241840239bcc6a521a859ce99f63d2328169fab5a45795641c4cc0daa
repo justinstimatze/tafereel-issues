@@ -1,0 +1,2 @@
+418584e7c6fa72bd72c18f370802bdb7
+After the tafereel binary was rebuilt, an agent's MCP session lost every tool mid-loop. The server already notes a rebuild on each result. Find what dropped the tools (the client, the server exiting, or the menu changing) and make a rebuild leave a running session's tools in place, or say plainly that the session needs a reconnect.

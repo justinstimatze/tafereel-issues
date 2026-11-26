@@ -1,4 +1,0 @@
-4c40aeac344f8b1a443604ba7fb47b5e
-A path citation written as path:~/... does not resolve: the check looks for it relative to the code root, so the citation is refused or reads as missing. Agents write home-relative paths naturally.
-
-Either resolve ~/ against the home directory, or refuse it with a reason that says to cite a path relative to the code root.

@@ -1,0 +1,3 @@
+45a4ba18836808520e88e0c6b6c52b58
+- [ ] The cause of tools vanishing after a rebuild is found and recorded
+- [ ] A running server keeps its tools after its binary is rebuilt, or every result says to reconnect; a test shows it
