@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"next-skips-blocked-and-unpromoted","fence":1,"texts":{"text":"00c72afd4e273e529c26014671a19b81397bb2e4e53e04295e209d8165cf531a"}}
+{"v":1,"kind":"file","task":"mcp-server-memory","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"018fe510fe65d4ce7ebdae46f9237255bc9a728d0927e4341e678c72e0d8ef0b","sections.spec":"3e15b1f69f6e03525443bcd66521ea3e1894731fbf4275c387dba7fc52f9275c"}}
