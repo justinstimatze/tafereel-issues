@@ -1,0 +1,2 @@
+a659f5a1f666677ce8a6decb97bf67f2
+make check green. New tests TestNextPassesOverATaskUntilItsBlockerIsFinished, TestNextPassesOverACheckAPromotionHasNotReleased (kernel) and TestNextWaitsForAPromotionToMainBeforeOfferingACheck (gate) pass; 8 mutants killed: each skip dropped, a finished blocker still blocking, a missing blocker blocking, a finished task's blocks still counting, blocks ignored, short names unresolved, the gate not asking main.
