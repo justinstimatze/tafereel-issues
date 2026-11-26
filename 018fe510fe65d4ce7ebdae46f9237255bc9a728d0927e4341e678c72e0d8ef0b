@@ -1,0 +1,5 @@
+1cce1b7996a243164e8ca57855489aeb
+- [ ] a cached event no longer keeps its commit's bytes alive, tested
+- [ ] the snapshot is encoded straight to its file, with no whole-snapshot buffer, tested
+- [ ] the MCP server returns freed memory to the OS after a read that refolded, tested
+- [ ] RSS of a server-like cold read before and after, measured on a 5,700-task workspace and recorded in PLAN.md; make check green

@@ -1,2 +1,0 @@
-96fe6d352a2303a148244afb478f08db
-Shipped in commit 60bbae5a. next counts as waiting, and skips, a task an unfinished task blocks (its blocked-by, or another task's blocks, by id or short name) and a check whose cited commits main lacks (the gate fills Pick.Unpromoted from WaitingOnMain against -code). Both stay claimable by name. Check first: internal/kernel/take.go blockedTasks and the switch in ClaimNext; internal/gate/gate.go Next. Limits are in PLAN.md: no -code means no promotion skip, and a blocker never imported blocks nothing.
