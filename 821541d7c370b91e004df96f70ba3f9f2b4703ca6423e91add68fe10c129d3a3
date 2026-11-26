@@ -1,2 +1,0 @@
-78eccf671f9eea52452e6a991d4088c9
-Done in commit 763a4785 on main. checking() in internal/kernel/take.go now counts In Review and a fully ticked, cited done-when as waiting to be checked, alongside Merged and Verify. So next keeps such tasks from workers and from their builder, and offers them to another verifier. Verifier: run TestNextKeepsWorkWaitingOnMergeOrFullyTickedForAVerifier and the other TestNext tests, and drop "In Review" from the list to see it go red. Limit, recorded in PLAN: the status names are fixed; a workflow naming its merge wait differently is not read.
