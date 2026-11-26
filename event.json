@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-skips-work-waiting-on-merge","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"next-skips-work-waiting-on-merge","fence":1,"ref":"commit:763a478543e255c977b42adf9773e31261d35042","texts":{"text":"9e17302a42e822e1283b3dedbbf19c6ad806e5bf3092feaec71d5c50edbe9325"}}
