@@ -1,0 +1,6 @@
+c95e81a5691917c257a620a68ee4dc68
+- [x] A randomized test folds histories (skewed clocks, cross-task lane chains, reopens, redactions, fences, late filings, keys) whole and per task and gets the same bytes; mutation-checked · path:internal/kernel/refold_test.go@94e60d6601edadfa02f6932cc7ee633316eb536a
+- [x] The server's reader refolds only touched tasks and holds no event or text cache; a test compares it with a fresh full read after random writes · path:internal/kernel/slim_test.go@94e60d6601edadfa02f6932cc7ee633316eb536a
+- [x] A finished task named by brief, diff or log reads whole · path:internal/mcpserver/slim_test.go@94e60d6601edadfa02f6932cc7ee633316eb536a
+- [x] RSS per server measured on the 5,700-task copy, before and after, in PLAN.md · path:PLAN.md@94e60d6601edadfa02f6932cc7ee633316eb536a
+- [x] DESIGN.md says how the order and the server's state work · path:DESIGN.md@94e60d6601edadfa02f6932cc7ee633316eb536a
