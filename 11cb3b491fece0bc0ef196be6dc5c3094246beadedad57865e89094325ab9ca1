@@ -1,8 +1,0 @@
-8535b657e7aa734a2d55450d5824c30b
-An MCP server holds every lane's events and every text it ever read, and refolds all of them on each change, so its live heap grows with history (about 140 MB on a 5,700-task workspace). Make a refold per task.
-
-An event's lane dependency becomes the nearest earlier event of its own task in its lane, so one task's fold depends on its own events alone. Orphans list grouped by task.
-
-kernel.Refold folds only the tasks a change touched, against the previous state. It falls back to a full fold when a budgeted objective, a short-name collision, a policy move or a rewritten lane is involved.
-
-The server's reader keeps a task-to-event index and a text-hash-to-blob index instead of the events and texts. Finished tasks are held slim (no evidence, comments, handoffs or section history) and folded whole from git when a tool names one.

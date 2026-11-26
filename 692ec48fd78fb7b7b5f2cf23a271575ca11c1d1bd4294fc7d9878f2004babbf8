@@ -1,6 +1,0 @@
-1d4e7afa08620934b93a34817661f525
-- [ ] A randomized test folds histories (skewed clocks, cross-task lane chains, reopens, redactions, fences, late filings, keys) whole and per task and gets the same bytes; mutation-checked
-- [ ] The server's reader refolds only touched tasks and holds no event or text cache; a test compares it with a fresh full read after random writes
-- [ ] A finished task named by brief, diff or log reads whole
-- [ ] RSS per server measured on the 5,700-task copy, before and after, in PLAN.md
-- [ ] DESIGN.md says how the order and the server's state work

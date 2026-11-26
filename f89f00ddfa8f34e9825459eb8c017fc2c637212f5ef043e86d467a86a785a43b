@@ -1,0 +1,2 @@
+a5e72604ccb1d9775550f6a93c8304fa
+make check green. The per-task fold matches the whole fold over 2,000 random histories (1,233 refolded, 767 fell back, no mismatch). The slim reader matches a fresh full read after every write in 2 seeds of 50 random writes. 17 mutants killed, each by a named test in PLAN M2.5. Measured with a stdio driver on a 5,704-task copy: started after writes, the server settles at 76-77 MB RSS (peak 118 MB), from 176-187 MB (peak 288 MB). Cold, it settles at 100-110 MB, from 188-194 MB. A refold takes 10-18 ms; the whole read 130-160 ms.
