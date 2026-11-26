@@ -1,2 +1,0 @@
-15741d8194f93b38a69c17e886150f37
-make check green. New tests TestTheVerdictRecordLoadsOnlyWhenASignatureIsLookedUp (kernel) and TestReturningMemorySetsALimitAboveTheLiveHeapUnlessTheOperatorSetOne (mcpserver) pass, with TestATornVerdictLineIsIgnored adapted to the lazy load; 5 mutants killed (record loaded eagerly, lookup never loads, operator limit overridden, no limit set, limit below live heap). Measured by driving tafereel mcp over stdio on the 5,704-task scratch copy: 194 MB settled before, 188 MB after; peak 346 to 335 MB.

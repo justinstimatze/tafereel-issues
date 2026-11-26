@@ -1,0 +1,4 @@
+efe5e21aad5e8afe97f6429d03a80f06
+- [x] the verdict cache keys an entry by a fixed-size digest and loads its file only when a signature is first looked up, tested · path:internal/kernel/memory_test.go@204b4ef195c54b122721f153ef763275bc5e7053
+- [x] after a refold the server sets a soft memory limit a little above the live heap, and leaves one the operator set through GOMEMLIMIT alone, tested · path:internal/mcpserver/memory_test.go@204b4ef195c54b122721f153ef763275bc5e7053
+- [x] server RSS on the 5,704-task copy measured before and after and recorded in PLAN.md; make check green · commit:204b4ef195c54b122721f153ef763275bc5e7053
