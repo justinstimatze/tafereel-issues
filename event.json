@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"server-memory-limit-and-compact-verdicts","fence":1,"ref":"commit:204b4ef195c54b122721f153ef763275bc5e7053","texts":{"text":"71171b6bcd5754cb39719d7f3d4ed4dd282450fe71d472c7984099f26a684dad"}}
+{"v":1,"kind":"patch","task":"server-memory-limit-and-compact-verdicts","section":"done-when","base":"246163803754e07b4219814ffc5256916eb63257","fence":1,"texts":{"text":"a035c269140465aef881d86530572ff644cc289b6d4991102a6ef4296a532100"}}
