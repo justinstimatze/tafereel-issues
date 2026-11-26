@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"next-skips-blocked-and-unpromoted","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"5b81decbfe5828bad97a61c9946a75716a25058ac389c0dd7dc02dfc6cc251ce","sections.spec":"1904e26fc6c396f3e40658ae352a7d74909345f419fea4aa9fb79375beca9983"}}
+{"v":1,"kind":"status","task":"next-skips-blocked-and-unpromoted","fence":1,"status":"In Progress"}
