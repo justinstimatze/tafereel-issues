@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-skips-blocked-and-unpromoted","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"next-skips-blocked-and-unpromoted","fence":1,"ref":"commit:60bbae5a80c7c1975639a83b63a42bac6a09c9c8","texts":{"text":"de39225f8250cc2f5f239c6999bdd5aa81efc2512b7daae77ea5fc3f5200d4d8"}}
