@@ -1,0 +1,2 @@
+ffa40b26549fc28bc65a516a6b28b9d0
+make check green. TestNextKeepsWorkWaitingOnMergeOrFullyTickedForAVerifier: a worker is offered only the task with an open done-when line; the builder (a verifier) is offered nothing; another verifier is offered both In Review and the fully ticked task. 3 mutants killed. Claim by name is unchanged (TestNextOffersACheckOnlyToAVerifier still passes).
