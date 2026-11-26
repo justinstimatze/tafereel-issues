@@ -1,0 +1,2 @@
+a3f89a8dccc187bb97d54ecb2eff8cc6
+- [x] A path:~/... citation either resolves or is refused with a reason naming the fix; a test shows which · path:internal/gate/cite_test.go@b62bbdb0e230640f34702584f5541066fa5db354

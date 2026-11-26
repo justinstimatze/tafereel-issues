@@ -1,2 +1,0 @@
-be46a3e7fc44eb6ff62762ff3b34638d
-make check green. TestAHomeRelativeOrAbsolutePathCitationIsRefusedWithTheFix: path:~/notes/plan.md and path:/etc/hosts:3@abcdef1 are both refused on patch, with no checkout and with one, and the reason says to cite relative to the code root or as fact:/url:. 3 mutants killed.
