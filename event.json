@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"mcp-server-memory","section":"done-when","base":"478f7b8d841703f01656d4a997b8b05c315ca1bd","fence":1,"texts":{"text":"a8f88a005ee14a85b5656135729509151d961eaca87f3c378bd2a7c9127bb388"}}
+{"v":1,"kind":"status","task":"mcp-server-memory","fence":1,"status":"Backlog"}
