@@ -1,4 +1,0 @@
-a5ca225d6aa495d846f0f6338c290fad
-- [ ] next passes over a ready task whose done-when is fully ticked; a test shows it
-- [ ] next passes over a ready task whose status says it waits on merge to main; a test shows it
-- [ ] A verifier can still claim and verify such a task

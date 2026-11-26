@@ -1,4 +1,0 @@
-267388771208c45c25c6a21e542f8f1b
-next offered a task its holder had released with all work done and a status saying it waits only on its merge to main, and tasks whose done-when was fully ticked. Each such offer costs an agent a claim, a brief and a release for nothing.
-
-next (and claim's ready list) should pass over a task whose done-when is fully ticked or whose status is one the workflow marks as waiting on merge, leaving it to its verifier.
