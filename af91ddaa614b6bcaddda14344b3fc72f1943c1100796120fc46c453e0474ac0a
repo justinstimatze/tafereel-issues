@@ -1,0 +1,4 @@
+1191bd09159440ad3a6ea1e9dad04f32
+- [x] next passes over a check whose commits main lacks and offers it once they land, tested · path:internal/gate/promotion_test.go@60bbae5a80c7c1975639a83b63a42bac6a09c9c8
+- [x] next passes over a task with an unfinished blocker, named either in its blocked-by or in the blocker's blocks, and offers it once the blocker is finished, tested · path:internal/kernel/take_test.go@60bbae5a80c7c1975639a83b63a42bac6a09c9c8
+- [x] both are counted as waiting in next's refusal and still claimable by name; make check green · commit:60bbae5a80c7c1975639a83b63a42bac6a09c9c8
