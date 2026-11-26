@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"server-per-task-refold","section":"done-when","base":"e32282abce1d0b1794b78c02c033a556654e4d3e","fence":1,"texts":{"text":"caa2a10232b5f5e3d61e4a22905da1ce37303a79e2950b8fecd21c74677a2439"}}
+{"v":1,"kind":"status","task":"server-per-task-refold","fence":1,"status":"Backlog"}
