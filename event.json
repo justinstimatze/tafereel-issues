@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"sync-packs-refs","section":"done-when","base":"6e18ce4bb80af8834f77cd498b978d4470011065","fence":1,"texts":{"text":"c4b50b5f74038238ed7011773b452094ed475d45c1ad18447f3e5aa84e57feaf"}}
+{"v":1,"kind":"status","task":"sync-packs-refs","fence":1,"status":"Backlog"}
