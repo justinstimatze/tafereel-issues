@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"full-read-peak","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"full-read-peak","fence":1,"ref":"commit:f977d1bf244c297be2fb6d64eb1374196215d327","texts":{"text":"9e2fc4fcd85ba9b95401b089a3103a0353884cc3d7d750f07a4949c0092eea04"}}
