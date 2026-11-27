@@ -1,2 +1,0 @@
-657b6889b8d32df66ae0c9d0cc416ffe
-Sync ends with pack-refs --all when it moved refs (internal/kernel/remote.go packRefs). TestASyncThatMovedRefsLeavesNoneLoose passes; with the pack call removed it fails with 6 refs left loose. make check green. On a copy of a 14,158-ref clone: first pack 1.26 s, pack after 5 new refs under 10 ms, for-each-ref after 20 ms.

@@ -1,0 +1,3 @@
+b09e85be5f0c9087ce044df50e03b54b
+- [x] claim: a sync that moved refs leaves none of them loose (test) · path:internal/kernel/remote_test.go@25374a2f02176dc48d747bafcd8e528084b20932
+- [x] claim: PLAN.md M2.6 and DESIGN.md say syncs pack refs, with the measured numbers · path:PLAN.md@25374a2f02176dc48d747bafcd8e528084b20932
