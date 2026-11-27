@@ -1,0 +1,2 @@
+94abb665eef2943644c43a461268095a
+A clone tafereel manages never packs its refs: it runs git through plumbing with no maintenance, so every ref a sync brings in stays a loose file. A clone of a busy workspace (about 5,700 tasks) held 14,158 loose refs and no packed-refs, and each for-each-ref (one per pulse, brief and write) took 90 ms warm and 2.5 s cold. Packed, it takes 10 to 20 ms. A sync that moved refs should end by packing them: the first pack of that clone took 1.26 s, and a pack after a few new refs takes under 10 ms.

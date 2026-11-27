@@ -1,0 +1,3 @@
+d748c166a5c79814ea686f40bcf025cf
+- [ ] claim: a sync that moved refs leaves none of them loose (test)
+- [ ] claim: PLAN.md M2.6 and DESIGN.md say syncs pack refs, with the measured numbers
