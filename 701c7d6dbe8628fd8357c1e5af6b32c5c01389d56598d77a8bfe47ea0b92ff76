@@ -1,2 +1,0 @@
-3ac8583cb887ee40354054cf43151904
-make check green. TestTheSnapshotKeyIsTheKernelsSourceAndNothingElse kills 4 mutants (test files let in, a file left out, contents not hashed, a fixed key). Two binaries built from the same tree with different flags, on the 5,704-task copy, two rounds: the old key folds whole on the rebuilt binary (first pulse 16.5 s and 4.1 s, peak 199-200 MB); the new key loads the snapshot (0.8-1.0 s, peak 116-119 MB). Host load average about 30 during the runs.
