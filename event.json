@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"verdicts-reset-with-checking-code","fence":1,"texts":{"text":"869129695277fb4283fb9ca57c62600ae02952c7a52eb582bf21300cbced467e"}}
+{"v":1,"kind":"file","task":"sync-packs-refs","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"f3fefbd19e76ae8b44a76b8f7f7cb4be1966edd7980395dd93041529e7d274b9","sections.spec":"d0cda7dd96b783abc02fbcac5d547d501a505cee08aa5104648574a7708dc270"}}
