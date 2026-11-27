@@ -1,0 +1,2 @@
+215cff216aedeb1e4bbd8536b4aa4376
+The per-clone `verified` file is keyed by commit and key alone, so a fix to signature checking (sshsig, or how the kernel splits the signed bytes from a commit) leaves verdicts the old code passed trusted until someone deletes the file by hand. Key the file by the same fold-code id the snapshot uses.

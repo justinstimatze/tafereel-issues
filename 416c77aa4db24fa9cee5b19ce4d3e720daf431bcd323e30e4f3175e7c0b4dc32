@@ -1,0 +1,4 @@
+15a52c8ac879d542f39c2d659c848fc1
+- [ ] A verdict file written under another fold-code id is ignored and rewritten
+- [ ] The extra cost of rechecking every signature after a kernel change is measured on the 5,704-task copy and recorded in PLAN.md
+- [ ] PLAN.md's verdict-cache limit is removed
