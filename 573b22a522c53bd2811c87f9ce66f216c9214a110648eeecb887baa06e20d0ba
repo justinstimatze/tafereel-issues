@@ -1,0 +1,2 @@
+97c1fcf687cfe4a35c98d23c286c858c
+Done in 1901a102, waiting on a verifier. BinaryID became FoldID: internal/kernel/snapshot.go embeds the package's *.go files and hashes the Go version with every non-test file. The embedded tests are unused (go:embed has no exclude), costing 0.55 MB of binary. Check that nothing outside internal/kernel shapes the fold or the snapshot's JSON: the State types all live in kernel. Snapshots written by older binaries carry "binary", not "fold", so they miss once and are rewritten.
