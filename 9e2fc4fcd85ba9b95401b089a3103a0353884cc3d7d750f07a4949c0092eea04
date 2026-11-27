@@ -1,0 +1,2 @@
+a89734f986cd3be1427fe969daffa2a5
+make check green. TestAFullFoldRunsTheCollectorTightUnlessGOGCIsSet kills 3 mutants (no tight target, no restore, GOGC ignored). Cold slim read of the 5,704-task copy, snapshot deleted, 5 alternating runs each on a loaded host: peak RSS 184-238 MB (median 232) against 302-361 MB (median 310) before; live heap at the peak, profiled at GOGC=5, about 110 MB from about 150 MB; read time the same within noise (7-12 s).
