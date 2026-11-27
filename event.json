@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"sync-packs-refs","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"f3fefbd19e76ae8b44a76b8f7f7cb4be1966edd7980395dd93041529e7d274b9","sections.spec":"d0cda7dd96b783abc02fbcac5d547d501a505cee08aa5104648574a7708dc270"}}
+{"v":1,"kind":"status","task":"sync-packs-refs","fence":1,"status":"In Progress"}
