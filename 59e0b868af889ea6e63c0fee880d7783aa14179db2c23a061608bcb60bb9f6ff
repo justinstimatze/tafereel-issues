@@ -1,0 +1,4 @@
+80eccba911cd5aed43b79ef28911cddf
+- [ ] The snapshot key is a hash of the kernel's non-test source and the Go version; a test turns red if a kernel file is left out of it or a test file is let in
+- [ ] A rebuilt binary with an unchanged kernel loads the previous snapshot, measured on the 5,700-task copy with the server's start time and peak RSS in PLAN.md
+- [ ] DESIGN.md says what the snapshot is keyed by
