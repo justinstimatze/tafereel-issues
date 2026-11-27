@@ -1,4 +1,0 @@
-600dc9b7f13d46a21801d2d0e229357e
-- [x] A full fold runs the collector at a tight percentage and restores it after, unless GOGC is set; a test turns red when either is removed · path:internal/kernel/memory_test.go@f977d1bf244c297be2fb6d64eb1374196215d327
-- [x] A full read holds each event and each text index once · path:internal/kernel/reader.go@f977d1bf244c297be2fb6d64eb1374196215d327
-- [x] Peak RSS of a cold read on the 5,700-task copy, before and after, in PLAN.md · path:PLAN.md@f977d1bf244c297be2fb6d64eb1374196215d327
