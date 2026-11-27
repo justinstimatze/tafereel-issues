@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"verdicts-reset-with-checking-code","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"416c77aa4db24fa9cee5b19ce4d3e720daf431bcd323e30e4f3175e7c0b4dc32","sections.spec":"0c86a423ac4e546346234dd580405486945033aee4b0aca16bd325676ee07241"}}
+{"v":1,"kind":"status","task":"verdicts-reset-with-checking-code","fence":1,"status":"In Progress"}
