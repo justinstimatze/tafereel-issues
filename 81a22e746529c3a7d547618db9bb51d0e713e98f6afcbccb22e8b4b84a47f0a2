@@ -1,4 +1,0 @@
-49a0c6e8540e9ed4f26f9c769ed91f93
-The fold snapshot is keyed by the executable's path, size and mtime, so every rebuild discards it and every server restarted after one folds the whole workspace (the 232 MB, 7 s cold path on a 5,700-task copy). Of the last 276 commits, 161 left the kernel alone.
-
-Key the snapshot by the code that folds: a hash of the kernel package's own source (embedded) and the Go version. A rebuild that changes nothing in internal/kernel keeps the snapshot; any kernel change still drops it.
