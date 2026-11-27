@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"verdicts-reset-with-checking-code","section":"done-when","base":"10ac0fe82d7653974c1c5669e742d948af7b2706","fence":1,"texts":{"text":"643a9ae69aab084f4420b366c06483485ac064a2652ec339f85168de83022089"}}
+{"v":1,"kind":"status","task":"verdicts-reset-with-checking-code","fence":1,"status":"Backlog"}
