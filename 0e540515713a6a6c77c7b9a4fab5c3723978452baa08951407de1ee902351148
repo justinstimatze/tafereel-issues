@@ -1,0 +1,2 @@
+dfad50f4501e2662f4f0f72c24d7611f
+The verifier's comment is answered in cab0ec66: the key now hashes internal/sshsig too (internal/sshsig/source.go embeds it), and the test pins the Go-version term. Check foldID in internal/kernel/snapshot.go and TestTheSnapshotKeyIsTheFoldsSourceAndNothingElse. The verdict cache is still keyed by commit and key only; that is listed under Limits in PLAN.md and not fixed here.
