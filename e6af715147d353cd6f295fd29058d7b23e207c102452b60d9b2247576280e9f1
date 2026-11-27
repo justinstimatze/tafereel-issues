@@ -1,2 +1,0 @@
-9cf5d1668be983c3c738446989a62b57
-Built and pushed (commit 25374a2f). Sync packs refs after any sync that moved some; best effort, an error is ignored. For the verifier: run TestASyncThatMovedRefsLeavesNoneLoose, and remove the r.packRefs() call in Sync on an archive copy to see it fail. Not done: object repacking. A repack measured no end-to-end gain, so it was left out.

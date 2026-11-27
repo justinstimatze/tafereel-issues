@@ -1,0 +1,2 @@
+e3d87a0465f29e2cb78ea797d2ab7d33
+One MCP call read the workspace state up to six times: a comment listed every ref six times, about 46 ms each on a clone of 14,000 refs, and took 970 ms on a copy with no remote. A call should reuse its first read until this process moves a ref, then read again, so a write is still seen by the reads after it. Another process's write during the call is seen by the next call, as if it landed just after; writes stay conditioned on the refs they read.
