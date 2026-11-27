@@ -1,0 +1,4 @@
+6f9978dc1031f69f7e44caa635422df8
+- [x] A verdict file written under another fold-code id is ignored and rewritten · path:internal/kernel/snapshot_test.go@97e94bc882bf33de118c7bdcbe54eeae74c30950
+- [x] The extra cost of rechecking every signature after a kernel change is measured on the 5,704-task copy and recorded in PLAN.md · path:PLAN.md@97e94bc882bf33de118c7bdcbe54eeae74c30950
+- [x] PLAN.md's verdict-cache limit is removed · path:PLAN.md@97e94bc882bf33de118c7bdcbe54eeae74c30950
