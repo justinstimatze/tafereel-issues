@@ -1,3 +1,0 @@
-c335e4c738820e5f692a494fe5fb80c6
-- [ ] claim: a read-only call lists every ref once, and a write call twice, before and after its write (test)
-- [ ] claim: PLAN.md and DESIGN.md say how a call reuses its read, with the measured numbers
