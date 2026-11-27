@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"snapshot-survives-a-rebuild","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"snapshot-survives-a-rebuild","fence":1,"ref":"commit:1901a1021565679a25c8803512d7b66c21edb106","texts":{"text":"701c7d6dbe8628fd8357c1e5af6b32c5c01389d56598d77a8bfe47ea0b92ff76"}}
