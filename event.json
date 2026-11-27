@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"full-read-peak","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"8f5a907aa79137f76f830520ce2e3c49ea613a747293d4ca135b7779a9b93f75","sections.spec":"709cdf04ae840ef8acd840c6ac00abc472e2eec0948b2d613a08ad40762750f3"}}
+{"v":1,"kind":"status","task":"full-read-peak","fence":1,"status":"In Progress"}
