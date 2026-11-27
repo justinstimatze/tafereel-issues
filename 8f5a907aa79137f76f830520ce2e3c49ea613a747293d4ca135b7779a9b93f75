@@ -1,0 +1,4 @@
+e5bd8939572672211f2d9e5e4dc27dda
+- [ ] A full fold runs the collector at a tight percentage and restores it after, unless GOGC is set; a test turns red when either is removed
+- [ ] A full read holds each event and each text index once
+- [ ] Peak RSS of a cold read on the 5,700-task copy, before and after, in PLAN.md

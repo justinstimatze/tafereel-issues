@@ -1,0 +1,4 @@
+014d7cf69654baaa37a0caa32d199db2
+A full read (a cold start, or a refold that falls back: a policy change, a rewritten lane, a budgeted objective) peaks at about 330 MB RSS on a 5,700-task workspace, though at most about 143 MB is live: the collector runs at its default and lets garbage reach twice the live heap. The live heap also holds every event twice (each lane's slice and the slice handed to the fold) and every text index twice (per store and merged). Several servers folding at once after one policy change multiply the peak.
+
+Run the collector tight during a full fold unless the operator set GOGC, read events once, look texts up across the stores without merging them, and measure the peak.
