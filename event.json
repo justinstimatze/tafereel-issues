@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"snapshot-survives-a-rebuild","section":"done-when","base":"133df87181b4621d736f11f1480d5b0177200d8e","fence":2,"texts":{"text":"dc66885b3101883b494015ec9555e7881321671e147ccfcec118af6095351792"}}
+{"v":1,"kind":"status","task":"snapshot-survives-a-rebuild","fence":2,"status":"Backlog"}
