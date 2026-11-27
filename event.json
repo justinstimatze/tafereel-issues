@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"sync-packs-refs","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"sync-packs-refs","fence":1,"ref":"commit:25374a2f02176dc48d747bafcd8e528084b20932","texts":{"text":"dc878a13c63ab65aeb9cba5a968c4e23c3ee12b40f6b2e801210887cd0b21500"}}
