@@ -1,2 +1,0 @@
-61ee9f952899a9a42bb4e467e3056865
-readLocked reuses the call's first read while kernel.RefMoves (bumped on every update-ref) stands still. TestACallListsTheRefsOnceUntilItWrites passes, as does TestAQuestionShowsInTheBriefUntilAnswered (reads after its own write); 4 mutants killed (reuse off, counter check dropped, per-call reset dropped, counter bump dropped). make check green. Traced comment on a remote-less copy of a 14,000-ref clone: 970 ms / 55 git processes / 6 whole listings before, 447 ms / 47 / 2 after.
