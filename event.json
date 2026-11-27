@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"one-read-per-call","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"cd85171634db2bb4ac34a0f392858ee2306b78e190253cc9719dc629f12412e3","sections.spec":"07db6e195ce7f7e2d1c8d542cf097c76773f2fec9c64c3b705b144d547d9432d"}}
+{"v":1,"kind":"status","task":"one-read-per-call","fence":1,"status":"In Progress"}
