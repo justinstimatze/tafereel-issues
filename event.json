@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"one-read-per-call","fence":1,"ref":"commit:afb3b780a1f5f185b9589e9f22d4ce9fab27a26a","texts":{"text":"d1e70af7b729f95b3155bde8bbde1472ea6d948cedb88fc8000349d9e3cf1028"}}
+{"v":1,"kind":"patch","task":"one-read-per-call","section":"done-when","base":"57c221bf06256dd11c07aaaf4b6e1ba5f5271724","fence":1,"texts":{"text":"115e1b961dd1b082f43563f5e38090dcd8e596d0fc8c06eb59e985a1b8ab2b09"}}
