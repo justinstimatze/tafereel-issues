@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"snapshot-survives-a-rebuild","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"59e0b868af889ea6e63c0fee880d7783aa14179db2c23a061608bcb60bb9f6ff","sections.spec":"81a22e746529c3a7d547618db9bb51d0e713e98f6afcbccb22e8b4b84a47f0a2"}}
+{"v":1,"kind":"status","task":"snapshot-survives-a-rebuild","fence":1,"status":"In Progress"}
