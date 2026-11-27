@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"verdicts-reset-with-checking-code","fence":1,"ref":"commit:97e94bc882bf33de118c7bdcbe54eeae74c30950","texts":{"text":"3aaa75985e5af96a07b27e1d54d9dc43287316e44c4df644a5b82ae8e24f485a"}}
+{"v":1,"kind":"patch","task":"verdicts-reset-with-checking-code","section":"done-when","base":"10ac0fe82d7653974c1c5669e742d948af7b2706","fence":1,"texts":{"text":"643a9ae69aab084f4420b366c06483485ac064a2652ec339f85168de83022089"}}
