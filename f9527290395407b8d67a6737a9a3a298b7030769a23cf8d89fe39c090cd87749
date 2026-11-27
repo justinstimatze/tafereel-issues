@@ -1,2 +1,0 @@
-41e08b35d060458cdb84e06fc297caa0
-Answers the verifier's comment. The key now also hashes internal/sshsig's non-test source (embedded via sshsig.Source), and the test pins the Go-version term. make check green. TestTheSnapshotKeyIsTheFoldsSourceAndNothingElse kills 6 mutants: test files let in, a file left out, contents not hashed, Go version dropped, sshsig dropped, only the first package hashed. The verdict cache keyed by commit and key is recorded as a limit in PLAN.md.

@@ -1,0 +1,4 @@
+12576085b40604a805a232c42d723311
+- [x] The snapshot key is a hash of the Go version and the non-test source of the kernel and sshsig; a test turns red if a source file is left out of it, a test file is let in, or the version or sshsig is dropped · path:internal/kernel/snapshot_test.go@cab0ec6635524e6fc722cbd65154daa72954ec6f
+- [x] A rebuilt binary with an unchanged kernel loads the previous snapshot, measured on the 5,700-task copy with the server's start time and peak RSS in PLAN.md · path:PLAN.md@cab0ec6635524e6fc722cbd65154daa72954ec6f
+- [x] DESIGN.md says what the snapshot is keyed by · path:DESIGN.md@cab0ec6635524e6fc722cbd65154daa72954ec6f
