@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"one-read-per-call","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"one-read-per-call","fence":1,"ref":"commit:afb3b780a1f5f185b9589e9f22d4ce9fab27a26a","texts":{"text":"d1e70af7b729f95b3155bde8bbde1472ea6d948cedb88fc8000349d9e3cf1028"}}
