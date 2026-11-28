@@ -1,4 +1,0 @@
-024d37c4806dfa66d945a607809ec9e3
-A lease holder can verify, add evidence to and comment on another task
-
-A worker that released a task to wait on its merge and claimed the next could not verify the first, add its merge evidence or answer a comment on it until it released the new task and claimed it again, risking losing it. None of those three takes over the other task, and the gate holds each to its own rules (a worker's evidence still needs that task's lease). While a lease is held, verify, evidence and comment act on any task; patch, fields, status, question, renew and release stay on the held one.
