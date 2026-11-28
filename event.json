@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"fields-reply-says-what-stands","fence":1,"ref":"commit:cf0c6b44f51e476a3690d3fd21750919c89ab5d2","texts":{"text":"1a70b76353dcaaa2863f488bb6f8eeb352de1d19ffe94eb35f1c9794dbedaa5c"}}
+{"v":1,"kind":"patch","task":"fields-reply-says-what-stands","section":"done-when","base":"6c85ae28c4745a0dce518ca889767fbbcaaefe7a","fence":1,"texts":{"text":"5251f1841956410f090e3be49f15960a34442b1523fd9941820329895614fb7f"}}
