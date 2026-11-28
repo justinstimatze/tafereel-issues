@@ -1,2 +1,0 @@
-86c0221907e52bea3a97a9a5844a45d9
-go test ./internal/mcpserver -run 'TestHoldingALeaseNarrowsTheMenuAndIsEnforcedOnCall|TestACommentThroughTheToolReachesTheBriefAndSurvivesALease' passes; 5 mutants each turn the first red (the close-out check, each of verify, evidence and comment dropped from it, patch added to it); make check green.
