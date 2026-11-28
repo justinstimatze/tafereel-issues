@@ -1,0 +1,5 @@
+3ba0531b1f134ab2bf1c3b1eee805f7a
+- [ ] next passes over a task the asking agent released untouched (no evidence or section version of its own in that lease) until someone other than it writes to the task, with no time limit
+- [ ] a task it worked on in that lease still comes back after ReleasedRest, so half-done delegated work returns to its only taker
+- [ ] a contract-named test turns red when the pass-over is removed, mutation-checked
+- [ ] PLAN and DESIGN say what brings a released task back

@@ -1,5 +1,0 @@
-90ad144ff286db43623e94bae5c12337
-- [ ] next passes over a task the asking agent released until someone other than it writes to the task, with no time limit
-- [ ] ReleasedRest is deleted
-- [ ] a contract-named test turns red when the pass-over is removed, mutation-checked
-- [ ] PLAN and DESIGN say what brings a released task back
