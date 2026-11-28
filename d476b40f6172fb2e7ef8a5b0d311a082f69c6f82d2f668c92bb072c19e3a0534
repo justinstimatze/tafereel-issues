@@ -1,0 +1,2 @@
+e721937d5b5d21d7e655e0ad403b66ea
+Done in f274dd76: internal/view/stats.go counts NotDone by reason (cut at ": " so a reopen shows its verifier, not its text) and prints "done verdicts that no longer count, of any age: N (reason n, ...)" in place of "done revoked N". Verifier: run TestStatsNamesTheDoneThatNoLongerCountsByReason.

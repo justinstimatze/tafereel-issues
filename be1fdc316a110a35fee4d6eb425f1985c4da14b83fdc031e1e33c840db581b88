@@ -1,3 +1,0 @@
-15b52edbff542cb9e55bad84f74d6d3d
-- [x] stats names the count as verdicts that no longer count, says it ignores the window, and gives each reason with its count; a test turns red when the reasons are dropped · path:internal/view/stats_test.go@f274dd76119aa91f0a7c7026e6d8592c959ea1c6
-- [x] PLAN.md records the test and its mutation check · path:PLAN.md@f274dd76119aa91f0a7c7026e6d8592c959ea1c6
