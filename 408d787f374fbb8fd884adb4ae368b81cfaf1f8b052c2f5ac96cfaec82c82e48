@@ -1,5 +1,0 @@
-c5166bed579340c6b660af78d87af662
-- [x] a verify passes when only the source section moved since the verifier's read · path:internal/gate/gate.go@bb94311b8b266726671c90ffdc550892bc4d8d0e
-- [x] another writer's done-when change still refuses the verify as stale · path:internal/gate/verifysource_test.go@bb94311b8b266726671c90ffdc550892bc4d8d0e
-- [x] a contract-named test turns red when the skip is removed, mutation-checked · path:PLAN.md@bb94311b8b266726671c90ffdc550892bc4d8d0e
-- [x] PLAN says what makes a verify's read stale · path:DESIGN.md@bb94311b8b266726671c90ffdc550892bc4d8d0e

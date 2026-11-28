@@ -1,0 +1,2 @@
+fe30070b88cb362fe7eb2c66950fdd3f
+Done-when ticked and cited at commit bb94311b, pushed and built. Check: run TestAnImportedSourceChangeDoesNotMakeAVerifyStale in internal/gate, and drop the "source" argument in Gate.Verify's Missed call to see it go red. Left alone: evidence citing a commit the checkout lacks is still refused, about 5 a day in the pilot; that needs a fetch decision of its own.
