@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"code-checkouts-several","fence":1,"ref":"commit:90556ab8be85071522e4dc583a467c0bf0c76389","texts":{"text":"2a58a642df1b0f874de71ac3063315909e081454bb72631ad2bd944473d6ac1d"}}
+{"v":1,"kind":"patch","task":"code-checkouts-several","section":"done-when","base":"5b90c8a40fd45079eae70f3a6816515bf2ad5b87","fence":1,"texts":{"text":"c4b5eb62d8a3eccc6e05535f0d935e4484402fcb9df15bd7cdd4b662a0cc0f9b"}}
