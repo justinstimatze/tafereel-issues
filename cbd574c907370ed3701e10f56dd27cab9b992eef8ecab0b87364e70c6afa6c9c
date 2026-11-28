@@ -1,0 +1,2 @@
+17972187b1654c02000c81771a724201
+Done in 510f3618: the fold skips a stale patch whose text is the current text and drops open contests whose proposal equals the text a base-matching patch makes current (dropAgreed in internal/kernel/fold.go); unmark in internal/linear/plan.go reads [https://x](<https://x>) as the bare URL. Verifier: run the two tests and check that a contest with different text is still kept (TestStalePatchIsContestedThenResolved).
