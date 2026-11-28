@@ -1,0 +1,4 @@
+d76d8593b5485ab3ca5bc2efd44a4593
+stats counts the Done its verifier had held
+
+Independent verification is off by default, and whether to turn it on depends on how many Dones are the worker's own sign-off. That share is in the store (the verdict's signer and the task's lease tenures) but nothing reports it. stats should say, of the Done it counts, how many were signed by an agent that held a lease on the task, in text and JSON.

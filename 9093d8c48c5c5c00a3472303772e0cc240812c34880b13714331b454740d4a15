@@ -1,0 +1,4 @@
+72268255227c4d1ef53447f6ebcb76f8
+- [ ] stats text and JSON give how many counted Done were signed by an agent that once held the task; a test turns red when the holder check is dropped
+- [ ] a Done signed by an agent that never held the task is not counted as self-verified
+- [ ] PLAN.md records the test and its mutation check
