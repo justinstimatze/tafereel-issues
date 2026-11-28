@@ -1,0 +1,2 @@
+f4c45222d2fbfd18a8b5bcd3ea84d687
+go test ./internal/view -run TestStatsCountsTheDoneItsVerifierHeld passes; 5 mutants each turn it red (the holder check, matching any holder, the count, the text, the JSON tag); make check green.
