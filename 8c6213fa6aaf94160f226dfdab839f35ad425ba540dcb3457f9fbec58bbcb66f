@@ -1,2 +1,0 @@
-6377a942b93ca493219b316f4177bdd7
-Built and pushed (commit afb3b780). For the verifier: run TestACallListsTheRefsOnceUntilItWrites and TestAQuestionShowsInTheBriefUntilAnswered. On an archive copy, delete `defer refMoves.Add(1)` in internal/kernel/git.go and the first should fail on the comment's count. Left for later: a comment still starts 26 cat-file --batch processes, about 170 ms. A long-lived batch process would remove most of that.
