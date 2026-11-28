@@ -1,0 +1,2 @@
+303bc76e50d1c18152ff8bfc34eab83e
+Done in 909772ee: closeOuts (verify, evidence, comment) in internal/mcpserver/server.go skip refuseLocked's other-task check; the instructions say so. Verifier: run TestHoldingALeaseNarrowsTheMenuAndIsEnforcedOnCall and check that a worker's evidence on another task is still refused by the gate (no lease there), not by the menu.

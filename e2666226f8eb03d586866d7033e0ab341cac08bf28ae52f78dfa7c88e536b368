@@ -1,4 +1,0 @@
-236fdf6de209aeba114ba1837b7a4c32
-- [x] a holder's verify, evidence and comment on another task reach the gate instead of being refused for the lease it holds; a test turns red when that is undone · path:internal/mcpserver/server_test.go@909772ee68ce4b0f40814f7a7793248273c951a2
-- [x] a holder's patch on another task is still refused · path:internal/mcpserver/server_test.go@909772ee68ce4b0f40814f7a7793248273c951a2
-- [x] PLAN.md, DESIGN.md and the server instructions say so · path:internal/mcpserver/server.go@909772ee68ce4b0f40814f7a7793248273c951a2
