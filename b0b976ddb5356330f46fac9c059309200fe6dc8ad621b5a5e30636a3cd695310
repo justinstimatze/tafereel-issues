@@ -1,0 +1,4 @@
+c97b3709bae470418d48ed710b4fe88d
+- [x] a patch on a stale base with the current text opens no contest, and an open contest is dropped once a later patch makes its proposal's text current; a test turns red when either is removed · path:internal/kernel/kernel_test.go@510f36188a40052274d4a566da1509a0918412f0
+- [x] the import sees a done-when whose only difference is a full URL Linear linked to itself as unchanged; a test turns red when the unmark is removed · path:internal/linear/unmark_test.go@510f36188a40052274d4a566da1509a0918412f0
+- [x] PLAN.md and DESIGN.md say so, with the tests and their mutation checks · path:PLAN.md@510f36188a40052274d4a566da1509a0918412f0

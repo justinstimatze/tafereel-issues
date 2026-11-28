@@ -1,2 +1,0 @@
-1fca76da6bd4df8db0fcf44f12e45d27
-go test ./internal/kernel -run TestAContestWhoseProposalIsTheCurrentTextNeedsNoJudge and ./internal/linear -run TestLinearsMarkdownRewritesAreNoEdit pass; 5 mutants each turn one red (agreeing case, drop after a patch, text match in the drop, the self-linked URL check removed and made always true); make check green. Folding a remote-less copy of a real workspace with the new binary drops the open contest that had blocked a verify.
