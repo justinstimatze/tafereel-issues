@@ -1,0 +1,4 @@
+8dd3281b7f314788af83e1bd567499dd
+- [x] stats text and JSON give how many counted Done were signed by an agent that once held the task; a test turns red when the holder check is dropped · path:internal/view/stats_test.go@4d467c4e49c95f0b7bb7804383b1411d9e3d2e10
+- [x] a Done signed by an agent that never held the task is not counted as self-verified · path:internal/view/stats_test.go@4d467c4e49c95f0b7bb7804383b1411d9e3d2e10
+- [x] PLAN.md records the test and its mutation check · path:PLAN.md@4d467c4e49c95f0b7bb7804383b1411d9e3d2e10
