@@ -1,0 +1,2 @@
+042dd708d3c78b8bbbf8eddbd3d4e798
+go test ./internal/gate -run TestAFieldsWriteSaysTheFieldsItLeaves passes; 4 mutants (drop the note, skip applying the write, lose the read task, drop the none line) each turn it red; make check green.

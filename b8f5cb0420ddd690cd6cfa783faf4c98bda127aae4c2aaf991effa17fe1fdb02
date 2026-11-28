@@ -1,4 +1,0 @@
-5346d438ade9e9d0b7e58b70e5434296
-A fields write says what the task's fields are after it
-
-A fields write is applied whole or refused whole, but a reply that went through says only the event id, so an agent setting cycle, assignee and priority cannot tell from the reply that they took. The reply's note gives the task's fields as they stand after the write, on one line, as the brief shows them.
