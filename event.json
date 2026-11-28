@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"agreeing-contest-dissolves","fence":1,"ref":"commit:510f36188a40052274d4a566da1509a0918412f0","texts":{"text":"85a566ece9a814a5973cb6fb0ab63e1d538ed37e93f7544f0b864e1f37cfc953"}}
+{"v":1,"kind":"patch","task":"agreeing-contest-dissolves","section":"done-when","base":"05e379928a5d54afc38afcf26af9b4b326cae0a3","fence":1,"texts":{"text":"b0b976ddb5356330f46fac9c059309200fe6dc8ad621b5a5e30636a3cd695310"}}
