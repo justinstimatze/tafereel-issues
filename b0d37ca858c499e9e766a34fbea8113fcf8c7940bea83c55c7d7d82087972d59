@@ -1,0 +1,5 @@
+3d25674c72f251be7880f9a209e5bcfb
+- [x] next passes over a task the asking agent released untouched (no evidence or section version of its own in that lease) until someone other than it writes to the task, with no time limit · path:internal/kernel/take.go@38e2bde11aabe99ce8cc99cafbb55814a68ef871
+- [x] a task it worked on in that lease still comes back after ReleasedRest, so half-done delegated work returns to its only taker · path:internal/kernel/take_test.go@38e2bde11aabe99ce8cc99cafbb55814a68ef871
+- [x] a contract-named test turns red when the pass-over is removed, mutation-checked · path:PLAN.md@38e2bde11aabe99ce8cc99cafbb55814a68ef871
+- [x] PLAN and DESIGN say what brings a released task back · path:DESIGN.md@38e2bde11aabe99ce8cc99cafbb55814a68ef871

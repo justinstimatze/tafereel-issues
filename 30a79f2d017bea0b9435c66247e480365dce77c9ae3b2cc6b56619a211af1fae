@@ -1,2 +1,0 @@
-98eead658c30b9bf3f0d854fb4c40f0a
-Pushed to main: next passes over a task released untouched until another's write; worked tasks keep the 12-hour rest. TestNextNeverOffersBackATaskTheAgentReleasedUntouched and the updated TestNextSkipsATaskTheAgentReleasedUntilSomeoneElseWritesToIt pass; 4 mutants killed; make check green.
