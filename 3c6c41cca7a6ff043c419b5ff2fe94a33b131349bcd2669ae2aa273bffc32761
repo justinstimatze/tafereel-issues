@@ -1,4 +1,0 @@
-aabfc246408c37444c5bd31bdc33a795
-A contest whose proposal matches the current text needs no judge
-
-An import wrote a done-when that differed from the agent's only in Linear's markup (a URL turned into a link to itself), so the holder's next patch, on the old base, landed contested. The holder then wrote the same text again on the new base. The contest stayed open with nothing to judge, and verify refused until a judge resolved it. A patch on a stale base whose text equals the section's current text is not a contest, and an open contest whose proposal equals the text a later patch or resolve makes current is dropped. The import also reads a full URL Linear made a link to itself as the bare URL, so it does not write that version at all.

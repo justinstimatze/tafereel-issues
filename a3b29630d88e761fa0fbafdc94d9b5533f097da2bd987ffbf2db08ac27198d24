@@ -1,4 +1,0 @@
-a1785fabad7d80a2102e52c2f23a16ed
-- [ ] a patch on a stale base with the current text opens no contest, and an open contest is dropped once a later patch makes its proposal's text current; a test turns red when either is removed
-- [ ] the import sees a done-when whose only difference is a full URL Linear linked to itself as unchanged; a test turns red when the unmark is removed
-- [ ] PLAN.md and DESIGN.md say so, with the tests and their mutation checks
