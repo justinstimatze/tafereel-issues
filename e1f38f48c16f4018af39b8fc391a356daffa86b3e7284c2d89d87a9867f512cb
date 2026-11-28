@@ -1,2 +1,0 @@
-441051c61f8f2f1c77174a6905407153
-go test ./internal/view -run TestStatsNamesTheDoneThatNoLongerCountsByReason passes; 4 mutants each turn it red (count by reason, cutting a reopen's text, reasons in the line, their order); make check green (one load-sensitive MCP flush timing test failed once under load and passed 3 of 3 alone).
