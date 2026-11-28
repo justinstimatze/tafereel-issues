@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"stats-undone-says-what-it-counts","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"8774ad0c49120dbb6fa05c4e763516c3ad34481747e49a580dbc1fa2bc02a208","sections.spec":"8c03f2661fbeb41bdb78360cbdb6b72e3b870c8917ec9ece5ed5467c6a4e80e5"}}
+{"v":1,"kind":"status","task":"stats-undone-says-what-it-counts","fence":1,"status":"In Progress"}
