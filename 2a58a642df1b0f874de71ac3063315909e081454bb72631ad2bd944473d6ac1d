@@ -1,0 +1,2 @@
+987fa253bf73b9cb76e59268b0071547
+go test ./internal/kernel -run TestACommitIsCheckedInWhicheverCheckoutHasIt passes; 8 mutants each turn it red (only the first checkout read; path, pin and evidence checks stopping at the first; what is left dropped after a checkout; the off, found and in-no-checkout marks); make check green.

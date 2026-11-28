@@ -1,5 +1,0 @@
-475099102a94777629968829d4301efa
-- [ ] evidence citing a commit only the second checkout has is accepted, and one in neither is refused; a test turns red when the second checkout is ignored
-- [ ] a task citing commits on the main of two different checkouts is not waiting on main, and one off main in the second is; a test turns red when only the first is asked
-- [ ] a pinned path citation resolves in the checkout that has its commit
-- [ ] PLAN.md and DESIGN.md say so, with the tests and their mutation checks

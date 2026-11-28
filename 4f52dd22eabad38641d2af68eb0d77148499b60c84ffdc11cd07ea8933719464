@@ -1,4 +1,0 @@
-fc6d6fb2e80fb76df3ac0c579654e653
-Commits are checked in whichever of several code checkouts has them
-
-A fleet whose work spans more than one repository cannot cite a commit outside the one code checkout tafereel is given: evidence is refused, and verify cannot see the commit is on main, so the task is held instead of handed on. -code (and the MCP server's checkout) takes several checkouts separated by the path-list separator, as PATH does. A cited commit must exist in one of them, is on main when the checkout that has it says so, and a pinned path citation is checked in that checkout. A scope path, or an unpinned one, exists in any. The ref format stays commit:<sha>.
