@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"released-stays-passed","section":"done-when","base":"7b5c1440716f5c8161f4f02dd02baa1b6d807bbf","fence":1,"texts":{"text":"b0d37ca858c499e9e766a34fbea8113fcf8c7940bea83c55c7d7d82087972d59"}}
+{"v":1,"kind":"status","task":"released-stays-passed","fence":1,"status":"Backlog"}
