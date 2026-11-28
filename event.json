@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"released-stays-passed","section":"done-when","base":"bd2662e0c6ab4a7dfebc255764316269140fbd34","fence":1,"texts":{"text":"24771c4c488c30a0a3706be7512fdaf517a2f8d7911f32c0fdf60dd1f7d33942"}}
+{"v":1,"kind":"evidence","task":"released-stays-passed","fence":1,"ref":"commit:38e2bde11aabe99ce8cc99cafbb55814a68ef871","texts":{"text":"30a79f2d017bea0b9435c66247e480365dce77c9ae3b2cc6b56619a211af1fae"}}
