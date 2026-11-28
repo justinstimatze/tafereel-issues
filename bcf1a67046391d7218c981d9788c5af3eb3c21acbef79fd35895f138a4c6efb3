@@ -1,2 +1,0 @@
-33bfe7ff35286773c228108f075a9c70
-Done-when ticked and cited at commit 38e2bde1, pushed and built. Ready for an independent check: run TestNextNeverOffersBackATaskTheAgentReleasedUntouched and TestNextSkipsATaskTheAgentReleasedUntilSomeoneElseWritesToIt in internal/kernel, and mutate workedIn or the clause in ClaimNext to see them turn red. Known limit in PLAN: work released before any evidence or patch counts as a decline. Separate, not fixed here: an import patch from Linear counts as another's write and brings a declined task back.
