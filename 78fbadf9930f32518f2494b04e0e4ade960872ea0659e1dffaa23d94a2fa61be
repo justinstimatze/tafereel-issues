@@ -1,2 +1,0 @@
-5190c4b777701555969cd5bec15d55ac
-Done in cf0c6b44: gate.Append adds a "fields now: ..." note after a fields write, computed with kernel.FieldsAfter on the task as read plus the event (the fold applies the same applyFields). Verifier: run TestAFieldsWriteSaysTheFieldsItLeaves and check the note matches the brief's fields line after the write.
