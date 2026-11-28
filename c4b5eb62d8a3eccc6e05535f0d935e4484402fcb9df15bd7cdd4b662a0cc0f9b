@@ -1,0 +1,5 @@
+d51c3c6c94dcb7817fd2c0c588f0e893
+- [x] evidence citing a commit only the second checkout has is accepted, and one in neither is refused; a test turns red when the second checkout is ignored · path:internal/kernel/checkouts_test.go@90556ab8be85071522e4dc583a467c0bf0c76389
+- [x] a task citing commits on the main of two different checkouts is not waiting on main, and one off main in the second is; a test turns red when only the first is asked · path:internal/kernel/checkouts_test.go@90556ab8be85071522e4dc583a467c0bf0c76389
+- [x] a pinned path citation resolves in the checkout that has its commit · path:internal/kernel/filing.go@90556ab8be85071522e4dc583a467c0bf0c76389
+- [x] PLAN.md and DESIGN.md say so, with the tests and their mutation checks · path:PLAN.md@90556ab8be85071522e4dc583a467c0bf0c76389
