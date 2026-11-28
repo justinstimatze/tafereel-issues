@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"stats-self-verified-done","fence":1,"ref":"commit:4d467c4e49c95f0b7bb7804383b1411d9e3d2e10","texts":{"text":"2847e85bdc9b6446108f0a5f5904a5727b976b188d05e904b5e97f50819d54cc"}}
+{"v":1,"kind":"patch","task":"stats-self-verified-done","section":"done-when","base":"ce8b2e208c0ef2ba69161f4b4355bbcbad6c289b","fence":1,"texts":{"text":"0cf1209d8112a3b8cc53b711ea150a0ac0910a64afdcf9df78f17f7f9bca63b8"}}
