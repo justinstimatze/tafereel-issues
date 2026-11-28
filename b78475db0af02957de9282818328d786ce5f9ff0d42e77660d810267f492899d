@@ -1,4 +1,0 @@
-015a4161f4031153a92f7d962ae36d35
-- [x] a call with an unexpected or missing parameter is answered with the tool's parameters and which are required; a test turns red when that line is dropped · path:internal/mcpserver/params_test.go@663261374a7789274a69954ac17b989453f315a2
-- [x] a call refused for any other reason carries no such line · path:internal/mcpserver/params_test.go@663261374a7789274a69954ac17b989453f315a2
-- [x] PLAN.md records the test and its mutation check · path:PLAN.md@663261374a7789274a69954ac17b989453f315a2

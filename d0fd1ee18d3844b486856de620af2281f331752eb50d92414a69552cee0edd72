@@ -1,0 +1,2 @@
+b5a7f0b4221b736a622033ca38976671
+Done in 66326137: addTools names the tool being added; wrap records "<tool> takes <params>; required: ..." from the input type's json tags (paramsOf); logCalls appends it to a result the SDK refused with `validating "arguments"`. Verifier: run TestARefusedArgumentNamesTheParametersTheToolTakes and check paramsOf's required rule against the SDK's (required unless omitempty or omitzero).
