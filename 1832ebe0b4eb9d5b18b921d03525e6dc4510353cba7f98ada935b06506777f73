@@ -1,0 +1,2 @@
+bbdf79b1bf37707d0b731e9d76681dd5
+go test ./internal/mcpserver -run TestARefusedArgumentNamesTheParametersTheToolTakes passes; 5 mutants each turn it red (the appended line, the schema-refusal match, the tool's name while adding, the required rule, the parameter list); make check green.

@@ -1,4 +1,0 @@
-59d89affae31de16f546d35485636982
-A refused tool call names the parameters the tool takes
-
-When an agent guesses a parameter name (body for a comment's text, state for a status, title or spec at the top of a filing), the MCP SDK refuses with the name it did not expect and nothing else, so the agent guesses again. The refusal goes on to say every parameter the tool takes and which are required.

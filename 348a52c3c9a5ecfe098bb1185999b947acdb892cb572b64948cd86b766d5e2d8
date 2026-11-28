@@ -1,4 +1,0 @@
-e263ebd0a9e0680b5cabaece3b6e5cb5
-- [ ] a call with an unexpected or missing parameter is answered with the tool's parameters and which are required; a test turns red when that line is dropped
-- [ ] a call refused for any other reason carries no such line
-- [ ] PLAN.md records the test and its mutation check
