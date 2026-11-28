@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stats-self-verified-done","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"stats-self-verified-done","fence":1,"texts":{"text":"7b4a54fba1068f1dd53291301296634deab3ea8989acb5091a58629ce85bd42a"}}
