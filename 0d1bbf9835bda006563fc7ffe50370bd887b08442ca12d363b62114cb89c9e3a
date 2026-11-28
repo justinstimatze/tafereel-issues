@@ -1,2 +1,0 @@
-2b8171aecdea8be39dfff342e8ab2185
-Done in 90556ab8: kernel.Roots splits -code on the path-list separator; CheckEvidenceRef, PathAt and CheckPath try each checkout; offBranch asks each checkout for the oids the earlier ones lacked, each judged on the main of the checkout that has it. Verifier: run TestACommitIsCheckedInWhicheverCheckoutHasIt and read offBranch in internal/kernel/filing.go. Left as a limit: the stranded-branch adapter and the forge merge check use the first checkout.
