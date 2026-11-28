@@ -1,0 +1,4 @@
+51957695f643f4d9458fde04fb38e6ed
+- [ ] a holder's verify, evidence and comment on another task reach the gate instead of being refused for the lease it holds; a test turns red when that is undone
+- [ ] a holder's patch on another task is still refused
+- [ ] PLAN.md, DESIGN.md and the server instructions say so
