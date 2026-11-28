@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"released-stays-passed","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"released-stays-passed","section":"done-when","base":"bd2662e0c6ab4a7dfebc255764316269140fbd34","fence":1,"texts":{"text":"24771c4c488c30a0a3706be7512fdaf517a2f8d7911f32c0fdf60dd1f7d33942"}}
