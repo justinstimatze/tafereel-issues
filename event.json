@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stats-undone-says-what-it-counts","section":"done-when","base":"41aa97e5902a934cc7cb51ab3527af989ebb313e","fence":1,"texts":{"text":"be1fdc316a110a35fee4d6eb425f1985c4da14b83fdc031e1e33c840db581b88"}}
+{"v":1,"kind":"status","task":"stats-undone-says-what-it-counts","fence":1,"status":"Backlog"}
