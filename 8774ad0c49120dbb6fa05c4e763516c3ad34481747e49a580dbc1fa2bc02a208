@@ -1,3 +1,0 @@
-aa5a639352a63fdf159bde378798c241
-- [ ] stats names the count as verdicts that no longer count, says it ignores the window, and gives each reason with its count; a test turns red when the reasons are dropped
-- [ ] PLAN.md records the test and its mutation check

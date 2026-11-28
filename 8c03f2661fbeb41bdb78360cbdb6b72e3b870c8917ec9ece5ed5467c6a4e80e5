@@ -1,4 +1,0 @@
-5465ccb3d5975a31efd731c0955c655b
-stats says what its not-done count counts, and why each one is
-
-stats prints "done revoked N", but N is every task whose recorded Done verdict no longer counts, of any age, whatever the window, so a reader takes it for Dones revoked in the window. Name it for what it is, and give the reasons with their counts, so the reader sees the cause without exporting every task.
