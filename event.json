@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"holder-closes-out-other-tasks","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"8da5ba49abaf6bc547f9c486c841e0c5a84a42dca2627a64fe13dd85741b71fb","sections.spec":"feee672d7664d81c2f6e1ff434adc331a5541ae5b705dfaf82149b8700ad65f6"}}
+{"v":1,"kind":"status","task":"holder-closes-out-other-tasks","fence":1,"status":"In Progress"}
