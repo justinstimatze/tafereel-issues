@@ -1,3 +1,0 @@
-7c90e3c706231613240e4ab4aa8e1359
-- [x] a fields write that goes through has a note naming every field the task now has, including what this write set, added and removed; a test turns red when the note is dropped · path:internal/gate/fields_test.go@cf0c6b44f51e476a3690d3fd21750919c89ab5d2
-- [x] PLAN.md records the test and its mutation check · path:PLAN.md@cf0c6b44f51e476a3690d3fd21750919c89ab5d2
