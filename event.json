@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"holder-closes-out-other-tasks","section":"done-when","base":"6d3bc4f86dc4e0cbd5a7ac6b9b092038c2eba46e","fence":1,"texts":{"text":"e2666226f8eb03d586866d7033e0ab341cac08bf28ae52f78dfa7c88e536b368"}}
+{"v":1,"kind":"status","task":"holder-closes-out-other-tasks","fence":1,"status":"Backlog"}
