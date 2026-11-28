@@ -1,5 +1,0 @@
-0849ab67ad3d05f4ea70612b1f6705f0
-- [ ] a verify passes when only the source section moved since the verifier's read
-- [ ] another writer's done-when change still refuses the verify as stale
-- [ ] a contract-named test turns red when the skip is removed, mutation-checked
-- [ ] PLAN says what makes a verify's read stale

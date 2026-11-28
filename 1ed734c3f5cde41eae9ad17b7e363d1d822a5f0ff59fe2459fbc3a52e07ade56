@@ -1,2 +1,0 @@
-84271f80c7a88725c6f0e5ce46c7c70f
-A verify is refused as stale when the task moved since the verifier's read. The import rewrites a task's source section (its mirror of the tracker issue) whenever the issue's state or metadata changes, often as an echo of the builder's own push, and each rewrite sent the verifier back to read again. What in the source bears on Done also lands in spec and done-when, which still make a read stale.
