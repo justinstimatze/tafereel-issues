@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"defective-check-blocks-verify","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"defective-check-blocks-verify","fence":1,"ref":"commit:2f777e6c634c52e51a40153d1021827456aedf6c","texts":{"text":"ed4da2955a1ae0b3db27409a028061ea3a014cd63f2af649db8fcfa436ac6fd7"}}
