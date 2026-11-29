@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"lease-step","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1c3f5f5ac04ae777dd5dcd3749721478fd2fdb93d485463a42370832205dd44a","sections.spec":"69dd06c03522f132d2dda7a62437fc2c2084eb51adcea4e4e61157e034ded659"}}
+{"v":1,"kind":"status","task":"lease-step","fence":1,"status":"In Progress"}
