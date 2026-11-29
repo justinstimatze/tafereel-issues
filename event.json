@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"push-reads-importers-source","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"push-reads-importers-source","fence":1,"texts":{"text":"52c4eb43171446cdaac05bf0e77de23152bd2cddb9df4c4589d43c2da73ff849"}}
