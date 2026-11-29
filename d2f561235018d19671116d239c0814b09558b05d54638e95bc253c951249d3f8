@@ -1,3 +1,0 @@
-253b6c1160f01d543c580eb177350ba6
-- [x] The cause of tools vanishing after a rebuild is found and recorded · path:DESIGN.md@78bfdda067c1700fed0e3190fa4bab8d09dab7cb
-- [x] A running server keeps its tools after its binary is rebuilt, or every result says to reconnect; a test shows it · path:internal/mcpserver/firstread_test.go@78bfdda067c1700fed0e3190fa4bab8d09dab7cb

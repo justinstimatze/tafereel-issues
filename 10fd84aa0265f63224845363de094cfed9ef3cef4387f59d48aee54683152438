@@ -1,0 +1,2 @@
+9a49a26782161bb1f260a174019b73af
+Shipped in commit 78bfdda0. Cause: the client's 30 s connect timeout met a cold fold that mcpserver.New ran before answering initialize. Now the default menu is served at once and the fold runs in the background. A verifier should run go test ./internal/mcpserver -run FirstFold on that commit, mutate New back to a synchronous fold, and time initialize on a workspace with its snapshot removed. Pilot panes need one restart onto this build, after which a rebuild-and-restart connects every time.
