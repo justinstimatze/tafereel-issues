@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"defective-check-blocks-verify","section":"done-when","base":"bfded7672fbc8ab3b54ff6824060de4f4928be22","fence":1,"texts":{"text":"1612b353a44548c396a4e86628cf4ebf3b4b2359c2ff35936f75391db751f960"}}
+{"v":1,"kind":"status","task":"defective-check-blocks-verify","fence":1,"status":"Backlog"}
