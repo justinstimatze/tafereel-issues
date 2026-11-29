@@ -1,0 +1,2 @@
+5897b6ffeea9606a987e92dce6e68d2a
+go test ./internal/mcpserver -run 'HoldersStep|NotOneShortLine' passes. Mutants in internal/kernel/lease.go, each red: a renew without a step clearing it, a renew re-timing it (both fail TestAHoldersStepShowsInThePulseAndExportWithItsAge, whose evidence write at 30 s of 100 left drives the real heartbeat), and CheckStep removed (fails TestAStepThatIsNotOneShortLineIsRefusedBeforeTheLeaseMoves). make check green.
