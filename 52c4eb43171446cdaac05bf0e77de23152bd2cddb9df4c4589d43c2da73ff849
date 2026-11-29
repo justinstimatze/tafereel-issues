@@ -1,0 +1,2 @@
+862ef181086f37eab69bbab66495be93
+Done-when ticked and cited; both commits on main (02793d8 the fix and tests, 958726d the re-grant fix). Live check still open: after two bridge ticks on the rebuilt binary, the one issue that was waiting on its own source section should no longer be reported waiting. A verifier checks the two named tests go green and the mutants described in PLAN.md M5.5 go red.
