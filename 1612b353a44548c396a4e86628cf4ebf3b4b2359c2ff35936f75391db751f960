@@ -1,4 +1,0 @@
-53d7d8975965dfaba675021ace970fb5
-- [x] verify refuses while an ask naming a done-when line as a defective check is open, and passes once it is answered (TestVerifyWaitsWhileADefectiveCheckIsOpenOnTheTask), mutation-checked · commit:2f777e6c634c52e51a40153d1021827456aedf6c
-- [x] an ask naming a line that is not a checklist item is refused before it is written · commit:2f777e6c634c52e51a40153d1021827456aedf6c
-- [x] PLAN.md and DESIGN.md say how a defective check is raised and what it blocks · commit:2f777e6c634c52e51a40153d1021827456aedf6c
