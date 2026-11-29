@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-step","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"lease-step","fence":1,"texts":{"text":"4cd0fd7736ad585af2667327cc93d5365d4354c4c4c83f8d25a820b0c5309a3f"}}
