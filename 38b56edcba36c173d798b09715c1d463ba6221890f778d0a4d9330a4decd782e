@@ -1,0 +1,2 @@
+529d01f44dacda2c7f8cd7100a2d59d9
+Answering review's flake comment: the test now waits for the narrow menu and a list-changed notice both, since a notice can land after the menu settles. go test ./internal/mcpserver -run FirstFold -count=100: 100 of 100 pass. make check green.
