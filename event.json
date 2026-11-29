@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"release-after-lease-ran-out","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"028ebe35f2e3d0ea74604c267e062bd63401e7dcd5a76ec425b600af9ab693ca","sections.spec":"9862c5963e829be1b6fc57cf6258f2b2cdb61ec9c9a5abffae2b1b8f48bc9c96"}}
+{"v":1,"kind":"status","task":"release-after-lease-ran-out","fence":1,"status":"In Progress"}
