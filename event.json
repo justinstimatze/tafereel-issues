@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"defective-check-blocks-verify","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"defective-check-blocks-verify","fence":1,"texts":{"text":"b24ffe589a2f609265b8a53232292d914ccf8eba6118c29316019c320e9d3ab7"}}
