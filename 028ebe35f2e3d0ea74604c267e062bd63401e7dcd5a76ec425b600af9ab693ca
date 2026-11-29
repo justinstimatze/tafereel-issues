@@ -1,4 +1,0 @@
-d3b04ed51f01a17b8a90e9d423ba79b9
-- [ ] A release with a handoff on the agent's own expired, unreaped lease returns the task to ready and undoes the claim's status move
-- [ ] A release after someone reaped the lease is still refused
-- [ ] A patch on an expired lease is still refused with "your lease ran out"

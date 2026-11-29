@@ -1,2 +1,0 @@
-5d5dbc277a0b3d59d7600fb2ad67e7fe
-A holder whose lease expired and was never reaped gets "your lease ran out" when it releases with a handoff, because the release first undoes the claim's status move, and that status write is fenced. The agent has to renew a dead lease just to hand the task back. Fix: when the releasing agent holds the task's lease, expired and unreaped, the release renews it first, conditioned on that exact lease, then releases as usual. A reap that lands first still wins, so the release fails as a lost race. Patches after expiry stay refused.
