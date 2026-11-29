@@ -1,0 +1,2 @@
+e2a85ec06da6ca51c3b709f70f312885
+Shipped in commit b7c22cae: stats counts import-filed tasks as imported, apart from filed. A verifier should run go test ./internal/view -run ImportsApart on that commit and check imported() in internal/view/stats.go against how internal/linear/plan.go files a task with its source section. Known limit, recorded in PLAN.md: an agent that files with its own source section counts as an import.

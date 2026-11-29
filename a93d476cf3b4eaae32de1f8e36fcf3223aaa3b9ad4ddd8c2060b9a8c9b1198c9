@@ -1,3 +1,0 @@
-abe65ac5bc3e8da18bddc655318caa61
-- [x] stats reports imported apart from filed, in text and JSON, and filed per done counts filings only · path:internal/view/stats.go@b7c22cae5287311e4f33d9fadb9f2735ffed8949
-- [x] a test shows an imported task is not counted as filed, and an agent's filing still is · path:internal/view/stats_test.go@b7c22cae5287311e4f33d9fadb9f2735ffed8949
