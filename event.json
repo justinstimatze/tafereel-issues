@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"lease-heartbeat","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1d121a7f82413af13ae9d3e1fa00506632b39835a18603ff07bf9e64919d4fec","sections.spec":"5725500c7a8f9ea1e0244795b5ef06f355b32bcc1aff0578df42f7ed6014a809"}}
+{"v":1,"kind":"status","task":"lease-heartbeat","fence":1,"status":"In Progress"}
