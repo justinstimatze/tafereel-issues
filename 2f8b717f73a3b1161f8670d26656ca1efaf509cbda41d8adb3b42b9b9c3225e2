@@ -1,0 +1,4 @@
+16bb6989f779fb4f23b24fccd04a5692
+- [x] A release with a handoff on the agent's own expired, unreaped lease returns the task to ready and undoes the claim's status move · commit:00ba0e03590b421c743d666c7d9856f4c595fa0f
+- [x] A release after someone reaped the lease is still refused · commit:00ba0e03590b421c743d666c7d9856f4c595fa0f
+- [x] A patch on an expired lease is still refused with "your lease ran out" · path:internal/gate/fence_test.go
