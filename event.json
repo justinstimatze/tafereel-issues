@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"mcp-tools-survive-a-rebuild","fence":1,"texts":{"text":"10fd84aa0265f63224845363de094cfed9ef3cef4387f59d48aee54683152438"}}
+{"v":1,"kind":"file","task":"stats-counts-imports-apart","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"279c99e9546079dfb80b1c433ec34bd1fe05297e071404399aa7093db7d26f50","sections.spec":"4101d9d02487ca7a8f5770604cf37eee866c8739a22d865aa3dfed5a3c75c803"}}
