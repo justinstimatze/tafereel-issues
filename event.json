@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"lease-step","section":"done-when","base":"df444cc9b0753a62e664d25e6a8061e82290fa58","fence":1,"texts":{"text":"8a67c0fe3ec0e21d214e5bc6eda6ff48c4d74ecd5017d564e4e765e04c84f93a"}}
+{"v":1,"kind":"status","task":"lease-step","fence":1,"status":"Backlog"}
