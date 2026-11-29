@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"stale-ticks-refused-on-verify","fence":1,"texts":{"text":"23cf17675ea4602a077c79865a3c088fedceca1307f68a84ea795371fdae2a01"}}
+{"v":1,"kind":"file","task":"pulse-inbox","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"a693fce00b15695b5ca7f63ae54e0377e6576f5fb51efe9970b335e926304659","sections.spec":"0e1010d16310e6337ed8358eea6fa08491e297308189d6f1dbcc1c8172a9ac09"}}
