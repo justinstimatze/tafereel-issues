@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"pr-url-ref-names-merge-commit","fence":1,"ref":"commit:00b7ddec440cade263742fd9971fbc62fc92f912","texts":{"text":"9f1c2782dda8cb0ca80abfc14b10d5b2c92c22904e3ad2ec5ba2953ccf0a08b3"}}
+{"v":1,"kind":"patch","task":"pr-url-ref-names-merge-commit","section":"done-when","base":"7a6c1cf934c1950b3ddb12f7afc7e2c5d5d577f3","fence":1,"texts":{"text":"74ea34dbc65f9d764b35c9bbe40513d58bce11beb11508fa83a206eb93854245"}}
