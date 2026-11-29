@@ -1,2 +1,0 @@
-a50d39f696d07f0102bbf1ec1a63c409
-Live check on a fresh copy of a real workspace clone with origin removed, after the 11:20 and 11:30 PT bridge ticks on the rebuilt binary: no new importer contest; the importer still wrote sections at 11:30 PT; the bridge log shows no errors. The repeated contests there had stopped on their own the previous evening, before this fix, so this confirms no regression rather than the fix itself. The proof of the fix is the test: red on the old code at the second import, green after, red again with the mutant.
