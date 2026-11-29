@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"evidence-fetches-on-miss","fence":2,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"evidence-fetches-on-miss","fence":2,"texts":{"text":"ca25ed1e3fd96f829b601f9336957c3819420063fce2f627b1bb00e67d100978"}}
