@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"release-after-lease-ran-out","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"release-after-lease-ran-out","fence":1,"ref":"commit:00ba0e03590b421c743d666c7d9856f4c595fa0f","texts":{"text":"3cd64d639070a80dd430b1c44448824e2a3a435197fc1ec43ecfcd2557d15e06"}}
