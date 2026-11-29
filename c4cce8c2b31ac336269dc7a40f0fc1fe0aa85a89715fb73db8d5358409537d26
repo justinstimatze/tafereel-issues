@@ -1,0 +1,3 @@
+95359bd055bb7af0b3ea928e250170b4
+- [ ] TestAnIssueThePushLeftWaitingIsReadByTheNextImportEvenWhenItsUpdatedAtIsBehindTheCursor passes and goes red when the import skips the waiting ids
+- [ ] PLAN.md M5.5 and DESIGN.md's Linear section say so, in the same commit
