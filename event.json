@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stale-ticks-refused-on-verify","section":"done-when","base":"6b60594ff9197392c4ce08454fba97ee710c0835","fence":1,"texts":{"text":"66c519825aa3e1cf382a1d8772ef1c8464144b00ea67fc86d36ca632ae90f7b7"}}
+{"v":1,"kind":"status","task":"stale-ticks-refused-on-verify","fence":1,"status":"Backlog"}
