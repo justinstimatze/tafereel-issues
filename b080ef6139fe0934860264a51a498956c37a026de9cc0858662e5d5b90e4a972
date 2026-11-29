@@ -1,0 +1,4 @@
+1d7634e9eef6004a44ec91212d4805f6
+- [x] TestTheMCPServerLeasesForFifteenMinutesUnlessTold passes and goes red when mcp passes the CLI default · commit:43556281eb5b366ccb98f7cb9259052a37a2f1b8
+- [x] TestAHoldersWriteOnItsTaskExtendsALeaseThatIsPastHalfItsLength passes, red when renewing on every write or on a handoff; it asserts no renew on another task or after a reap · commit:43556281eb5b366ccb98f7cb9259052a37a2f1b8
+- [x] DESIGN.md and PLAN.md say so in the same commit · commit:43556281eb5b366ccb98f7cb9259052a37a2f1b8
