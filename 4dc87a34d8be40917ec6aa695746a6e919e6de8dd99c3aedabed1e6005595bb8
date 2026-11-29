@@ -1,0 +1,4 @@
+80d28c5f6b4c70876e4eaa74776f9926
+- [ ] ObjectiveRef matches a hyphenated ref against a title with spaces, and a ref matching nothing names up to 3 closest objective ids, tested by TestAFilingRefusalGivesTheFormThatGetsPastIt and mutation-checked
+- [ ] A related section of prose is refused once with the ids-only form, and the near-duplicate refusal names that form, in the same test
+- [ ] DESIGN.md and PLAN.md state the rule in the same commit
