@@ -1,0 +1,4 @@
+7f6e9edfee584f7e78e2f36e9840fe26
+An import re-proposes text its own open contest already holds
+
+When a section's text was pushed to Linear and then edited in tafereel, a Linear edit lands as an importer contest. The next import should see that proposal as the importer's last word and skip the same text. Instead inLinear (internal/linear/sections.go) prefers the pushed version whenever the importer's version is not in the section's chain, and an open contest proposal never is. So every bridge tick finds a difference against the old pushed version and files the same contest again: one task collected eleven identical contests in a few hours. Each is noise a judge must clear and makes verify reads stale.
