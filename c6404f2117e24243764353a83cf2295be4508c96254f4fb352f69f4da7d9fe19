@@ -1,2 +1,0 @@
-bbf7aa07265f0a064f82df71653559eb
-linear push leaves an issue on its Waiting list while Linear's description differs from what the import last read, until an import re-reads it. The import only asks for issues updated at or after its cursor, so an issue whose updatedAt stays behind the cursor is never re-read and waits forever. Push records each waiting issue's id beside the pushed-section record; the next import of that team fetches those ids by id, merges them into what it read, and forgets each once the import landed.
