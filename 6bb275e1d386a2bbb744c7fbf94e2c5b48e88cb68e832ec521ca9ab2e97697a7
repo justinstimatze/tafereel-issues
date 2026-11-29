@@ -1,0 +1,2 @@
+8b49f8e9e1cbb4dc14721f8ec1115b1e
+Done in commit 1c7be6a0 on main, with both done-when lines ticked. The fence gate now lets an expired, unreaped lease's own holder add evidence; its other writes still refuse with renew as the next call. Verifier: run go test ./internal/gate -run LastHolder, and check that DESIGN.md (the section on writes against a task's lease) and PLAN.md (M2.6, after the ran-out paragraph) state the rule.
