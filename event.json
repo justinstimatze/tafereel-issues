@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"evidence-fetches-on-miss","fence":2,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"evidence-fetches-on-miss","section":"done-when","base":"eb95e9db00a5826113aa695df32dabb94f589991","fence":2,"texts":{"text":"1275d01dbf97b3a4717414bfdca285bc813236373a84b27f91863e40e34fcf0e"}}
