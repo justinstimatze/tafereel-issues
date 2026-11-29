@@ -1,2 +1,0 @@
-536c60157de1a09fadb8f8d82ec752a0
-Done in 4d467c4e: StatsOf counts SelfDone (json done_by_a_holder) when the verdict's signer appears as a holder in the task's tenures (heldBy); the done line adds "N signed by an agent that held the task". Verifier: run TestStatsCountsTheDoneItsVerifierHeld; check that an agent who held the task at any earlier tenure (not only the last) counts.
