@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stale-ticks-refused-on-verify","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"stale-ticks-refused-on-verify","fence":1,"ref":"commit:40d86c5415201bfffd501f10c3ef788fa1db7a9b","texts":{"text":"a2b98eca4a6580be670422388cae87df5ee49d07e0df098ddf58fef5141f35c1"}}
