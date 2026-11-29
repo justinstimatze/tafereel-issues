@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-heartbeat","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"lease-heartbeat","fence":1,"texts":{"text":"17112f00a3c47c79b3a8e807160b0ab655b6cf830bca32e08e78c6c8d44dc597"}}
