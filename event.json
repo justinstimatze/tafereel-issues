@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"evidence-fetches-on-miss","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"5309303c49bc8ceeabd0d34b754a8fd0178008b448b19b399623dbc4bd1411cb","sections.spec":"a141950d9df2f7d34dc72b4ad620a040f641ba7034fb783deb65e83e16ee906f"}}
+{"v":1,"kind":"status","task":"evidence-fetches-on-miss","fence":1,"status":"In Progress"}
