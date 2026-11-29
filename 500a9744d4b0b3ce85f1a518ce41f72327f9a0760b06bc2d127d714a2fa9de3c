@@ -1,2 +1,0 @@
-280675ea4dedf72347e2e2193718a1dd
-Shipped in commit 92ca81b9: README status and Linear paragraphs match what is built; stats text caps its per-agent lines at eight and names the rest; ensureKey has a test. Every done-when line is ticked with a path citation. A verifier should run go test ./internal/view -run StatsTextStays and ./cmd/tafereel -run EnsureKey on that commit, and check the README Linear paragraph against cmd/tafereel's linear push.
