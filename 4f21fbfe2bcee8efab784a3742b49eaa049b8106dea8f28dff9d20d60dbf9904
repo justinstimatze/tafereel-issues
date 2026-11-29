@@ -1,4 +1,0 @@
-53b7cad3ea6aa07e7640f596c3ffcf03
-- [ ] TestTheImportersRepeatedSourceProposalsOnAnAgentFiledTaskLeaveOneOpenContest passes and goes red without the rule
-- [ ] a fold test shows another writer's patch on that proposal still contests, and the fold stays byte-identical across event orders
-- [ ] DESIGN.md and PLAN.md say so in the same commit
