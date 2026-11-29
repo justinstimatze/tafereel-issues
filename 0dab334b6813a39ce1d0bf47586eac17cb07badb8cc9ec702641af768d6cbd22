@@ -1,2 +1,0 @@
-caa4086c34685cb709c80d4ab9e66543
-A drift check between the docs and the code found three gaps. The README status paragraph still calls hook wiring and token measurements next, though both shipped. The README Linear paragraph says the import only reads Linear and never mentions linear push, which writes agents' work back. ensureKey, which makes a personal agent's key on first run, has no test. And no test shows that next and stats stay under the read cap and name what they leave out.

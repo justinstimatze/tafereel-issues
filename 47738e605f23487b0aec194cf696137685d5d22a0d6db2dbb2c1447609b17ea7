@@ -1,4 +1,0 @@
-6e2a1e35badf0d9ae5fd74bd1c6592f2
-- [ ] README describes the hook, token counts and linear push as they are
-- [ ] a test shows ensureKey makes a 0600 key once and never overwrites one
-- [ ] a test shows next and stats stay under the read cap and name what they omit
