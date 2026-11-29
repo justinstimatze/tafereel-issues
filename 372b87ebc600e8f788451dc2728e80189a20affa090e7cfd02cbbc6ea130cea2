@@ -1,2 +1,0 @@
-ab97b66f5feb418449ed24fb5fd2b74c
-Correction to the handoff: a dry-run import does fetch the marked issues (a read only). What it never does is drop a mark. The code is unchanged; the verifier caught the wording.
