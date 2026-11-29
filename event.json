@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"evidence-after-own-lease-ran-out","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"evidence-after-own-lease-ran-out","fence":1,"texts":{"text":"6bb275e1d386a2bbb744c7fbf94e2c5b48e88cb68e832ec521ca9ab2e97697a7"}}
