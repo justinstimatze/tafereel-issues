@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"defective-check-blocks-verify","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1093a6f1b56fd88c1fb2be8daec81c32167fb512cd7234b635ebb836ed17b726","sections.spec":"428e081f82a94c061bf5153debe6be4b9ad09b434ae846c56aec40f495f3110c"}}
+{"v":1,"kind":"status","task":"defective-check-blocks-verify","fence":1,"status":"In Progress"}
