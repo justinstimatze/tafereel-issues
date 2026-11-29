@@ -1,0 +1,4 @@
+6d664b322a2d4e54d2f6773bc54625b1
+- [ ] A task whose only verdict stops counting is named in the pulse of a verifier who never held it (test name in PLAN.md)
+- [ ] next hands such a task to a verifier who never held it, and never to one who did (test name in PLAN.md)
+- [ ] DESIGN.md says where a task with an uncounted verdict waits

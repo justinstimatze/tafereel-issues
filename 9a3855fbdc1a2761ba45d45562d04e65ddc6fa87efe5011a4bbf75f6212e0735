@@ -1,0 +1,4 @@
+cc01adbc4d29fa34c61a03ac02ea96a0
+A Done that stops counting is offered to verifiers
+
+When a verdict stops counting (a policy turns on independent verification, a signer's role goes, a reopen), its task falls back to whatever status it had, with no lease and not ready, so no pulse, next or backlog names it and a verifier has to diff exports to find it. A task whose done-when is fully ticked and cited, with no counting verdict and no holder, should be offered to a verifier who never held it: listed in pulse and handed out by next to an agent with the verifier role, as a verify rather than a claim.
