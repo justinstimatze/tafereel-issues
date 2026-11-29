@@ -1,0 +1,2 @@
+81c37065c4f46b1d37adc6d6729d0cad
+stats counts every imported Linear issue as filed, so a workspace that imported thousands of issues shows a filed-per-done ratio that says nothing about agents. Count a task the import filed (its source section written by its filer when it was filed) as imported, apart from filed, and keep filed per done to agents' own filings, so the number compares with the old tracker like for like.
