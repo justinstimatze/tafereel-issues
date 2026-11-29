@@ -1,0 +1,2 @@
+686195b60debfab2c0ea8cbec44e09c3
+go test ./internal/gate -run TestVerifyWaitsWhileADefectiveCheckIsOpenOnTheTask passes; make check green. Mutants: verify ignoring defective checks (red), gate accepting a non-checklist line (red). PLAN.md and DESIGN.md updated in the same commit.
