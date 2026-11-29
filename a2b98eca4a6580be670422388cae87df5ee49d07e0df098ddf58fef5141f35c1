@@ -1,2 +1,0 @@
-70f14b7558c0ea5fca5506038899cd11
-TestATickedLineWhoseEvidencePredatesTheLastPatchIsRefusedOnVerify and TestStatsCountsEachAgentsTicksWithoutFreshEvidence pass; make check green. Mutants killed: verify ignoring stale ticks, a 1000 s loose comparison, stats not counting, counting a task with no ref evidence. PLAN.md, DESIGN.md and docs/result.schema.json updated in the same commit.

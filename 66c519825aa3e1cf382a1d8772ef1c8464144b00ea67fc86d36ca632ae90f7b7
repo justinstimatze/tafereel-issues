@@ -1,0 +1,4 @@
+41b92c6c03217ed0c2380567b8a965a5
+- [x] verify refuses each ticked line whose newest evidence predates the last change to the spec, and passes once evidence lands after it (TestATickedLineWhoseEvidencePredatesTheLastPatchIsRefusedOnVerify), mutation-checked · commit:40d86c5415201bfffd501f10c3ef788fa1db7a9b
+- [x] stats counts each agent's ticked lines without fresh evidence (TestStatsCountsEachAgentsTicksWithoutFreshEvidence) · commit:40d86c5415201bfffd501f10c3ef788fa1db7a9b
+- [x] PLAN.md, DESIGN.md and the stats result schema say so · commit:40d86c5415201bfffd501f10c3ef788fa1db7a9b
