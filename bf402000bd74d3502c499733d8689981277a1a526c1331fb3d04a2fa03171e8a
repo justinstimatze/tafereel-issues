@@ -1,0 +1,7 @@
+3e12d2efcd5ee71b58eb2d183d996d82
+Done in commit 95e63919d9fe2f7f7fe4c023117f251b5fdc6526, on main.
+- kernel.ErrPushFailed (internal/kernel/lease.go) wraps pushTransact's host-refused error (internal/kernel/remote.go).
+- gate.Release (internal/gate/gate.go) retries g.release once after releaseRetry (5 s) only on that error. release finds the handoff it already wrote and calls ReleaseNoted.
+- next.go has a hint for ErrPushFailed.
+- The test is in internal/gate/fence_test.go, through the new fenceGateOn(t, remote).
+Check first: the test's hook prints a message the push's own backoff doesn't match. Had it printed 'Internal Server Error', the transaction would have retried by itself, and the mutants would have survived.
