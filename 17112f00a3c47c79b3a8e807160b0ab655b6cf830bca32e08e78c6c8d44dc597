@@ -1,0 +1,7 @@
+4148ac6b72a3cf191629750e2e0a2ba9
+Done in commit 4355628 on main.
+- cmd/tafereel/main.go: given() passes -ttl to the MCP server only when it was set, so the server's 15-minute default applies otherwise.
+- internal/gate/fence.go: heartbeat(), called on the holder's live-lease path. With under half the lease left it renews by the lease's own length (Expires - At) through gate.Renew. A handoff never renews. A lost or no-longer-held lease refuses the write. Any other renew error lets the write through.
+I rewrote done-when line 2 while holding the lease, which flags the task for you: the original promised mutants for the other-task and after-reap cases. Those cases are guarded by Repo.Renew itself, not by the heartbeat, so no heartbeat mutant can turn them red. The test asserts them, and PLAN.md says so.
+Check first: run both tests and the two mutants named in the evidence.
+Live check: lease-ran-out refusals in the pilot should fall once agents restart on this build.
