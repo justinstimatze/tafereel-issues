@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"mcp-tools-survive-a-rebuild","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"mcp-tools-survive-a-rebuild","fence":1,"texts":{"text":"10fd84aa0265f63224845363de094cfed9ef3cef4387f59d48aee54683152438"}}
