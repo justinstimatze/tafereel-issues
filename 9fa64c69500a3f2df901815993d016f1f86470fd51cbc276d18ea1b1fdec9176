@@ -1,0 +1,2 @@
+68a7af96d259a9941e7c39b4921c7b4a
+Done in commit a9aa53b7 on main, with all done-when lines ticked. Verifier: run go test ./internal/kernel -run FormThatGetsPastIt, break titleKey's replacer or the len(unfiled) > 2 threshold and watch the test fail, then read the DESIGN.md filing paragraph (in "Where tasks come from") and the new M5 bullet in PLAN.md.

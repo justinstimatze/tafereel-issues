@@ -1,4 +1,0 @@
-1981fcce30df3ff111e2531f3a6413c1
-- [x] ObjectiveRef matches a hyphenated ref against a title with spaces, and a ref matching nothing names up to 3 closest objective ids, tested by TestAFilingRefusalGivesTheFormThatGetsPastIt and mutation-checked · path:internal/kernel/filing_test.go@a9aa53b748b38ffc65ab002a5f9eafd223af6bae
-- [x] A related section of prose is refused once with the ids-only form, and the near-duplicate refusal names that form, in the same test · path:internal/kernel/filing.go@a9aa53b748b38ffc65ab002a5f9eafd223af6bae
-- [x] DESIGN.md and PLAN.md state the rule in the same commit · path:DESIGN.md@a9aa53b748b38ffc65ab002a5f9eafd223af6bae
