@@ -1,0 +1,2 @@
+bafaf026c0d89a35bc406c149dc22ba5
+On a task an agent filed, the agent owns source, so each importer write to it builds on the importer's own last proposal and the fold opens a new contest every time: one per Linear change, forever. The fold gains one deterministic rule: a patch whose base is the same author's open proposal on that section replaces that proposal in place, keeping the contest's current side. A patch built on another writer's proposal still opens a contest.
