@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"import-skips-its-open-contest","fence":1,"texts":{"text":"8f4e3c00f04f5db20aaf7af4d0fe8c1f38f54a4306a24ae40f3f24d3273348fb"}}
+{"v":1,"kind":"file","task":"push-reads-importers-source","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"ef14eae87b505dd3e2ca017b6b923ac548e8b07471b41a1b33f2f506b17236e0","sections.spec":"e87ba47b9e77d39c4f0fb058c64cb561692beba2bac223f6515453bab6f2e9ee"}}
