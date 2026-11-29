@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"import-skips-its-open-contest","fence":1,"ref":"commit:65428dc06eb7735050c8eb878466af99e06f666c","texts":{"text":"39178bc33f4bdef9b83e1e43b9dc1442dda147990bbf339cfaaaac27879d0b7a"}}
+{"v":1,"kind":"patch","task":"import-skips-its-open-contest","section":"done-when","base":"b7f432978048286776368e549bc816779338bcd3","fence":1,"texts":{"text":"9dd9db0e1e2fc4a5c103665c7d0e722441515602fd8c8fafd32b4b481ab20854"}}
