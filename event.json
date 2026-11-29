@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-heartbeat","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"lease-heartbeat","section":"spec","base":"5462e850eb0aa931e2eaf37647b0193b035832bb","fence":1,"texts":{"text":"df7ed371496befa44b5af5ddfa292f78359dfc0f2634c701f0ac851019860e18"}}
