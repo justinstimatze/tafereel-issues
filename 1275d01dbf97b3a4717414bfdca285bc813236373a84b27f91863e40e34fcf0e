@@ -1,4 +1,0 @@
-283c63f0c2a9297ec3c55b0addcc1366
-- [x] Evidence citing a commit only origin has passes after one fetch (TestEvidenceCitingACommitOnlyTheRemoteHasFetchesItAndPasses) · commit:4dfca1b6929878cd07bc6354c8a9e088ee595274
-- [x] A commit already in the checkout triggers no fetch, and a commit nobody has is refused with the usual text (same test; mutants: no fetch, fetch on every call) · commit:4dfca1b6929878cd07bc6354c8a9e088ee595274
-- [x] PLAN.md and DESIGN.md say the check fetches on a miss, in the same commit · commit:4dfca1b6929878cd07bc6354c8a9e088ee595274
