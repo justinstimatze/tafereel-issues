@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"release-retries-host-refusal","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"release-retries-host-refusal","fence":1,"texts":{"text":"bf402000bd74d3502c499733d8689981277a1a526c1331fb3d04a2fa03171e8a"}}
