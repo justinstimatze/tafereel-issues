@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"stats-counts-imports-apart","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"279c99e9546079dfb80b1c433ec34bd1fe05297e071404399aa7093db7d26f50","sections.spec":"4101d9d02487ca7a8f5770604cf37eee866c8739a22d865aa3dfed5a3c75c803"}}
+{"v":1,"kind":"evidence","task":"mcp-tools-survive-a-rebuild","ref":"commit:9d59593088e2efa3dc2631268c57c997db7be16f","texts":{"text":"38b56edcba36c173d798b09715c1d463ba6221890f778d0a4d9330a4decd782e"}}
