@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"release-retries-host-refusal","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"71b5da4dadd0e83a503f9d4f236f8e69fd88e433258201828364188e74241c3a","sections.spec":"97279a18918da01e1976908a78ef0e86b4b629ac7d25dea2d916b76aae5bb3a8"}}
+{"v":1,"kind":"status","task":"release-retries-host-refusal","fence":1,"status":"In Progress"}
