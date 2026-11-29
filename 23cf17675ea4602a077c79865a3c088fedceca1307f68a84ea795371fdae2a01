@@ -1,2 +1,0 @@
-e7bec2f19efdb198689be22d6051ed69
-Done in the commit "A tick resting on evidence older than the task is refused on verify" (40d86c5). kernel.StaleTicks compares the newest ref evidence with the latest change to any section other than done-when and source; VerifyWith appends its reasons; view.StatsOf counts them per done-when author as stale_ticks. The verifier should run both named tests and try a mutant on StaleTicks. Limits are in PLAN.md: tasks with no ref evidence are not judged, and a cosmetic spec edit still asks for new evidence.

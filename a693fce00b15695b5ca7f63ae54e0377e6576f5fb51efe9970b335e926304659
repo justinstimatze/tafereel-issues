@@ -1,0 +1,5 @@
+48bf438f3c1905e344dd2139b436d0d6
+- [ ] TestThePulseNamesWhatIsAddressedToTheReaderAndNothingElse passes and goes red when the To filter is removed
+- [ ] TestAMentionShowsInTheMentionedAgentsPulseOnce passes and goes red when shown ids are not kept
+- [ ] the Claude Code mod's for-you count skips questions addressed to an agent, with its test updated
+- [ ] PLAN.md and DESIGN.md say what the inbox shows and its limits
