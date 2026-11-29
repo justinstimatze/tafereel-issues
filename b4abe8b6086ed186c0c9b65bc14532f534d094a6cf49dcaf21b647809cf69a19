@@ -1,3 +1,0 @@
-eb83e5a91668f67105c717c4b4461b3b
-- [ ] An evidence ref that is a pull request URL is refused with the merge-commit form, tested in TestEvidenceRefMustNameACommitOrARun and mutation-checked
-- [ ] PLAN.md states it in the same commit

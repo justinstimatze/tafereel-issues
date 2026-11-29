@@ -1,2 +1,0 @@
-001e454cff275862956542c1877f8d5f
-Agents in a pilot passed a pull request's URL as an evidence ref and got back only the accepted forms. When the refused ref is a pull request URL, the refusal says to cite its merge commit as commit:<sha> and put the link in the text. No new ref kind is added.
