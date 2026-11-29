@@ -1,2 +1,0 @@
-4050bc08076ef19eb52a6de2839ebab5
-go test ./internal/mcpserver -run 'TheReader|MentionShows' passes; mutants red: no to filter, no mention filter, own comments shown (first test), shown ids not kept (second). claude plugin test deploy/claude-code: 4 pass; removing the agent-question filter fails the status-line test. make check green.

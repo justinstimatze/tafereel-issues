@@ -1,0 +1,5 @@
+3114bfb567f24c194d8ec38c4e79f8a8
+- [x] TestThePulseNamesWhatIsAddressedToTheReaderAndNothingElse passes and goes red when the To filter is removed · commit:a44f5f8e19505061334dfee12371654a6fd9101a
+- [x] TestAMentionShowsInTheMentionedAgentsPulseOnce passes and goes red when shown ids are not kept · commit:a44f5f8e19505061334dfee12371654a6fd9101a
+- [x] the Claude Code mod's for-you count skips questions addressed to an agent, with its test updated · commit:a44f5f8e19505061334dfee12371654a6fd9101a
+- [x] PLAN.md and DESIGN.md say what the inbox shows and its limits · commit:a44f5f8e19505061334dfee12371654a6fd9101a
