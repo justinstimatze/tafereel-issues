@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"evidence-after-own-lease-ran-out","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"evidence-after-own-lease-ran-out","fence":1,"ref":"commit:1c7be6a098980abc9146402297b1e3d35193f88c","texts":{"text":"351ddd91a093b896f5ccbbe45cc1c290ea033730be4dae8c5bb3f6535003d305"}}
