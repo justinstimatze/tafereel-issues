@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"release-after-lease-ran-out","fence":1,"texts":{"text":"8c49c6353592d44038125936a547b9607e0e1c08fbc3cca0dd883cc5e0cabea9"}}
+{"v":1,"kind":"file","task":"import-skips-its-open-contest","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"616675dc83969875fba1a9e6c284f3dcc421a0154df3dbbbc821ba041ca789af","sections.spec":"5c0c5e9384e830732252a1641add01eff31a9f8109c168ee15a4dc5737e5b366"}}
