@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stale-ticks-refused-on-verify","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"stale-ticks-refused-on-verify","fence":1,"texts":{"text":"23cf17675ea4602a077c79865a3c088fedceca1307f68a84ea795371fdae2a01"}}
