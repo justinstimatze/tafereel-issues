@@ -1,4 +1,0 @@
-4238ea1e8bb1f333e66fa79f19e70fe7
-- [x] TestAHoldersStepShowsInThePulseAndExportWithItsAge passes, asserting a heartbeat renewal keeps the step's time, and goes red when a renewal without a step clears or re-times it · commit:262d2675fc6b1471e18e1c9a2fe198675c94b316
-- [x] a step with a newline or over 120 characters is refused before any marker is written, with a test · commit:262d2675fc6b1471e18e1c9a2fe198675c94b316
-- [x] export.schema.json names the new fields and PLAN.md and DESIGN.md say where the step lives and why · commit:262d2675fc6b1471e18e1c9a2fe198675c94b316
