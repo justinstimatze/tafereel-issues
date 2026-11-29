@@ -1,2 +1,0 @@
-1b8e2f8094eab8615f6f1e3c06354278
-TestEvidenceCitingACommitOnlyTheRemoteHasFetchesItAndPasses passes: a commit only origin had passes after exactly one fetch, a commit the checkout has makes no fetch, and a made-up sha is refused with the usual text. Mutants killed: no fetch (refused) and a fetch on every call (fetched for a present commit). make check green. PLAN.md and DESIGN.md updated in the same commit.
