@@ -1,0 +1,2 @@
+c9ee75d82d66c84d596593467b0d1911
+make check green. TestAFilingRefusalGivesTheFormThatGetsPastIt passes. 8 mutants killed: the hyphen and underscore replacements, the nearest list, its shared-word floor, its order, the prose threshold in both directions, and the near-duplicate wording.
