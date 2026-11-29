@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"own-proposal-supersedes","fence":1,"texts":{"text":"59aae1259c4608669a9333248062c6662b0d842e2740ec5fdb8108ce6fcdd063"}}
+{"v":1,"kind":"file","task":"lease-heartbeat","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1d121a7f82413af13ae9d3e1fa00506632b39835a18603ff07bf9e64919d4fec","sections.spec":"5725500c7a8f9ea1e0244795b5ef06f355b32bcc1aff0578df42f7ed6014a809"}}
