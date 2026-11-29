@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"lease-heartbeat","fence":1,"ref":"commit:43556281eb5b366ccb98f7cb9259052a37a2f1b8","texts":{"text":"ec49c51689025555ab47cbfe86bf18e7ed2746f760921520705e4129bdd4efca"}}
+{"v":1,"kind":"patch","task":"lease-heartbeat","section":"done-when","base":"5462e850eb0aa931e2eaf37647b0193b035832bb","fence":1,"texts":{"text":"b080ef6139fe0934860264a51a498956c37a026de9cc0858662e5d5b90e4a972"}}
