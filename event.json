@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"pulse-inbox","fence":1,"texts":{"text":"89f2c144d8d80249c5d7e32dc08ef1b645602fa7069d8c423565a0c47ad74976"}}
+{"v":1,"kind":"file","task":"lease-step","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1c3f5f5ac04ae777dd5dcd3749721478fd2fdb93d485463a42370832205dd44a","sections.spec":"69dd06c03522f132d2dda7a62437fc2c2084eb51adcea4e4e61157e034ded659"}}
