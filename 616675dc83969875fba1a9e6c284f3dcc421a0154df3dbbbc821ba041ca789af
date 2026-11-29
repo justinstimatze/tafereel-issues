@@ -1,5 +1,0 @@
-ffff9c898a822f3ad322a5bc6b8f6ff9
-- [ ] A second import with the same Linear text plans no patch when the importer's open contest already holds it, with a pushed version recorded (TestAnImportDoesNotReproposeTextItsOpenContestHolds)
-- [ ] A changed Linear text still proposes once, based on the open proposal
-- [ ] The test goes red with the fix removed, and PLAN.md M5.5 names it
-- [ ] Two bridge ticks after the build add no importer contest on a task that had one

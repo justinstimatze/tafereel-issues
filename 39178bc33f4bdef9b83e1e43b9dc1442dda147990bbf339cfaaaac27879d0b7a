@@ -1,0 +1,2 @@
+d204b6a598d32834425f26f03762885a
+go test ./internal/linear -run TestAnImportDoesNotReproposeTextItsOpenContestHolds -count=1: ok. Before the fix the same test failed at the second import (Patched:1, the same text proposed again). Mutant dropping the open-proposal case in inLinear: red at the second import. internal/linear, mcpserver and the other packages green (one mcpserver sync test timed out once in make check at load average 20 and passed 3 of 3 alone, then the package passed whole). PLAN.md M5.5 names the test and mutant; DESIGN.md Linear section states the rule.
