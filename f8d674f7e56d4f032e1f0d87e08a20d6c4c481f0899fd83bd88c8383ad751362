@@ -1,2 +1,0 @@
-bd349f4a0a90fea1b0701e47bb36e750
-go test ./internal/linear -run BehindTheCursor passes. Mutants, each red: readWaiting returning the scan alone (the import never re-reads the waiting issue; source keeps the old hash) and Import skipping forgetWaiting (the mark survives the read). make check green. PLAN.md M5.5 and DESIGN.md's push-sections paragraph changed in the same commit.
