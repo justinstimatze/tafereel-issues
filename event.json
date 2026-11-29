@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"evidence-after-own-lease-ran-out","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b7dcd233ea5eb1ac69f9cc34429bca2b174377184b0c131fc9510d19cfe4db30","sections.spec":"d5515de4897566242df2f28e78a431fdfd2165be5ac8c7c1d0accc35dee520f0"}}
+{"v":1,"kind":"status","task":"evidence-after-own-lease-ran-out","fence":1,"status":"In Progress"}
