@@ -1,0 +1,4 @@
+ecd8323314d6a1429b7ef57d6da54c22
+A description push waits forever once an agent has written a task's source section
+
+The import keeps source as its mirror of the tracker issue, with the hash of what it read. When an agent patches source, every later import of it lands as a contest, so source's current text is the agent's, and push compares Linear's description with a hash that never matches. The issue is then reported as edited in Linear on every push and the agent's section edits never reach it. Push should read the importer's own last word on source (lastBy), and the gate should refuse an agent's patch to source.

@@ -1,0 +1,4 @@
+6a64084e279a73e7b900f9ec187d6507
+- [ ] A push compares Linear's description with the hash in the importer's last source version, open contest included (test name in PLAN.md M5.5)
+- [ ] A patch to source by anyone but the writer of its first version is refused, with the reason (test name in PLAN.md M5.5)
+- [ ] DESIGN.md's Linear import bullet says only the import writes source
