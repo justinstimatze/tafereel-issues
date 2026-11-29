@@ -1,4 +1,0 @@
-0cd1c19de6f599dcb6cfb5cb7f086799
-- [x] README describes the hook, token counts and linear push as they are · path:README.md@92ca81b9020f69a093e31a8eb3989177d8d65516
-- [x] a test shows ensureKey makes a 0600 key once and never overwrites one · path:cmd/tafereel/ensurekey_test.go@92ca81b9020f69a093e31a8eb3989177d8d65516
-- [x] a test shows next and stats stay under the read cap and name what they omit · path:internal/view/stats_test.go@92ca81b9020f69a093e31a8eb3989177d8d65516
