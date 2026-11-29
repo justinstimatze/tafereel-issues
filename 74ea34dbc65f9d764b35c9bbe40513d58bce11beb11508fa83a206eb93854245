@@ -1,0 +1,3 @@
+38e89948f0f969446a73ea7ce5ef5070
+- [x] An evidence ref that is a pull request URL is refused with the merge-commit form, tested in TestEvidenceRefMustNameACommitOrARun and mutation-checked · path:internal/kernel/filing_test.go@00b7ddec440cade263742fd9971fbc62fc92f912
+- [x] PLAN.md states it in the same commit · path:PLAN.md@00b7ddec440cade263742fd9971fbc62fc92f912

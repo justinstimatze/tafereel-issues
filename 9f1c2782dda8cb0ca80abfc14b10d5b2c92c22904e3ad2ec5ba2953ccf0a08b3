@@ -1,2 +1,0 @@
-ed43322a490f3652c5a7e60d17ca8bfd
-make check green. TestEvidenceRefMustNameACommitOrARun passes and covers a pull request URL (hint present) and a non-PR ref (no hint). The hint condition and its wording mutants are both killed.
