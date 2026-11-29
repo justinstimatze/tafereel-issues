@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"import-skips-its-open-contest","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"import-skips-its-open-contest","fence":1,"ref":"commit:65428dc06eb7735050c8eb878466af99e06f666c","texts":{"text":"39178bc33f4bdef9b83e1e43b9dc1442dda147990bbf339cfaaaac27879d0b7a"}}
