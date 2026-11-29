@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"release-retries-host-refusal","fence":1,"texts":{"text":"bf402000bd74d3502c499733d8689981277a1a526c1331fb3d04a2fa03171e8a"}}
+{"v":1,"kind":"file","task":"defective-check-blocks-verify","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1093a6f1b56fd88c1fb2be8daec81c32167fb512cd7234b635ebb836ed17b726","sections.spec":"428e081f82a94c061bf5153debe6be4b9ad09b434ae846c56aec40f495f3110c"}}
