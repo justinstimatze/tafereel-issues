@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"import-skips-its-open-contest","fence":1,"texts":{"text":"8c5e37d90f395e5a7145d0aa2d8c585171b99b8a655a25d29cb2f1927cf8e5ea"}}
+{"v":1,"kind":"patch","task":"import-skips-its-open-contest","section":"done-when","base":"11c0551431f589084ebb11181316eb7794a8230e","fence":1,"texts":{"text":"a7221ab24bd8c7f1d65d58d337c50577004813d199527322716b99885f74892a"}}
