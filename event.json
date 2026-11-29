@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"release-retries-host-refusal","section":"done-when","base":"9525048967f7298467dbc35a903db22d97b4ef0d","fence":1,"texts":{"text":"923ae4a536354bde5134d6c4d18289fdff7b4b0872b0fb79e8624622f0c0583f"}}
+{"v":1,"kind":"status","task":"release-retries-host-refusal","fence":1,"status":"Backlog"}
