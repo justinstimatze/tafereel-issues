@@ -1,2 +1,0 @@
-57072dafaa08a15bc1d5f8449f27998d
-TestAReleaseTheHostRefusedIsRetriedWithoutASecondHandoff passes against a local remote whose pre-receive hook declines the first push. The release lands, there is 1 handoff and the lease is no longer claimed. A release by a non-holder is refused within 1 s, with no retry wait. Mutants killed: no retry (the release fails), retry on every error (waited 2.03 s), error left untyped (the release fails). make check green. PLAN.md and DESIGN.md updated in the same commit.

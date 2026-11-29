@@ -1,0 +1,4 @@
+82a119b9535a7be98954489203b21c64
+- [x] A release whose first push the host refuses is retried and lands with one handoff (TestAReleaseTheHostRefusedIsRetriedWithoutASecondHandoff; mutant: no retry) · commit:95e63919d9fe2f7f7fe4c023117f251b5fdc6526
+- [x] A lost race is not retried: only errors wrapping kernel.ErrPushFailed are (same test or its own) · commit:95e63919d9fe2f7f7fe4c023117f251b5fdc6526
+- [x] PLAN.md and DESIGN.md say so, in the same commit · commit:95e63919d9fe2f7f7fe4c023117f251b5fdc6526
