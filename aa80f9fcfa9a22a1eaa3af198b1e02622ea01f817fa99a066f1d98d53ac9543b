@@ -1,0 +1,2 @@
+6af36d24677202f12aa92f3e74fe67b8
+Done in commit 00b7ddec on main, with both done-when lines ticked. Verifier: run go test ./internal/kernel -run EvidenceRefMust, break the "/pull/" check in internal/kernel/event.go and watch the test fail, then read the PLAN.md M2 evidence-ref entry.
