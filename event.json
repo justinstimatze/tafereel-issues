@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"defective-check-blocks-verify","fence":1,"texts":{"text":"b24ffe589a2f609265b8a53232292d914ccf8eba6118c29316019c320e9d3ab7"}}
+{"v":1,"kind":"file","task":"stale-ticks-refused-on-verify","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"6e9433bacd9f5fe5dc2fabaf50153cf4ee59f8bcb9cdb7a11edc681014c5ba59","sections.spec":"41f37cc1c33978b2a34e7738542bfd9525b933643aafcb8ab617886881c854dc"}}
