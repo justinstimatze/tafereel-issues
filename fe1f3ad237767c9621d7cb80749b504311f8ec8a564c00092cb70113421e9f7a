@@ -1,0 +1,4 @@
+f3a2515b467e47f58951504be633ac6e
+- [x] A push compares Linear's description with the hash in the importer's last source version, open contest included (test name in PLAN.md M5.5) · commit:02793d83e4f6abf6e1c8aff9fd31bd973a263d56
+- [x] A patch to source by anyone but the writer of its first version is refused, with the reason (test name in PLAN.md M5.5) · commit:02793d83e4f6abf6e1c8aff9fd31bd973a263d56
+- [x] DESIGN.md's Linear import bullet says only the import writes source · path:DESIGN.md

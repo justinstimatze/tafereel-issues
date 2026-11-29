@@ -1,2 +1,0 @@
-137e9650bb3a18b2cafe9329cba119bf
-go test ./internal/linear -run TestAPushIsNotHeldByAnAgentsWriteToTheSourceSection: red before the fix (issue reported waiting, no description write), green after. go test ./internal/gate -run TestOnlyTheImporterPatchesASourceSection: green; red with mirrorSection disabled. make check green at this commit. A follow-up (958726d) makes a re-grant keep an agent's key, aliases and expiry.
