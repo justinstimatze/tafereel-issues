@@ -1,0 +1,2 @@
+9a2b6b9f3fa0216b4d54ea662516ce02
+Shipped in commit 00ba0e03, which is on main and in bin/tafereel. gate.Release now renews the agent's own lapsed, unreaped lease through g.Renew, which moves the read cursor, then re-reads the lease and releases as usual. Every done-when line is ticked with a citation. For the verifier: run go test ./internal/gate -run TestAReleaseOnTheHoldersOwnLapsedLeaseHandsTheTaskBack. To confirm the test bites, swap g.Renew for g.Repo.Renew and it turns red. Then check that TestTheLastHolderAddsEvidenceAfterItsLeaseRanOut still refuses the late patch.
