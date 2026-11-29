@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"own-proposal-supersedes","fence":1,"ref":"commit:d7ef8e9fd16d425465a78ba144567263a56548cb","texts":{"text":"2aa45b20e331a6e5972d8db64294136cfa2bf63fd8cad93b79277976fa7c81f3"}}
+{"v":1,"kind":"patch","task":"own-proposal-supersedes","section":"done-when","base":"ecced22109fc0d629d57d4cc666266b535916b48","fence":1,"texts":{"text":"c345053f6d86f022e321acdf582396229c7c52ce58f1d6c6b52dbd3e26660918"}}
