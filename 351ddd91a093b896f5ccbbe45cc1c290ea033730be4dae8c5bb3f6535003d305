@@ -1,0 +1,2 @@
+8e8d78a81c65b7ba2ad4e9ef7051e55b
+make check green. TestTheLastHolderAddsEvidenceAfterItsLeaseRanOut passes; mutants on the exception, its evidence-only check and its fence check each killed. A line clearing the fence survived its mutant, because the fold already keeps evidence fenced by an unreaped expired lease, so it was deleted. TestATasksWorkChangesOnlyUnderItsLiveLease now pins the ran-out refusal on a handoff.

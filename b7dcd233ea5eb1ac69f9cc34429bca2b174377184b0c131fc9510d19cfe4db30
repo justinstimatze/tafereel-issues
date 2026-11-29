@@ -1,3 +1,0 @@
-084887741f68911a3a6d5dffc85a0ed7
-- [ ] internal/gate/fence.go lets an expired lease's own holder add evidence, and still refuses its patch, tested by TestTheLastHolderAddsEvidenceAfterItsLeaseRanOut and mutation-checked
-- [ ] DESIGN.md and PLAN.md state the rule in the same commit

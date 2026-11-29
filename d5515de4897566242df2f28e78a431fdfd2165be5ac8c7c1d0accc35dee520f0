@@ -1,2 +1,0 @@
-bd7b2dc300a50e9aadbc40580196156e
-The last holder may add evidence without a live lease, because proof often comes after the work. But when the holder's own lease has expired and nobody has reaped it, the fence gate refuses with "your lease ran out" before it reaches that exemption, and agents retry the same evidence. Once the holder's own lease has expired and nobody else holds the task, its evidence lands as it would after a release. Patches and other writes that change the work stay refused with "your lease ran out".
