@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"mcp-tools-survive-a-rebuild","fence":1,"ref":"commit:78bfdda067c1700fed0e3190fa4bab8d09dab7cb","texts":{"text":"b3f1a78f6611f40a94e312050ac064161d0d88db8c9682d88dc475855d9e1245"}}
+{"v":1,"kind":"patch","task":"mcp-tools-survive-a-rebuild","section":"done-when","base":"7255c03c9f900cb2406f87a2bf3afc32eba71239","fence":1,"texts":{"text":"d2f561235018d19671116d239c0814b09558b05d54638e95bc253c951249d3f8"}}
