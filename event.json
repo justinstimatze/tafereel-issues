@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"release-retries-host-refusal","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"release-retries-host-refusal","fence":1,"ref":"commit:95e63919d9fe2f7f7fe4c023117f251b5fdc6526","texts":{"text":"57241aea2bba7f5f8d16fca195addbbb76733f480bd4de5accb50a97dbd13215"}}
