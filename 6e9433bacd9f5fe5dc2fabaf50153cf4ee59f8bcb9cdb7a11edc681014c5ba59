@@ -1,4 +1,0 @@
-d77df97bcd4979df56af17eef1e38d03
-- [ ] verify refuses each ticked line whose newest evidence predates the last change to the spec, and passes once evidence lands after it (TestATickedLineWhoseEvidencePredatesTheLastPatchIsRefusedOnVerify), mutation-checked
-- [ ] stats counts each agent's ticked lines without fresh evidence (TestStatsCountsEachAgentsTicksWithoutFreshEvidence)
-- [ ] PLAN.md, DESIGN.md and the stats result schema say so
