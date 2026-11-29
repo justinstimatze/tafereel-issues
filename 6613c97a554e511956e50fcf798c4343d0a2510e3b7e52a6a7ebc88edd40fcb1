@@ -1,2 +1,0 @@
-eb68d53284304245d2619482c6d7a8cd
-The brief's cap cut the latest handoff to nothing ("omitted: latest handoff: 0 of 942 bytes") while it printed a 900-byte evidence entry in full. The handoff is what the next holder or verifier needs first. When the brief must cut, it keeps the start of the latest handoff before evidence bodies and older entries, and trims evidence first.

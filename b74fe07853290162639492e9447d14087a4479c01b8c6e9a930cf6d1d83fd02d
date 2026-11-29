@@ -1,3 +1,0 @@
-d295b3203450e097d69de33def6bc273
-- [ ] a contract-named test shows a brief over its cap keeps the start of the latest handoff and trims evidence first, and goes red without the change
-- [ ] the brief stays under its token cap on the 500-task fixture (make tokens)
