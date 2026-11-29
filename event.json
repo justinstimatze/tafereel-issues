@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"push-reads-importers-source","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"push-reads-importers-source","fence":1,"ref":"commit:02793d83e4f6abf6e1c8aff9fd31bd973a263d56","texts":{"text":"f24200472f00b0df0e5353ea7a6007ae14f279a7055edacac154e2d1d4fe0182"}}
