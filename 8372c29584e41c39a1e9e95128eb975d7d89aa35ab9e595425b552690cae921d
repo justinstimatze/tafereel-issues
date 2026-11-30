@@ -1,0 +1,4 @@
+5752f9f953506687053dccf3accd65b3
+- [ ] concurrent appends by one signer in one clone all land, and a test turns red without the retry
+- [ ] an update-ref failure that is not a moved ref is not retried
+- [ ] PLAN.md and DESIGN.md say so

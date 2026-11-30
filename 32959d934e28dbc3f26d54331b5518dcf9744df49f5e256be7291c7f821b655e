@@ -1,0 +1,2 @@
+c8fc412c6dea37aa6a81c8b0b5005abb
+Two sessions writing as one agent through one clone race on the lane ref: today the loser gets "lane moved while writing" and its event is lost unless the caller retries. kernel.Append rebuilds the event on the new tip and tries again a few times when the lane or text ref moved under it, so every caller gets the retry. Any other update-ref failure still returns at once.
