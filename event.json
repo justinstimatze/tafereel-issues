@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"view-drop-newest","fence":1,"ref":"commit:e14b8deddedff182d47f5c92d234c48e6ac416b1","texts":{"text":"b43f539612682d10a6a56644861485fbff34f329e5a5f73a8b64c8c6e3c6cbfb"}}
+{"v":1,"kind":"patch","task":"view-drop-newest","section":"done-when","base":"81b66f593223b10a59cb50a6afd2b69f56b4a042","fence":1,"texts":{"text":"26adc32411d5eee36db44de9e2608478e7f05f86c79ea2145828350501e73a96"}}
