@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"reopen-over-mcp","section":"done-when","base":"5916c9e899c1f5acaace1fbb94d699da880ae79e","fence":1,"texts":{"text":"a04947ff459d7861224476a7adb0dec88d19740261d99d9904cb07207d8faff3"}}
+{"v":1,"kind":"status","task":"reopen-over-mcp","fence":1,"status":"Backlog"}
