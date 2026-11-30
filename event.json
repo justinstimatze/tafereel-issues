@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-the-agent","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"notify-the-agent","fence":1,"ref":"commit:99f68890cd998f1b62fc244db8717889d5aa9356","texts":{"text":"0fbef595ba3010e4228b817f46f5248540724ef06ad900e9a57e4bae0e69e32a"}}
