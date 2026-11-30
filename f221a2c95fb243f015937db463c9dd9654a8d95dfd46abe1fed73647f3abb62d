@@ -1,0 +1,2 @@
+e5e036effa4a7232ad31cdaf04c59b0e
+The CLI's file sets no TTL, so a task filed from a script can never reach tafereel expire. `tafereel file -expires 14d` (days, a duration or a date, as grant takes) sets the event's TTL to that span in seconds, refused when not after now. TTL counts from the task's newest activity, so the task expires after that long quiet.
