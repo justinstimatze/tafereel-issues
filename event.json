@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"renew-keeps-lease-length","fence":1,"texts":{"text":"5839a53664dd780d8bda83cebfd29907e466b2098d31b6490c46906ad55d9beb"}}
+{"v":1,"kind":"file","task":"lease-length-cap","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"14d385d485d297c315a9f515eb9dfe83497e43614416d11a8359e89c363ce6fe","sections.spec":"7cdf67ae58ddf81897816b20d560e756418a5ada8a5ac28e2f8b84edba215546"}}
