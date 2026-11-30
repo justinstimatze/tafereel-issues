@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"renew-keeps-lease-length","fence":1,"ref":"commit:18f53d1c7fe16655ecb5f08ce8b6746cfeadd7f0","texts":{"text":"8bfc1679dff56dd40d8162ab925f31b15e07bed9694936bfc2f6a385554659b2"}}
+{"v":1,"kind":"patch","task":"renew-keeps-lease-length","section":"done-when","base":"38966a71b230bc31c314e6d2517f5fcf7c26ffeb","fence":1,"texts":{"text":"5980335d1f82bd2521f2105fdd7c1633aa6354555fa2b04a0a0d91738d03c49d"}}
