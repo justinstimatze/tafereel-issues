@@ -1,0 +1,4 @@
+bcd90761394843bd8d6711f264d47d88
+- [ ] a question is pushed once and cleared once answered, against a local server, with a token and without its text by default; each guard mutation-checked
+- [ ] a refused post fails the round and the next round sends it
+- [ ] PLAN.md, DESIGN.md and the CLAUDE.md layout say so
