@@ -1,0 +1,2 @@
+388663143f17e5a252a6430b36b04aee
+Commit a5d1d3a adds the two tests from review@justin's comment. view.PersonAnswers now holds the answered-by rule, and the CLI calls it. Verifier: rerun the view open tests, the two mutants the comment named (drop the Principal clause, drop max0), and cmd TestOpenClosesAnAskOnlyForThePersonsPersonalAgent.

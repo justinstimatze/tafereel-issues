@@ -1,2 +1,0 @@
-fa03ec8a35ce678bb63f1a0523d7ef9a
-Added the two tests review@justin asked for. The answered-by rule moved to view.PersonAnswers. TestOnlyThePersonOrTheirOwnPersonalAgentClosesTheirAsk shows another person's personal agent, a worker, and any agent under bare keys do not close an ask. TestANegativeLooseShowsTheQuestionsAndNoTasks covers a negative N. Mutants red: no principal check, personal role unchecked, bare keys trusted, no clamp. make check green; pushed.
