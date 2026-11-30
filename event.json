@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lane-moved-retry","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"lane-moved-retry","fence":1,"ref":"commit:96600da9cfd38a89d44cc5c0418ea36ef56b4a5d","texts":{"text":"0f5193c28734e96e510959213a91cc017a8c260f3a55bedf78a9260e6e937e4f"}}
