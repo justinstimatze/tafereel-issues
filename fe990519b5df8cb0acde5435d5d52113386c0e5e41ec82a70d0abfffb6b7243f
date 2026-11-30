@@ -1,0 +1,4 @@
+d9984b2faa051a0c24c4e28afc6b995a
+- [ ] a personal agent's pulse shows its person's items, and a worker's does not; each guard mutation-checked
+- [ ] notify -exec gives a personal agent its person's items and a clear, and a failing command fails the round
+- [ ] PLAN.md and DESIGN.md say so
