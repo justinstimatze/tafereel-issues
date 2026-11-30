@@ -1,2 +1,0 @@
-d1133ef5ceff05e9842b3a649730b1b3
-Ran `claude plugin validate deploy/claude-code`: passes. `claude plugin test deploy/claude-code`: 4 pass. A headless `claude -p --plugin-dir deploy/claude-code` on `tafereel sample` worked c4 from next to release in 7 tafereel calls, with one refusal: a tick without a typed citation. The instructions now name that citation; TestTheInstructionsNameTheCitationATickedLineNeeds goes red when the clause is removed. `make check` green; pushed to main.

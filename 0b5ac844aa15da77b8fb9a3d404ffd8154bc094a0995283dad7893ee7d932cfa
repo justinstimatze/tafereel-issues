@@ -1,0 +1,4 @@
+4c029da9219a77dc8bd7e0bcb3edec93
+- [x] deploy/claude-code carries .mcp.json and skills/tafereel/SKILL.md, and claude plugin validate passes · commit:329f8337b39da9885698aab091be1edbd3a84e36
+- [x] a fresh session with --plugin-dir works a sample task from next to release; its call count and refusals are in PLAN.md · commit:329f8337b39da9885698aab091be1edbd3a84e36
+- [x] the MCP instructions name the typed citation a ticked done-when line needs · commit:329f8337b39da9885698aab091be1edbd3a84e36
