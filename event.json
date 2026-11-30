@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"renew-for-long-waits","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"renew-for-long-waits","fence":1,"texts":{"text":"f73d1417965fbba555edc6329ca370090e7da5747b0c608cbf5eb3cb9e96e1f5"}}
