@@ -1,0 +1,4 @@
+83a862ead401e56c12658473b396f04e
+- [x] tafereel audit draws one task from every verifier with a verdict in the window before any verifier gets a second, reproducible under a seed; TestAuditDrawReachesEveryVerifierBeforeAnyTwice goes red under its mutants · commit:77db0176a7febf844de861c7820927611eb9ead6
+- [x] The brief's record line names five commits and counts the older ones, under a test · commit:77db0176a7febf844de861c7820927611eb9ead6
+- [x] PLAN.md and DESIGN.md say so, including why a weight by verdict count was dropped · commit:77db0176a7febf844de861c7820927611eb9ead6
