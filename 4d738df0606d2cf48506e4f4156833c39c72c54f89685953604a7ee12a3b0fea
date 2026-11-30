@@ -1,6 +1,0 @@
-d35d4cc74c0964b9566eaa4f70a41894
-- [ ] TestSearchFindsATaskByAWordInAnySectionOrComment passes and goes red when comments or sections are not searched
-- [ ] TestSearchStaysUnderTheCapAndNamesWhatItOmits passes and goes red when the cap is removed
-- [ ] tafereel_search is on the full MCP menu and tafereel search on the CLI, each with a test
-- [ ] make tokens keeps the search's answer under 1k tokens on the 500-task fixture
-- [ ] PLAN.md and DESIGN.md record search with its mutants and Limits
