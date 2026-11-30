@@ -1,2 +1,0 @@
-1b04d094136045d18f03beda9c5c971c
-A person should hear when they are needed, including on a phone. `tafereel notify -to <person>`, run from cron, posts each new item from the person's inbox to the ntfy topic in TAFEREEL_NTFY_URL (TAFEREEL_NTFY_TOKEN is an optional bearer token; neither ever goes in the workspace). It clears a push once its item is no longer current, such as an answered question, through the same sequence id. A refused post fails the round and the next round sends again. The body names only the item's kind unless -lines is given.

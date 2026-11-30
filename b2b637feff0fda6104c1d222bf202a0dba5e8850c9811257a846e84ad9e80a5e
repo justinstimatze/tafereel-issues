@@ -1,0 +1,2 @@
+ebc27425b37d56655ae2f5ea3adf2aa0
+Both tests pass: TestNotifyPushesAQuestionOnceAndClearsItWhenAnswered (CLI, httptest server, a 503 round first) and TestNotifyPushesOnceClearsOnAnswerAndResendsAFailedRound (view). 8 mutants red: line always sent, no token, clear by another sequence id, host status ignored, cursor saved on a failed round, old open question dropped past the lookback, no clear, pulse cursor shared. make check green.
