@@ -1,0 +1,4 @@
+2eceeb6b8557ff08c2835c18dc529aa3
+- [x] The brief shows a record line above the latest handoff: done-when ticked k of n, the open lines, and the commits evidence cites, newest first, deduplicated, computed from the fold; TestAHandoffCarriesTheTasksCitedCommitsAndOpenLinesWithoutTheAgentWritingThem goes red under each mutant · commit:6501e4f4a98c0b0eeac3ac28288f0054345b061d
+- [x] The record line survives a brief cut to a small cap, and the handoff text stored is the agent's own · commit:6501e4f4a98c0b0eeac3ac28288f0054345b061d
+- [x] PLAN.md and DESIGN.md name it, and PLAN.md's search Limit says slim finished tasks are found by title and spec · commit:6501e4f4a98c0b0eeac3ac28288f0054345b061d
