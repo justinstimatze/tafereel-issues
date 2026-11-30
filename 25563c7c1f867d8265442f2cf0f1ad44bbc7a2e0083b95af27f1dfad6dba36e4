@@ -1,0 +1,2 @@
+d736ef19861209db2421b2473c9a8f4d
+Ship deploy/claude-code as a plugin that installs from its local path: the tafereel MCP server (configured from TAFEREEL_* in the environment), a skill for working a task from claim to release, and the existing status line and pane. Trial it in a fresh headless session on the sample workspace and count the calls. The public README quickstart waits on the public-release sweep.
