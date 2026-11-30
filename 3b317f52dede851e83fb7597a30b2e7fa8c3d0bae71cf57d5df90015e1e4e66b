@@ -1,0 +1,6 @@
+c9450fdaf6f9e605863e0a50f2a10f6e
+- [ ] TestAPersonsHoldRefusesTheHoldersWritesButNotItsRelease passes and goes red when the fence's hold check is removed
+- [ ] TestAHeldTaskIsUnclaimableUntilLiftedEvenAfterAReap passes and goes red when MayTake's hold check is removed
+- [ ] only a personal agent may sign a hold, checked by a test with a role mutant
+- [ ] the push bridge posts a hold as a comment, checked by a test
+- [ ] PLAN.md and DESIGN.md record the hold with its mutants and Limits
