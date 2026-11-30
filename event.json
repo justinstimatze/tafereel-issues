@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"merged-waits-for-every-line","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"merged-waits-for-every-line","fence":1,"ref":"commit:64b627cf7dc22ccffa6297d0da70204a553aac5d","texts":{"text":"f7184c4f489d18ceb33c21c648e8ee69563a02c3e33a8aa05f0daca03a2f96a6"}}
