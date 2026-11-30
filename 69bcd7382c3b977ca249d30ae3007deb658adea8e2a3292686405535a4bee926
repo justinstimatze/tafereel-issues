@@ -1,2 +1,0 @@
-9bd987fff571bea35d4f443f47a07951
-Built and pushed in c15205d; every done-when line ticked against it. A verifier should check first: the mutants listed in the evidence (each a one-line removal), that release under a hold still undoes the claim's status move (the gate's releasing flag), and that a reap during a hold leaves the task unclaimable. Known limits, in PLAN.md: only the gate enforces a hold, the import batch path is unchecked, and the CLI has no hold verb.
