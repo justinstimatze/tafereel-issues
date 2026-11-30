@@ -1,2 +1,0 @@
-5a2ba07eff948454019772296e9e2ca4
-Pushed as 7b2b747. cmd/tafereel/notify.go holds the ntfy client: POST with X-Sequence-ID set to sha256(item id)[:16 hex], and PUT <topic>/<seq>/clear. view.Store.Notify keeps a "notify" cursor apart from the pulse's. Inbox now keeps a seen question current past its lookback. Limits: one-way only, not yet run against ntfy.sh itself, and an item the cap held back waits for the next round.
