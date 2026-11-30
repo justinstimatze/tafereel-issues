@@ -1,2 +1,0 @@
-18aab194f123390f1408ef201eedfbcb
-Done in the commit dropping the newest titles (e14b8deddedf). deploy/claude-code-view no longer keeps or draws shipped titles; it asks export for -limit 1 and shows the total and per-objective counts. PLAN and docs/building-views.md say so. Check first: claude plugin test deploy/claude-code-view.
