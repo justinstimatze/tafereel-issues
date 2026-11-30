@@ -1,2 +1,0 @@
-0cadb2289db7cec8a0e6bfd00e7ee753
-Closing a task takes an ask off the person's open list as surely as answering it, and an agent may close what it filed. `tafereel open` keeps listing, for 7 days, each ask meant for the person whose task someone other than the person or their personal agent closed, unless the person answered it first. Each line names who closed it, when, and the close text; the header counts them.
