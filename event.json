@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"audit-weighted-draw","fence":1,"ref":"commit:77db0176a7febf844de861c7820927611eb9ead6","texts":{"text":"7280516687c356e07cb175351faaa9c0317f55c9fb9c6cadaf99b6e0732c97fe"}}
+{"v":1,"kind":"patch","task":"audit-weighted-draw","section":"done-when","base":"f451f6a963d5865a681e030be556a349fb51f9f9","fence":1,"texts":{"text":"730754435b58f7b948b771caaadddf66ebe86041458b44492a8caef1f052c05e"}}
