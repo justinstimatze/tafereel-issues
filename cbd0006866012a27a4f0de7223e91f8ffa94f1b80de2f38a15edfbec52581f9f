@@ -1,0 +1,2 @@
+be96c8a1db03156628e82f6b7a072d04
+A renew over MCP that named no ttl took the server's 15-minute default, so a holder that had claimed for hours silently lost most of its lease. A renew with no ttl should extend by the lease's own length, as the heartbeat already does.
