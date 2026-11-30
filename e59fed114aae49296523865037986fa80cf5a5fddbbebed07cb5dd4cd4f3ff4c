@@ -1,3 +1,0 @@
-14461d2dba2c2b790d968a1ce7398476
-- [x] an erasure by someone else is listed for 7 days, oldest first; the person's own and older ones are not; each guard mutation-checked · commit:2442fcbb4426141f439951794f1493d632a9940a
-- [x] PLAN.md and DESIGN.md say so · commit:2442fcbb4426141f439951794f1493d632a9940a
