@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"lane-moved-retry","section":"done-when","base":"47534f2c0c18d699717f1c931edb5ec901c66489","fence":1,"texts":{"text":"7a43de0cb80b52180d775ad73b0cdaedd88d18c6477fe14f1106e768fb9b0e2d"}}
+{"v":1,"kind":"status","task":"lane-moved-retry","fence":1,"status":"Backlog"}
