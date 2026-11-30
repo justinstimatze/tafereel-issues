@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"claude-code-view-on","fence":1,"texts":{"text":"a53765b67b4dcfd95ecf1b58f5044edc602ee777f59ad18013adcc265b339cba"}}
+{"v":1,"kind":"file","task":"view-shipped-at-scale","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"59f8510879baa79ec87b0dab0d83edb6b1160bbbf3bcf8ec775ac407fcdde6bf","sections.spec":"045c72acb695f82ad38b7c42a203015ffde10459c85e5399e32f17453c5225e4"}}
