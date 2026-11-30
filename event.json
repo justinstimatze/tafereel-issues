@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"reported-spend","fence":2,"texts":{"text":"3e29641a1bb4a3e6ede6af68dc347ccaa6bb9e5ad0bb0a8bc0ff07306fbf6c20"}}
+{"v":1,"kind":"file","task":"plugin-for-own-fleets","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"23fb9448bb28169802a194bf021c390e91eb2bbbf665e2c9675cce4e7acfd221","sections.spec":"25563c7c1f867d8265442f2cf0f1ad44bbc7a2e0083b95af27f1dfad6dba36e4"}}
