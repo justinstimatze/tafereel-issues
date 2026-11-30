@@ -1,0 +1,2 @@
+fd281c68e228828e3c3d40b4d69808d3
+Added the verifier's three missing assertions to TestReportedSpendSumsIntoStatsPerObjective: negative dollars and an empty spend refused by Validate, and a stats window opening after the evidence counting none of it. Mutants red: no since window, negative microusd accepted, all-zero Cost accepted. Pushed to main.
