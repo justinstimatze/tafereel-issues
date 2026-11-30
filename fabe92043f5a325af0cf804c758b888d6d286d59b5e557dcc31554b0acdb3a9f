@@ -1,2 +1,0 @@
-647a5c497570b3765b32011eb0b5d2eb
-Pushed as e13b387. A raised tangle is probed with git merge-tree between each task's newest cited commit, in the first code checkout that holds both. Conflicting files are named in both pulses and both tangle notes. Verifier: run the two tests. Check that a pulse with no tangle never runs git: ProbeTangles returns at once on an empty list. Check that the CLI probe works without -key. Not done: conflicts that arise after a tangle was raised, leases with no shared scope, and the claim reply.
