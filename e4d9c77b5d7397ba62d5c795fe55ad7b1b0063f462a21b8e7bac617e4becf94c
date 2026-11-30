@@ -1,0 +1,4 @@
+3008f8931613ebd00af2a5881accb48f
+- [ ] a forked lane keeps this clone's event and its text, and sync returns ErrForked naming the lane; each guard mutation-checked
+- [ ] ErrForked names a next call
+- [ ] PLAN.md and DESIGN.md say so

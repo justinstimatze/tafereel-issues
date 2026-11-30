@@ -1,0 +1,2 @@
+075d856f9963a6ee1440d2c46874c3c9
+Two clones writing as one agent fork its lane. Sync took the remote's lane over the local one with no error, so one clone's events vanished while the lanes compared equal. Sync now keeps this clone's lane and returns ErrForked naming it. A clone that never saw the remote's text store replays all of its own texts onto it. The refusal names the next step.

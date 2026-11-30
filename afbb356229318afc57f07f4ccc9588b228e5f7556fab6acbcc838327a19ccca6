@@ -1,2 +1,0 @@
-84919033403b86673f82584c77efe683
-The review's survivors are fixed in 5ed1813. The test now covers a closed task holding a question to someone else (asserted absent), a Done task (asserted absent), and two of the person's questions on one task (asserted in order). All three mutants (drop the To check, drop the Done check, reverse the question tie-break) are red. make check is green. Ready to verify again.
