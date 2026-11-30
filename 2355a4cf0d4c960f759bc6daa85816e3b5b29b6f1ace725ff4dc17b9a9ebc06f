@@ -1,0 +1,2 @@
+ca8c56fc1cf5492c894bbcbcc6287c5c
+Pushed as 88eb04d. Sync in remote.go collects event lanes that neither contain nor are contained by the remote's lane, keeps them, and returns ErrForked at the end. The text branch replays from the start when the remote store was never seen. Limit: a forked clone's events stay unpublished, and nothing re-signs them onto the remote's lane.
