@@ -1,2 +1,0 @@
-9db29501d2953042961e86cd22d20faa
-TestASyncNeverDropsEventsFromALaneAnotherCloneForked passes. Three mutants go red: lane taken from the remote, fork not reported, texts not replayed. TestEveryRefusalKindNamesTheNextCall covers ErrForked. The whole kernel package and make check are green.

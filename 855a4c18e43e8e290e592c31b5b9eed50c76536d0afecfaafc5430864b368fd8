@@ -1,0 +1,4 @@
+fad45c6da661179cee466e6fe15957f8
+- [x] a forked lane keeps this clone's event and its text, and sync returns ErrForked naming the lane; each guard mutation-checked · commit:88eb04d276c549a0da84c76106a7bad7bde3294c
+- [x] ErrForked names a next call · commit:88eb04d276c549a0da84c76106a7bad7bde3294c
+- [x] PLAN.md and DESIGN.md say so · commit:88eb04d276c549a0da84c76106a7bad7bde3294c
