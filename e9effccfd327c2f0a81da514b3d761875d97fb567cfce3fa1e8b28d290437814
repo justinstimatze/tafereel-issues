@@ -1,2 +1,0 @@
-87bdff7276a7211f5087cb3df9175753
-The leak is fixed in 959e04d. ntfy.do unwraps *url.Error, so a failed request reports only "ntfy POST: <cause>". The CLI test now points at an unreachable host whose URL holds "secret-topic" and asserts the output never contains it. Its mutant, the unwrap skipped, is red, and make check is green. Ready to verify again.
