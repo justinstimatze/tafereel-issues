@@ -1,1 +1,1 @@
-{"v":1,"kind":"comment","task":"sync-names-forked-lane","texts":{"text":"b3df681d42e1da0c0eff1dfdde10eacfc6c3f36f3b1f03d8aa732d5966361349"}}
+{"v":1,"kind":"file","task":"lane-per-clone","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"8914ee0dd89b010d55a10f8bc71100dc5495cd88d8a77ddcd3abe0c1cd277e79","sections.spec":"46b9bd23ec8bfe111cdc392f7361015817d721b3edc28fdef6d4476161134e47"}}
