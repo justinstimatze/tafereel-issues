@@ -1,2 +1,0 @@
-bb1adc5ea5367d5d317150dd64dbe2ad
-Done in the Merged-waits commit (64b627cf7dc2): Landed skips a task whose done-when has a line not yet ticked, at evidence time and on the sweep. A task with no done-when section still moves as before. Ready for verify.

@@ -1,0 +1,2 @@
+6d422f60770607bcb53ceb305af5e646
+Closed the reviewer's gap: t7 now ticks line one and keeps line two open; the mutant reading only the first done-when line now fails the test (t7 goes to Merged). go test -run TestATaskMovesToMerged passes on the restored code.
