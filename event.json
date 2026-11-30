@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"audit-weighted-draw","fence":1,"texts":{"text":"b5562b5f66370a81f43f5cbc193217625c038a18b93da69331c6e55eaca0d5d0"}}
+{"v":1,"kind":"file","task":"tangle-merge-probe","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b6105abf0d91bb844b5978491e1cbc5a512f77503c7c879058bbbf6d57b977cb","sections.spec":"9d5c75e0bcb5aff7d7775fc9700a1df57f7ad6bdd8cd98be13b95adb741db283"}}
