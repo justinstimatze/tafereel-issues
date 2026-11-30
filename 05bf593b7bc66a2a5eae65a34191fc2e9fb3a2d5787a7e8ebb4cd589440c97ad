@@ -1,2 +1,0 @@
-feed97816046b3d62845f197f1b7f882
-kernel.Cost and Event.Spent, validated as evidence-only and non-negative; Entry.Spent in the fold; Stats.Spent per objective plus a text line; spent_tokens and spent_usd on MCP evidence and release; the export schema lists spent. TestReportedSpendSumsIntoStatsPerObjective passes. Seven mutants are red: fold drops it, negative accepted, any kind accepted, no objective key, another agent counted, release drops it, cents instead of millionths. make check is green, pushed to main, make build ok.
