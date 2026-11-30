@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"brief-record-facts","fence":1,"ref":"commit:6501e4f4a98c0b0eeac3ac28288f0054345b061d","texts":{"text":"49a7e109e5fa886e150335be8d27eefec7fe6d298b588b25f199af9b4cb1aa6b"}}
+{"v":1,"kind":"patch","task":"brief-record-facts","section":"done-when","base":"2c288db311a335f0a707ec4610852535dcd4d231","fence":1,"texts":{"text":"f3f37fcb3b55090b39def4bbee52c7b28302131b4bb8bdc8683bbc6140d28a35"}}
