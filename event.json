@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-the-agent","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"notify-the-agent","fence":1,"texts":{"text":"06dc3bb8337b29272fcacc536feed691d4db453361978a33a964f29b122d07cc"}}
