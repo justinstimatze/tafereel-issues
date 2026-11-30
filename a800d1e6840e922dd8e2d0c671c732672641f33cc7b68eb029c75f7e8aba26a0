@@ -1,0 +1,2 @@
+c0fec61c5399c81b7ab6e7c458bee67d
+Pushed as 7d2334c. The `file` case in cmd/tafereel/main.go sets e.TTL = expiryOf(-expires) - now. Verifier: run TestOpenClosesAnAskOnlyForThePersonsPersonalAgent and the no-TTL mutant, and check the TTL counts from the task's newest activity (kernel Expire, derive.go:120). Limit: the export carries no TTL.
