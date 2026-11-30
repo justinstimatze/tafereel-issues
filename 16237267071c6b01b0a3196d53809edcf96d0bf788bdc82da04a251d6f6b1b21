@@ -1,0 +1,2 @@
+1813d95ffe89472b0ebd18e9d5d0bde3
+In TestOpenClosesAnAskOnlyForThePersonsPersonalAgent, `file -expires 2d` makes `open` show the task's expiry 2 days out, and `-expires 0d` is refused. Mutant red: TTL not set. Kernel TestFiledTaskExpiresAtItsTTL covers expire closing it. make check green; pushed.
