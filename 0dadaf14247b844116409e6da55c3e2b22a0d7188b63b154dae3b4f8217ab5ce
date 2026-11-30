@@ -1,2 +1,0 @@
-969cf735ac8477a92f56dc84bc767abb
-Pushed as 2442fcb. view.Open collects t.Redactions by anyone but the person within OpenClosedFor, before the Done/Closed skip, and renders them as the "erased by others" group after "answered for you". Verifier: check that an erasure on a task outside the objective stays out.

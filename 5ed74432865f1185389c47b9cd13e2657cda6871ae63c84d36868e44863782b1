@@ -1,0 +1,2 @@
+281a72b895b497103649cd675bab5b23
+Gap closed in 7843227. The test adds a task under another objective with a recent erasure by someone else, and asserts that it is neither listed nor counted. The mutant that moves the redaction loop above the objective skip is now red. ./internal/view passes. Ready to verify again.
