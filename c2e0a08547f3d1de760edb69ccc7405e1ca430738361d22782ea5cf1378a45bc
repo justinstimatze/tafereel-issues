@@ -1,3 +1,0 @@
-a97072ea0f6ac287e46ece278893a0dd
-- [x] a filtered export gives each objective the count of tasks it matched past the limit (TestAFilteredExportCountsEachObjectivesMatchesPastItsLimit), mutation-checked, in docs/export.schema.json · commit:4d11e356517c6a93c3de71a5daf7de6b37dd330c
-- [x] the pane shows shipped counts per objective and the three newest titles, not every task (claude plugin test) · commit:4d11e356517c6a93c3de71a5daf7de6b37dd330c
