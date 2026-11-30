@@ -1,4 +1,0 @@
-467d6ec34995c8016f5755faaf3f617d
-- [ ] A raised tangle names the files the two tasks' newest cited commits conflict in, in both pulses and both notes; TestTwoLeasesWhoseBranchesConflictShowTheConflictInBothPulses goes red under its mutants
-- [ ] The probe names nothing for a clean merge and is unavailable for a missing commit or no checkout, under TestMergeConflictNamesTheFileTwoCommitsConflictIn
-- [ ] PLAN.md and DESIGN.md say so, with its limits
