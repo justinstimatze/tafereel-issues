@@ -1,2 +1,0 @@
-ad0e6ceb07ebbeb70698eb2cfcf39324
-TestConcurrentAppendsByOneSignerInOneCloneAllLand (6 writers, 36 events) passes in 10 runs; without the retry, 23 of 36 landed. TestAnAppendThatFailsWithoutTheLaneMovingIsNotRetried makes 1 update-ref attempt past a held lock. Mutants: no retry and retry-on-any-failure both go red. A lane-only check survives and is equivalent. make check green; pushed.
