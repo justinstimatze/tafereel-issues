@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"open-verb","fence":2,"texts":{"text":"b2abfe8884e3373fb96181bcef5fbabd41a04d7671edee88ca282421868f2224"}}
+{"v":1,"kind":"file","task":"file-ttl-flag","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"a9e0a005f865a78a106a81ad05587d83c25bc6a35d3d315b4520b5814a67269b","sections.spec":"f221a2c95fb243f015937db463c9dd9654a8d95dfd46abe1fed73647f3abb62d"}}
