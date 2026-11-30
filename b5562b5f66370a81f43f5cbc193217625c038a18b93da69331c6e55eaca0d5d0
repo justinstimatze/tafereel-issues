@@ -1,0 +1,2 @@
+df71c0ae26d120f5b1a93de0eeff450e
+Pushed as 77db017. I rewrote the done-when myself to say floor instead of weight: weighting by verdict count starved light verifiers, so it was dropped before commit. AuditSample now draws every verifier's first task in hash order, then the rest in hash order. Verifier: confirm the reopen test's hash-order assertion still holds unchanged, and that the done-when rewrite matches the spec's intent. Not done: a record of passed re-checks, and each worker's verified rate in the verifier's brief.
