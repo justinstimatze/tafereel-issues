@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"tangle-merge-probe","fence":1,"ref":"commit:e13b387bf893cd969a5a14e1d2bf4772f28559e9","texts":{"text":"64ac110da8719022e962f73e7410d69273214bb8348da1b218c0defeb89e8b16"}}
+{"v":1,"kind":"patch","task":"tangle-merge-probe","section":"done-when","base":"ab375b5e5de03849cb1f7dcb647376c6abcf24a1","fence":1,"texts":{"text":"837c29a43fca3bee7ba6083632bac50d9e482f1944214f9e576d47a715397e41"}}
