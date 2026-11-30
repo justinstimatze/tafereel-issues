@@ -1,0 +1,2 @@
+fbd9633660be1d30392514dac40265c4
+go test ./internal/gate ./internal/mcpserver passes. TestARenewWithNoTTLKeepsTheLeasesLength fails with the server default restored (expires 2900, the 15-minute cut) and with the gate's own-length lookup removed (expires 2000).
