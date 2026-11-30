@@ -1,0 +1,3 @@
+856cc4eda368e9f101e530e2ae9a4b7b
+- [x] deploy/ is a plugin marketplace listing tafereel and tafereel-view, and claude plugin validate passes on both · commit:fd7319b8388b7ab8b3e085f30c9678fc912be251
+- [x] tafereel-view is installed for the tafereel project and its status line shows in a session there · commit:fd7319b8388b7ab8b3e085f30c9678fc912be251

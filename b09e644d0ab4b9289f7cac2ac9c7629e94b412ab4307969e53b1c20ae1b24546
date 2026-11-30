@@ -1,2 +1,0 @@
-312ad21a2cafaf56f972b0b303147534
-After restarting the session in the tafereel project with tafereel-view installed --scope local, the pane's status area shows "tafereel-view: 1 working · 6 ready" (read with gantline screen), the counts matching the dogfood workspace's export totals. The warning glyph before it is Claude Code's own mark on a plugin's pinned notice, not the view's text.
