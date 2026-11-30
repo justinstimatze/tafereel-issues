@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lane-waits-out-lock","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"lane-waits-out-lock","fence":1,"ref":"commit:303d3574fddbc1de4aa934a5fd260acb76b75259","texts":{"text":"17a07938ce1fdc998cf60cf75907b8d7eef60ee059b61c4559fd5317cff1f539"}}
