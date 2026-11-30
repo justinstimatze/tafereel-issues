@@ -1,2 +1,0 @@
-8d076dd4b0b562491b4866f6a18199cc
-A follow-up after verify, in e87130c. The text-store merge on a fork no longer depends on the sync mirror. A forked agent's texts the remote lacks (rev-list remote..local) are replayed onto it, and a plain redaction keeps its mirror path. That removes the edge the verifier named, where a lost mirror could bring back a redacted text, and a flake make check hit once. The mutants (texts not merged, lane overwritten) are red, the test passes 20 of 20, and make check is green.

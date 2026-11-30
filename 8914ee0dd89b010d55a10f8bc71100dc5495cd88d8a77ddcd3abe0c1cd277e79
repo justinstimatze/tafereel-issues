@@ -1,0 +1,4 @@
+807b2f4b379dd1943d66b7121b52643e
+- [ ] two clones writing as one agent both publish every event, and each sees the other's after a sync; a test turns red without it
+- [ ] an existing clone on lane 0 keeps writing there
+- [ ] PLAN.md and DESIGN.md say so
