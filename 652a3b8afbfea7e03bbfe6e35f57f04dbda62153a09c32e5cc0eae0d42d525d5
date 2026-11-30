@@ -1,2 +1,0 @@
-4cc94c9e3954d5412ec6d7b54cd02759
-go test ./internal/view ./internal/mcpserver -count=1 and go test ./cmd/tafereel -run 'Export|Sample|Lines': ok. TestAFilteredExportCountsEachObjectivesMatchesPastItsLimit goes red with the count removed, with objectives listed only for shown tasks, and with matched set when unfiltered. claude plugin test deploy/claude-code-view: 4 pass; the objective cap removed and the old -limit 12 each go red. Live on the dogfood workspace: export -status done -since 14d -limit 3 gives 3 tasks, 123 omitted, and matched 94/12/11/5/2 across five objectives.
