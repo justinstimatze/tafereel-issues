@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"person-hold","fence":1,"ref":"commit:c15205da5e936321b23738c31559a529f761e894","texts":{"text":"8ecf6e2e076a149e0f91a3aaf771973e1c4e28687f586417597ec601fcaba24c"}}
+{"v":1,"kind":"patch","task":"person-hold","section":"done-when","base":"b0910a50ab9ab244032b391328d938ddf677b161","fence":1,"texts":{"text":"c3ba075e651562b00d055e2029342d5ccdb8d542240b85461a2192da4d76e9ba"}}
