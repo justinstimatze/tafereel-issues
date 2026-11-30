@@ -1,0 +1,3 @@
+949c26354765715bf53c5d41a4d4a3d3
+- [ ] tafereel_evidence and tafereel_release take spent_tokens and spent_usd; stats sums them per objective and per agent; a negative spend or one on another kind of event is refused; TestReportedSpendSumsIntoStatsPerObjective goes red under its mutants
+- [ ] PLAN.md and DESIGN.md say so, with its limits
