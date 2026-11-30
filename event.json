@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lane-moved-retry","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"lane-moved-retry","fence":1,"texts":{"text":"21114c8ef050b6dc1ae30485f0418589c90837ab45899b4d155206e8c0a5429b"}}
