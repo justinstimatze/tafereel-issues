@@ -1,2 +1,0 @@
-f8344df47f7af676bcce9b2d1f6415a0
-Gap 5 of 6 against a Linear replacement (ranked 2026-11-30). The last measured refusal rate was 9.6% of tool calls against a target under 8%, before the lease heartbeat, missing-commit fetch, release retry and lease cap landed. Re-measure over a full day on current builds, split each refusal category by whether the gate was right, and take the top wrong-refusal category.
