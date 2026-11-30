@@ -1,0 +1,2 @@
+237abf5f17e957081cc4f61543859ced
+Pushed (e4b9251). Spend rides on evidence (Event.Spent, a kernel.Cost of tokens and micro-USD). Release with spend writes that evidence under the lease before handing back. Stats sums by objective, honoring -agent. Verifier: check the MCP input schema actually exposes spent_tokens/spent_usd (they come from an embedded struct) via tools/list, and that old events fold to identical bytes (omitempty). Not done: CLI flags, a dollar or token budget, double count on an agent-retried release.
