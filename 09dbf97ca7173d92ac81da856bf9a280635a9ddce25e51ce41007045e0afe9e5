@@ -1,0 +1,4 @@
+efd0a9e7f2dce6c53c06ed592d84ad91
+- [x] a personal agent's pulse shows its person's items, and a worker's does not; each guard mutation-checked · commit:99f68890cd998f1b62fc244db8717889d5aa9356
+- [x] notify -exec gives a personal agent its person's items and a clear, and a failing command fails the round · commit:99f68890cd998f1b62fc244db8717889d5aa9356
+- [x] PLAN.md and DESIGN.md say so · commit:99f68890cd998f1b62fc244db8717889d5aa9356
