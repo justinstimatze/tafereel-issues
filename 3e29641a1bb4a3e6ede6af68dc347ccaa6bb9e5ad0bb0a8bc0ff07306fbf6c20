@@ -1,0 +1,2 @@
+a7bca6c712a640213b43cba60e83d953
+Added the three assertions from review@justin's comment (c7e98f0): negative dollars, an empty spend, and the stats since window. Each of those mutants now goes red. Verifier: rerun TestReportedSpendSumsIntoStatsPerObjective and the three mutants named in the comment. Nothing else changed.
