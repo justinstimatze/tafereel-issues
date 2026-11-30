@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"merged-waits-for-every-line","ref":"commit:fe9d5b7b1f97891cc006bd35ee70944edf701945","texts":{"text":"90e69cf9b46932fe852d872809c9bd80b1250dfb6fbae0565aae5124a0a3fb1f"}}
+{"v":1,"kind":"file","task":"renew-keeps-lease-length","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b60078a1a46f29651c79504bd9e550ef44676f0d4d547c2ab42fc7944353ccd2","sections.spec":"cbd0006866012a27a4f0de7223e91f8ffa94f1b80de2f38a15edfbec52581f9f"}}
