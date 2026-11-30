@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"open-shows-closed-asks","fence":1,"texts":{"text":"b70f4a92fef14c0dbad862cbdfd02d2bbb17715b9afadf711d1a713de1283ed2"}}
+{"v":1,"kind":"file","task":"lane-waits-out-lock","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"0999b35f5562237f512ab9e6535f608e93f9731aa1e11756208fee3f66163394","sections.spec":"e6dfa6ffeb73e3e29de7c32e114a08e6838b4acbbcdf8f75286a673442e07076"}}
