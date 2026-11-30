@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"notify-ntfy","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"63a8af578a886ab3ca3796473dc33607155b15cafe4e63fdd419c5494acf41ac","sections.spec":"9a166a70b165ab9115f7a05e52f904c7de5cc1e8083ce4a75574524fb64b0286"}}
+{"v":1,"kind":"status","task":"notify-ntfy","fence":1,"status":"In Progress"}
