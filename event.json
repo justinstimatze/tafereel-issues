@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"tangle-merge-probe","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b6105abf0d91bb844b5978491e1cbc5a512f77503c7c879058bbbf6d57b977cb","sections.spec":"9d5c75e0bcb5aff7d7775fc9700a1df57f7ad6bdd8cd98be13b95adb741db283"}}
+{"v":1,"kind":"status","task":"tangle-merge-probe","fence":1,"status":"In Progress"}
