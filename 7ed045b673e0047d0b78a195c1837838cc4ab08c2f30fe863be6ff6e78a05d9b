@@ -1,2 +1,0 @@
-c392abbf7b8e39f1ad0013344bd55359
-Pushed as 303d357. In lane.go, Append passes -c core.filesRefLockTimeout set to the time left until the deadline. laneRetryFor is now a var so the stale-lock test can shorten it. git.go counts update-ref anywhere in the args. A verifier should check that the stale-lock test still fails when the wait ignores the deadline, and that the timeout's value is in milliseconds.
