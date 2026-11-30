@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"renew-keeps-lease-length","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b60078a1a46f29651c79504bd9e550ef44676f0d4d547c2ab42fc7944353ccd2","sections.spec":"cbd0006866012a27a4f0de7223e91f8ffa94f1b80de2f38a15edfbec52581f9f"}}
+{"v":1,"kind":"status","task":"renew-keeps-lease-length","fence":1,"status":"In Progress"}
