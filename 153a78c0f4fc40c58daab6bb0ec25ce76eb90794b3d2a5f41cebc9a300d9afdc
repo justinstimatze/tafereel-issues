@@ -1,0 +1,2 @@
+0206e65fc5f78708afa2abc459c292b5
+TestAnAnswerThePersonsAgentGaveStaysListedForAWeek passes, and the CLI's TestOpenClosesAnAskOnlyForThePersonsPersonalAgent now expects "Q2 on c4 · answered for you by desk@pat". 5 mutants red: own answer listed, no window, any agent's answer listed, the agent's close silent, no list. gofmt and vet are clean; full ./internal/view and ./cmd/tafereel green. I skipped a full make check: host disk at 8.2 GB against an 8 GB floor.
