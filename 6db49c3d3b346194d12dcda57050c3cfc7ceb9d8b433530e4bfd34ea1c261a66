@@ -1,4 +1,0 @@
-251dab62193c6202f5e5d804603510c5
-- [ ] the order, the N limit, the cap and the footer are tested, each guard mutation-checked
-- [ ] nothing open prints nothing and exits 0
-- [ ] PLAN.md, DESIGN.md and the CLAUDE.md layout say so

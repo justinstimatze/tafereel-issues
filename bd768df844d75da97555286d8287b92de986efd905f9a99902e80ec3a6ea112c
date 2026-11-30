@@ -1,2 +1,0 @@
-ef229c5aa49735ee9e0c4942834b7152
-`tafereel open -objective <id> -to <person> -loose N`: what is open under one objective, for a SessionStart line. First the open questions addressed to the person, oldest first; then at most N open tasks, nearest expiry first, then those whose done-when lines are all ticked, then the rest by oldest activity. Capped like every view, naming what it omits. Prints nothing and exits 0 when nothing is open. Ends with one footer line naming the close command. Reads only, never fetches in line.
