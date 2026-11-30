@@ -1,4 +1,0 @@
-006498e4137a2e5f8fb00006a105b2ff
-- [ ] tafereel audit weights each candidate by its verifier's Done count in the window, reproducible under a seed; TestAuditDrawFavoursTheVerifierWithTheMostUnauditedVerdicts goes red under its mutants
-- [ ] The brief's record line names five commits and counts the older ones, under a test
-- [ ] PLAN.md and DESIGN.md say so
