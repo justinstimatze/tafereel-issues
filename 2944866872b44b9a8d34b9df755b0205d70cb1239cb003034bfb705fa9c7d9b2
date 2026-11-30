@@ -1,2 +1,0 @@
-d5127b780af6eceb28e68658a7cbe9f9
-go test ./internal/mcpserver passes; with the instructions sentence removed, TestTheInstructionsSayToRenewForALongWaitRatherThanRelease fails on its assertion.
