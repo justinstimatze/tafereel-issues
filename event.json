@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tangle-merge-probe","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"tangle-merge-probe","fence":1,"ref":"commit:e13b387bf893cd969a5a14e1d2bf4772f28559e9","texts":{"text":"64ac110da8719022e962f73e7410d69273214bb8348da1b218c0defeb89e8b16"}}
