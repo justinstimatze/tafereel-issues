@@ -1,2 +1,0 @@
-7b478c8fecc357305069526c0ba251e1
-go test ./internal/gate passes; with the unticked-line check disabled, TestATaskMovesToMergedOnceItsCitedCommitIsOnMainAndEveryLineIsTicked fails: t7 with a line open goes to Merged.
