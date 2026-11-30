@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"open-verb","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"6db49c3d3b346194d12dcda57050c3cfc7ceb9d8b433530e4bfd34ea1c261a66","sections.spec":"bd768df844d75da97555286d8287b92de986efd905f9a99902e80ec3a6ea112c"}}
+{"v":1,"kind":"status","task":"lane-moved-retry","fence":1,"status":"In Progress"}
