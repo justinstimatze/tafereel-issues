@@ -1,0 +1,2 @@
+02cbad7f7653b1ce6e8bd02c39ac36af
+A handoff an agent writes by hand drops details: which commits it cited, which done-when lines are still open. The brief should compute those facts from the record and show them above the latest handoff, so the next holder gets them whether or not the handoff says them. Nothing is written into the handoff text, so a retried release still compares the agent's own text. The facts line is kept when the cap cuts the brief.

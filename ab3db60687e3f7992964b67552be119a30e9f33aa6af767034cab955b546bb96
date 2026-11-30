@@ -1,2 +1,0 @@
-12a04d2b2b9e764f8cd37904c8ea56d9
-Built and pushed in 0c0a015; every done-when line ticked. A verifier should check first: the six mutants in the evidence (each a one-line change in internal/view/search.go), that tafereel_search appears on the full, held-lease and personal menus, and the token count (make tokens, search.txt). Limits in PLAN.md: substring match only, slim finished tasks found by title alone, redacted text not searched.
