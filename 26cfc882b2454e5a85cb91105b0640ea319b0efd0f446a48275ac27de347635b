@@ -1,0 +1,2 @@
+e6c630ea3d548592f2fbf3e4d7137ed5
+The audit draw is uniform over Done tasks, so a verifier that passes many tasks is audited only in proportion to its volume. Weight each candidate by its verifier's count of Done verdicts in the window, so the draw leans toward the verifier with the most unaudited exposure. Keep the draw reproducible from the seed. Never weight by a self-reported confidence. Also cover the brief's record-line commit cap, which no test reached.

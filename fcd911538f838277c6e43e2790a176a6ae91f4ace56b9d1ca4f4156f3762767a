@@ -1,2 +1,0 @@
-472769949d5733f737363edf871dc41e
-Done and pushed (6501e4f). recordBlock in internal/view/brief.go adds a record line above the latest handoff: ticks k of n, commits cited by evidence (newest first, deduped, five named), open lines as its body at the done-when's priority. Verifier: run the record_test mutants; check a brief on a task with no done-when and no commits shows no record line. Not done: the last refusal (not in the record) and commits cited only in done-when lines.
