@@ -1,0 +1,2 @@
+bdeea3cbda6b31c92feea648e6aaabd4
+Recording evidence moved a task to Merged because every cited commit was on main, even with most of its done-when lines still open; its agent had to set it back. A landed commit can be one step of several, so the automatic move (at evidence time and on the landed sweep) must also wait until no done-when line is unticked.

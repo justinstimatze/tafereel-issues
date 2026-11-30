@@ -1,2 +1,0 @@
-583718dcd009ead5f2e9a9b186b03495
-Done in the instructions-change commit (ee113002b74f). Text-only change to the server instructions and the renew description; no gate changed, default lease stays 15 minutes. Ready for verify.
