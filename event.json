@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-length-cap","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"lease-length-cap","fence":1,"texts":{"text":"1f232752e5881942d5bc5715ae2f43fbdc1bb188db64ddddde76feee7e9f9d9e"}}
