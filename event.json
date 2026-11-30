@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"refusals-remeasure","fence":1,"ref":"commit:331b7ee70b3fdc22d0c6807f46dbc376993f5060","texts":{"text":"681c804be477bf885a5f13d78c0841441cca831a526bddb422c7abf2e139089a"}}
+{"v":1,"kind":"patch","task":"refusals-remeasure","section":"done-when","base":"dd993a679b7c5cacc4dc468e3e1b3b044284cf07","fence":1,"texts":{"text":"2b16d2db9764ac98340298d009dfb7ea61e816b41ceff8c7182b47763bc4c639"}}
