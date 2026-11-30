@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"open-shows-closed-asks","section":"done-when","base":"b82a95388fa6bcd72e7b54cc42b464aaf9b124be","fence":1,"texts":{"text":"eec1a3162bcb0664245ca672eef6e5735748b10aaecce02ae52fc8312c83c7db"}}
+{"v":1,"kind":"status","task":"open-shows-closed-asks","fence":1,"status":"Backlog"}
