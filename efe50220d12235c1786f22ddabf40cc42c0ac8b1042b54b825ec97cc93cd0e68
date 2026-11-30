@@ -1,0 +1,2 @@
+f641cdfba4bd398dcc82cb437f477ce9
+Gap 3 of 6 against a Linear replacement (ranked 2026-11-30). tafereel reads main and CI but never writes to a PR, so a reviewer on GitHub cannot see which task a PR serves or its done-when state. A cited PR gets one comment or check run linking the task and its open lines, updated in place. Writes to an org repo: waits on Justin's go before any code touches a real repo.
