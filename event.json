@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tangle-merge-probe","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"tangle-merge-probe","fence":1,"texts":{"text":"fabe92043f5a325af0cf804c758b888d6d286d59b5e557dcc31554b0acdb3a9f"}}
