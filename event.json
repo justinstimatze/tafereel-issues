@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"notify-ntfy","section":"done-when","base":"5e77fbe5df1c1c366e689d0bded2ba1f5d58fdcc","fence":1,"texts":{"text":"8442c4af12a366f03efafb297c4a2a43721fac74fb53475cd412a395dd6c910a"}}
+{"v":1,"kind":"status","task":"notify-ntfy","fence":1,"status":"Backlog"}
