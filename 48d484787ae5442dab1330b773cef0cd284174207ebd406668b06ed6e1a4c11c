@@ -1,2 +1,0 @@
-002ea2f00aa4e94f433ef76c76501025
-go test ./internal/gate ./internal/mcpserver -count=1: ok. TestALeaseLastsAtMostAnHour: a claim for 14400 s, a renew for 99999 s and a next for 14400 s each get expires = now+3600 and a note naming the cut. Mutants: the cap removed from claim, renew or next, and the note removed from claim or renew, each go red with an assertion failure. The MCP instructions and renew description name the one-hour cap.
