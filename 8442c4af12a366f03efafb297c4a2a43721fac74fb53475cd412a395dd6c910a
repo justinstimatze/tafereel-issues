@@ -1,0 +1,4 @@
+d05361be68d91b964d93bcd471e46a69
+- [x] a question is pushed once and cleared once answered, against a local server, with a token and without its text by default; each guard mutation-checked · commit:7b2b747fbaadf80776f3fd17a84c222f80a5660a
+- [x] a refused post fails the round and the next round sends it · commit:7b2b747fbaadf80776f3fd17a84c222f80a5660a
+- [x] PLAN.md, DESIGN.md and the CLAUDE.md layout say so · commit:7b2b747fbaadf80776f3fd17a84c222f80a5660a
