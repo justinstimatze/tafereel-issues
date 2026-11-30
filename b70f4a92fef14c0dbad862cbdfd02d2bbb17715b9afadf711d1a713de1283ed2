@@ -1,0 +1,2 @@
+7ec903e095334229ca5ca6c16b63f6bf
+Pushed as a3ab5fc plus the gofmt fix bb23d3e. view.Open takes now and lists closes by others under a "closed by others" group for OpenClosedFor (7 days). The header gains ", N closed by others" only when N > 0. Verifier: run the view open tests and mutate the window, the closer check and the answered check. Limit: there is no per-reader seen state, so after 7 days a close is only in the log.
