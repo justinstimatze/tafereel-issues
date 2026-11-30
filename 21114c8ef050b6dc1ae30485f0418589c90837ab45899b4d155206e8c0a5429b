@@ -1,0 +1,2 @@
+6470ea5cd83703002bf820229abf70b2
+Pushed as 96600da. `Append` loops while `movedFrom(lines)` holds, with a doubling random wait capped at 100 ms, for up to 5 s (laneRetryFor). Retry by tries was dropped: 6 writers exhausted 8 tries about 1 run in 8. Verifier: run the two tests in internal/kernel/laneretry_test.go with -count=10 and the no-retry mutant. Limits: batch.go is not retried, and two clones writing as one agent still fork the lane.

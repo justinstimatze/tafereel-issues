@@ -1,4 +1,0 @@
-ec81f764e8a238de95efc224e857139d
-- [x] concurrent appends by one signer in one clone all land, and a test turns red without the retry · commit:96600da9cfd38a89d44cc5c0418ea36ef56b4a5d
-- [x] an update-ref failure that is not a moved ref is not retried · commit:96600da9cfd38a89d44cc5c0418ea36ef56b4a5d
-- [x] PLAN.md and DESIGN.md say so · commit:96600da9cfd38a89d44cc5c0418ea36ef56b4a5d
