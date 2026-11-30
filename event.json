@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"notify-the-agent","section":"done-when","base":"14c4831114f7b9e08914dca1fd6e8078a921a75b","fence":1,"texts":{"text":"09dbf97ca7173d92ac81da856bf9a280635a9ddce25e51ce41007045e0afe9e5"}}
+{"v":1,"kind":"status","task":"notify-the-agent","fence":1,"status":"Backlog"}
