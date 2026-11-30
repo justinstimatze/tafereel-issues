@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"merged-waits-for-every-line","section":"done-when","base":"0b1c2f1c6acaf1adf655cc089f54cc3aee862b41","fence":1,"texts":{"text":"675c71206d4cec9220bf06040d3acb440ce4624420f372e72037a3f51a80dfaf"}}
+{"v":1,"kind":"status","task":"merged-waits-for-every-line","fence":1,"status":"Backlog"}
