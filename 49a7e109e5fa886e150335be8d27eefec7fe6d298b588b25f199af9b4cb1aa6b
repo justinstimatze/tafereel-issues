@@ -1,0 +1,2 @@
+9db765bfefab0be12cfdc2e54a4fd13d
+Brief record line in internal/view/brief.go (recordBlock), test internal/mcpserver/record_test.go. go test ./internal/mcpserver -run TestAHandoffCarries passes; six mutants red (no record line, no dedupe, oldest first, no open lines, lowest priority, tick not counted). make check green; pushed to main; make build ok.

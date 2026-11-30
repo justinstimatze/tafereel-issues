@@ -1,4 +1,0 @@
-1eab808ed395a2b69d509fb03f918f23
-- [ ] The brief shows a record line above the latest handoff: done-when ticked k of n, the open lines, and the commits evidence cites, newest first, deduplicated, computed from the fold; TestAHandoffCarriesTheTasksCitedCommitsAndOpenLinesWithoutTheAgentWritingThem goes red under each mutant
-- [ ] The record line survives a brief cut to a small cap, and the handoff text stored is the agent's own
-- [ ] PLAN.md and DESIGN.md name it, and PLAN.md's search Limit says slim finished tasks are found by title and spec
