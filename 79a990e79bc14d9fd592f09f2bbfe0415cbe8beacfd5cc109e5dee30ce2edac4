@@ -1,0 +1,2 @@
+676f59f3cea09fb287aa331cf8ffaf7c
+TestTextSomeoneElseErasedStaysListedForAWeek passes. Four mutants are red: own erasure listed, no window, no list, order reversed. The full ./internal/view and ./cmd/tafereel suites pass, and gofmt and vet are clean. I skipped a full make check because the host disk is below its floor.
