@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"lease-step","fence":1,"texts":{"text":"4cd0fd7736ad585af2667327cc93d5365d4354c4c4c83f8d25a820b0c5309a3f"}}
+{"v":1,"kind":"file","task":"person-hold","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"3b317f52dede851e83fb7597a30b2e7fa8c3d0bae71cf57d5df90015e1e4e66b","sections.spec":"17777689f07b6848046a631852bb12ea678f274febaeb6a159478414c77df352"}}
