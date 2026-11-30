@@ -1,0 +1,2 @@
+5b0225ee283d76873d9dd6b3b5804f4c
+Tests pass: TestPersonOfIsThePersonForTheirPersonalAgentOnly; TestOpenClosesAnAskOnlyForThePersonsPersonalAgent (desk@pat's pulse shows pat's assignment); TestNotifyExecHandsAPersonalAgentItsPersonsItemsAndClears. 7 mutants red: CLI ignores the rule, role unchecked, bare keys counted, failing command ignored, -exec unused, no clear, notify ignores the person. make check green.
