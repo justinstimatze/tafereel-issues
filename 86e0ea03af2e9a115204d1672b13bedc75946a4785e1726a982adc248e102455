@@ -1,0 +1,3 @@
+836f11b18aee442ee1d424bb7d9da597
+- [ ] deploy/ is a plugin marketplace listing tafereel and tafereel-view, and claude plugin validate passes on both
+- [ ] tafereel-view is installed for the tafereel project and its status line shows in a session there
