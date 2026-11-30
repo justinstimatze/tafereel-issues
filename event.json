@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"notify-the-agent","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"fe990519b5df8cb0acde5435d5d52113386c0e5e41ec82a70d0abfffb6b7243f","sections.spec":"2bc28f8876d8dd5c7f10dc09fa6f95ae22028ed2adc2001d807ec1ca1542a463"}}
+{"v":1,"kind":"status","task":"notify-the-agent","fence":1,"status":"In Progress"}
