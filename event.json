@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"reported-spend","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"reported-spend","fence":1,"ref":"commit:e4b9251155c0fbb1debcb2f8244f9c21875469c5","texts":{"text":"05bf593b7bc66a2a5eae65a34191fc2e9fb3a2d5787a7e8ebb4cd589440c97ad"}}
