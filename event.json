@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"reported-spend","fence":2,"ref":"commit:c7e98f027303813074ad4ca37901f36c57e53952","texts":{"text":"87050c5d02110b136b530380e65f49c13c900090b1e6e7d65fa1f25e5d2ef136"}}
+{"v":1,"kind":"patch","task":"reported-spend","section":"done-when","base":"64e935d20b014477a99391d7b7ba1f9e61593b78","fence":2,"texts":{"text":"0809259965114462e77c3ca1ecfac860a61464474b5bec74cd19070c50a3a556"}}
