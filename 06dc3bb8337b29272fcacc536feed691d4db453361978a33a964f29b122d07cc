@@ -1,2 +1,0 @@
-08a2a8e8eee68deb5717351e34c0df1f
-Pushed as 99f6889. view.PersonOf in inbox.go is the rule. The CLI pulse, MCP person() (via s.auth, the policy read for the call; personal mode still counts) and notify all call it. notify.go gains the command sink and a sinks list, and sinksFor needs ntfy or -exec. Verifier: check that MCP person() cannot run before s.auth is set.
