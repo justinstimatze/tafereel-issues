@@ -1,0 +1,2 @@
+5be4ef55a94ac1e1ce44d3027095f7c8
+Under heavy host load, one of several writers sharing a lane held its lock without having moved the lane yet. The append saw an unmoved lane after git's 100 ms lock wait and failed without a retry, losing the event. The lane's update-ref now waits for the lock (core.filesRefLockTimeout) for whatever remains of the 5 s retry budget. A lock a crashed process left still fails once the budget is spent.
