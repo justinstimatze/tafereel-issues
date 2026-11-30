@@ -1,2 +1,0 @@
-35ba509eaff2aa027c76311c1f3ab0e9
-Done in the renew-length commit (18f53d1c7fe1): gate.Renew treats ttl 0 as the lease's own length (Expires - At, as the heartbeat does); the MCP renew passes the raw ttl. CLI renew still sends its -ttl flag (default 300 s), noted in PLAN.md. Ready for verify.

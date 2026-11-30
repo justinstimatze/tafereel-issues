@@ -1,0 +1,2 @@
+5e73d87f165773fc9584ce1d0f4296ac
+Nothing bounds a lease's length: a claim or renew may ask for hours, and an agent that dies holding one blocks its task until the lease runs out, with nothing flagging it. Cap every lease at one hour in the gate (claim, next, renew and the heartbeat), clamping a longer ask to the cap so existing callers keep working; the result's expires shows the length granted. One hour covers a 20 to 40 minute CI run; a longer wait renews again. The MCP instructions and the renew description say leases last at most an hour.

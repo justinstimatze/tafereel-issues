@@ -1,0 +1,3 @@
+29217c0e204779b0ec55320386d2a7bf
+- [ ] a claim, next or renew asking for more than an hour gets a lease of exactly an hour (TestALeaseLastsAtMostAnHour), mutation-checked
+- [ ] the MCP instructions name the cap
