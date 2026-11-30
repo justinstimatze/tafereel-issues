@@ -1,4 +1,0 @@
-075cb3ba611c642197e54da0f07da929
-- [x] an append waits out a lock another writer holds for 300 ms; red at git's default wait · commit:303d3574fddbc1de4aa934a5fd260acb76b75259
-- [x] a crashed process's lock still fails without a retry · commit:303d3574fddbc1de4aa934a5fd260acb76b75259
-- [x] PLAN.md and DESIGN.md say so · commit:303d3574fddbc1de4aa934a5fd260acb76b75259
