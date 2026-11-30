@@ -1,0 +1,6 @@
+d4323dabbc46316dbe5f8d93756eec2f
+- [x] TestAPersonsHoldRefusesTheHoldersWritesButNotItsRelease passes and goes red when the fence's hold check is removed · commit:c15205da5e936321b23738c31559a529f761e894
+- [x] TestAHeldTaskIsUnclaimableUntilLiftedEvenAfterAReap passes and goes red when MayTake's hold check is removed · commit:c15205da5e936321b23738c31559a529f761e894
+- [x] only a personal agent may sign a hold, checked by a test with a role mutant · commit:c15205da5e936321b23738c31559a529f761e894
+- [x] the push bridge posts a hold as a comment, checked by a test · commit:c15205da5e936321b23738c31559a529f761e894
+- [x] PLAN.md and DESIGN.md record the hold with its mutants and Limits · commit:c15205da5e936321b23738c31559a529f761e894
