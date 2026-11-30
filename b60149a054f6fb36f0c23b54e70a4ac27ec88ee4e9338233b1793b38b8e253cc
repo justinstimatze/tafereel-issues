@@ -1,2 +1,0 @@
-1e98a621ec45f80be9d7b80ac23faca5
-An auditor agent served over MCP cannot draw its sample or reopen a Done task that fails the re-check; only the CLI can. Offer tafereel_audit (the seeded draw) and tafereel_reopen on the full menu, both through internal/gate, so the role check and the never-its-own-verifier rule hold over MCP as on the CLI.
