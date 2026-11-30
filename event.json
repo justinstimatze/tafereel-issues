@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"audit-weighted-draw","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"6ff42b7eea3ff767c770f8010f48f4f37b5f95030431afb3c1f7f69e3e897ca4","sections.spec":"26cfc882b2454e5a85cb91105b0640ea319b0efd0f446a48275ac27de347635b"}}
+{"v":1,"kind":"status","task":"audit-weighted-draw","fence":1,"status":"In Progress"}
