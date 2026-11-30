@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"reported-spend","section":"done-when","base":"780e7001a2ca864599fb96f940e70a5c9bc24df4","fence":1,"texts":{"text":"fb051dac97f720cff2bf3792aacba7cb15a0d1569c30cf5f1e998722b7fa1bea"}}
+{"v":1,"kind":"status","task":"reported-spend","fence":1,"status":"Backlog"}
