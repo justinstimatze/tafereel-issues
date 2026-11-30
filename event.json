@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"renew-for-long-waits","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"0529082e915b6848a2da984909dafb40ec3dc8a1b009a0a56279ac64c992bdb4","sections.spec":"20d1e0d4cf3e26f35d1c75dbd23ff7a3bcc6af06d95b2e1533bf2e743b0f19a0"}}
+{"v":1,"kind":"status","task":"renew-for-long-waits","fence":1,"status":"In Progress"}
