@@ -1,2 +1,0 @@
-8b5ee43a3890780ad1c57419e031852b
-tafereel_audit and tafereel_reopen are in internal/mcpserver/server.go, both on the full menu and both through gate Append. TestAnAuditorReopensADoneTaskOverMCP runs under a real policy and passes. Six mutants are red: a worker allowed to reopen, no own-verifier check, reopen off the menu, audit off the menu, the window ending at now, and a reopen written as a comment. make check is green, the commit is pushed, and make build succeeded.
