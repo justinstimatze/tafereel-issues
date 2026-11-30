@@ -1,2 +1,0 @@
-df189cd43d3a04d3b9ddb168921aa315
-Pushed as 2f9ef3f. view.Open gains a forYou list, rendered as the "answered for you" group after the closes and before the tasks, with ", N answered for you" in the header. The closed-by-others check is now t.Closed.By != person, so the person's own agent's close shows. Verifier: check the case where the person's agent both answers and closes, so the ask must appear once, not twice.
