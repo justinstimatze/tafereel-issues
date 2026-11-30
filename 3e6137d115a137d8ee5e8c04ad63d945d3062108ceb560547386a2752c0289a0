@@ -1,3 +1,0 @@
-bc671c06ebfdfd1bf20a41ae8e55d79b
-- [x] a claim, next or renew asking for more than an hour gets a lease of exactly an hour and a note naming the cut (TestALeaseLastsAtMostAnHour), mutation-checked · commit:4daecad6db3955e0d73d41f2681f61935f71d0de
-- [x] the MCP instructions name the cap · commit:4daecad6db3955e0d73d41f2681f61935f71d0de

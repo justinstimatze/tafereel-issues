@@ -1,0 +1,2 @@
+7e0f707ff69a46bd251324f180295da8
+Done in the commit capping leases at an hour (4daecad6db39). gate.MaxLease = 3600; capped() applies in Claim, Next and renew (so Renew and the fence heartbeat too). A longer ask is cut, not refused, and gate.CutNote names it in the MCP claim/next/renew result note and on CLI stderr. Check first: TestALeaseLastsAtMostAnHour in internal/mcpserver/step_test.go, and that TestARenewWithNoTTLKeepsTheLeasesLength now claims at 3000 s so it stays under the cap.
