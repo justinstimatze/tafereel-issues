@@ -1,0 +1,2 @@
+d42791f6e32e014e14172c612c46498f
+claude plugin validate deploy/claude-code-view passes; claude plugin test: 4 pass, the pane test asserting no task title is drawn and the status-line test asserting -limit 1; with the limit set back to 3 one test goes red. Snapshot shape bumped to snapshot-3 since the shipped list left it.
