@@ -1,0 +1,2 @@
+f19b450ec4148cdab19908580d7b6c96
+Both review points are addressed in 9f7f10e. The crashed-lock test now fails if an append takes more than a second past its budget, and the fixed-10 s-wait mutant is red. The budget restarts on each lane move seen, so writers that keep the lane moving no longer run a waiter out of time. The concurrent test passed 10 of 10 runs at load average 14 to 20, and make check is green. Ready to verify again.
