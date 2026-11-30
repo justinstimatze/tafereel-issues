@@ -1,0 +1,2 @@
+e74ffb4b70581cffe93db2f708c5ff40
+TestAnAppendWaitsOutALockAnotherWriterHoldsBriefly passes against a lock held 300 ms. Its mutant, a 100 ms lock wait (git's default), goes red. TestAnAppendThatFailsWithoutTheLaneMovingIsNotRetried runs with a 200 ms budget and still makes one update-ref attempt. TestConcurrentAppendsByOneSignerInOneCloneAllLand was red in make check twice at load average 20-25, first without the wait and then with a 1 s wait. It passed 3 of 3 runs, and make check was green at load average 19.
