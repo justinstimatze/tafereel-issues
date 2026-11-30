@@ -1,0 +1,2 @@
+b487a60f60cc5765d8b4baf75c2bea82
+Pushed as 974b5ad. tafereel_audit and tafereel_reopen are on the full menu. The audit window runs through the current second, so a verdict recorded just now is drawn. Verifier: run TestAnAuditorReopensADoneTaskOverMCP, and check that the tool-list token count in CLAUDE.md is now stale, since two tools were added; make tokens is a paid call, so leave it. Not done: menus by role.

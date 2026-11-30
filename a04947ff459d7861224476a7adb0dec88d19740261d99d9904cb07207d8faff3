@@ -1,3 +1,0 @@
-f772c93bb852d6064da83e6a5b9dcdfb
-- [x] An auditor draws a Done task with tafereel_audit and reopens it with tafereel_reopen over MCP; a worker without the role and the task's own verifier are refused; TestAnAuditorReopensADoneTaskOverMCP goes red under its mutants, the role mutant among them · commit:974b5ad960b41e9c02f3c648068333ea623401b2
-- [x] PLAN.md and DESIGN.md say so · commit:974b5ad960b41e9c02f3c648068333ea623401b2
