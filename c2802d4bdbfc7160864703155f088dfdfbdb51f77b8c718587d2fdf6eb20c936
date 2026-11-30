@@ -1,0 +1,4 @@
+36acc9167fdbf9562528a8d4596e7a35
+- [x] the order, the N limit, the cap and the footer are tested, each guard mutation-checked · commit:dc6f52a36f7cbcc0ab4ecb34e6667d217f9f16db
+- [x] nothing open prints nothing and exits 0 · commit:dc6f52a36f7cbcc0ab4ecb34e6667d217f9f16db
+- [x] PLAN.md, DESIGN.md and the CLAUDE.md layout say so · commit:dc6f52a36f7cbcc0ab4ecb34e6667d217f9f16db
