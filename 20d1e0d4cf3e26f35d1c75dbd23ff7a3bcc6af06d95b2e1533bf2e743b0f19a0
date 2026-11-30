@@ -1,2 +1,0 @@
-d0ba995c2226c3be792954ce1867c3a4
-An agent waiting on a CI run longer than its lease renews with a ttl that covers the wait, instead of releasing mid-task with a handoff. Renew already takes any ttl; only the server instructions and the tafereel_renew description fail to say so.

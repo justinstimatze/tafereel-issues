@@ -1,3 +1,0 @@
-3af86cb1885e116ffa5f11b7010185cc
-- [ ] The MCP server instructions and the tafereel_renew description say to renew with a ttl covering a long wait such as a CI run, rather than release
-- [ ] A test pins that sentence in the instructions
