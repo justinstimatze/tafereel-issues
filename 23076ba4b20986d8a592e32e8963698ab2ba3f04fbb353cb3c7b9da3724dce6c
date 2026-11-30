@@ -1,2 +1,0 @@
-3e01fef98bdc83cd55aa8cd10e50a668
-TestAnAskWhoseTaskSomeoneElseClosedStaysListedForAWeek shows a recent close by another agent; a close by the person, one older than 7 days, and an ask the person already answered are not listed. 5 mutants red: no window, closer unchecked, answered still listed, no closed list, closes-only printed empty. a3ab5fc was pushed with a gofmt miss; bb23d3e fixes it, and make check is green on bb23d3e.
