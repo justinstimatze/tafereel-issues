@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"lane-moved-retry","fence":1,"ref":"commit:96600da9cfd38a89d44cc5c0418ea36ef56b4a5d","texts":{"text":"0f5193c28734e96e510959213a91cc017a8c260f3a55bedf78a9260e6e937e4f"}}
+{"v":1,"kind":"patch","task":"lane-moved-retry","section":"done-when","base":"47534f2c0c18d699717f1c931edb5ec901c66489","fence":1,"texts":{"text":"7a43de0cb80b52180d775ad73b0cdaedd88d18c6477fe14f1106e768fb9b0e2d"}}
