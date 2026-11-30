@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"view-shipped-at-scale","fence":1,"texts":{"text":"9e18594a5f3eb45144206282af3c91ca40e8683231d1d314597731a60ca43e0d"}}
+{"v":1,"kind":"file","task":"view-drop-newest","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"a0820fd585582262356b1a795c153b05d48d683cfd7ed8e61c3a500cfef21116","sections.spec":"dd967168ef75856a352830d7143af23b7bcee10b8102edd1b03d8f11a1b4463e"}}
