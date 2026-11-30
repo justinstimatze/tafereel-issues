@@ -1,3 +1,0 @@
-9db4638c98ddd07539310e88acde283f
-- [x] tafereel_renew with no ttl extends the lease by its current length, never the server default · commit:18f53d1c7fe16655ecb5f08ce8b6746cfeadd7f0
-- [x] The contract test fails with the server default restored, and with the gate's length lookup removed · commit:18f53d1c7fe16655ecb5f08ce8b6746cfeadd7f0
