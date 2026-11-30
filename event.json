@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"renew-for-long-waits","fence":1,"texts":{"text":"f73d1417965fbba555edc6329ca370090e7da5747b0c608cbf5eb3cb9e96e1f5"}}
+{"v":1,"kind":"file","task":"merged-waits-for-every-line","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"4c93e32291fc664a93afdfa5ed2026894679c6c892478562c06657c763ecd455","sections.spec":"62ed6116e04d503d69a135e235ab9fdcf99cf8fab952b8077100e991bfd24779"}}
