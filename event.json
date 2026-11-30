@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"person-hold","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"3b317f52dede851e83fb7597a30b2e7fa8c3d0bae71cf57d5df90015e1e4e66b","sections.spec":"17777689f07b6848046a631852bb12ea678f274febaeb6a159478414c77df352"}}
+{"v":1,"kind":"status","task":"person-hold","fence":1,"status":"In Progress"}
