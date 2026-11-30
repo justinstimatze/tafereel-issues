@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"claude-code-view-on","fence":1,"ref":"commit:fd7319b8388b7ab8b3e085f30c9678fc912be251","texts":{"text":"d38c2578fdaff0b618e454dabab80009e2beed2bd3c11107bac1097f6cbf84ef"}}
+{"v":1,"kind":"patch","task":"claude-code-view-on","section":"done-when","base":"17aae08ed72062db003563ecba860b981a55e2fa","fence":1,"texts":{"text":"ff65a25b958f6c0bbf1fb7e9a3245b47b4e3ca3e7946f7ddf0b3e0757faf5436"}}
