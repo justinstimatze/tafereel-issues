@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"lease-length-cap","fence":1,"texts":{"text":"1f232752e5881942d5bc5715ae2f43fbdc1bb188db64ddddde76feee7e9f9d9e"}}
+{"v":1,"kind":"file","task":"join-without-git","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"dbe97b8146520b0b5f694e11ae8ee1ce589fd0092c7fe7f0731bcd7a0dc9b114","sections.spec":"8a253a814ca9d2cc9f25373162df8a777ecbf687f70a85d527f20e243a6c231e"}}
