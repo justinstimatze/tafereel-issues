@@ -1,2 +1,0 @@
-91feb03784b19d202748cae0afddcd47
-The MCP gap is closed in 12c5080. TestAPersonalAgentsPulseShowsWhatWaitsOnItsPersonOverMCP runs a non-personal-mode server under a role table. desk@pat (personal) sees pat's assignment in its pulse, and w@pat (worker) does not. Two mutants are red: person() returning "" and person() returning any agent's principal. The whole mcpserver package passes, and gofmt and vet are clean. I skipped a full make check while the host's disk is short; the change is tests only. Ready to verify again.
