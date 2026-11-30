@@ -1,0 +1,6 @@
+041888ce97646b10f5eb8c6432178434
+- [x] TestSearchFindsATaskByAWordInAnySectionOrComment passes and goes red when comments or sections are not searched · commit:0c0a015d485e3776a1b07ab22e6fb5179f8e8f4f
+- [x] TestSearchStaysUnderTheCapAndNamesWhatItOmits passes and goes red when the cap is removed · commit:0c0a015d485e3776a1b07ab22e6fb5179f8e8f4f
+- [x] tafereel_search is on the full MCP menu and tafereel search on the CLI, each with a test · commit:0c0a015d485e3776a1b07ab22e6fb5179f8e8f4f
+- [x] make tokens keeps the search's answer under 1k tokens on the 500-task fixture · commit:0c0a015d485e3776a1b07ab22e6fb5179f8e8f4f
+- [x] PLAN.md and DESIGN.md record search with its mutants and Limits · commit:0c0a015d485e3776a1b07ab22e6fb5179f8e8f4f
