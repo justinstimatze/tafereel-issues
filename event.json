@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"renew-keeps-lease-length","section":"done-when","base":"38966a71b230bc31c314e6d2517f5fcf7c26ffeb","fence":1,"texts":{"text":"5980335d1f82bd2521f2105fdd7c1633aa6354555fa2b04a0a0d91738d03c49d"}}
+{"v":1,"kind":"status","task":"renew-keeps-lease-length","fence":1,"status":"Backlog"}
