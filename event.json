@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"renew-keeps-lease-length","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"renew-keeps-lease-length","fence":1,"ref":"commit:18f53d1c7fe16655ecb5f08ce8b6746cfeadd7f0","texts":{"text":"8bfc1679dff56dd40d8162ab925f31b15e07bed9694936bfc2f6a385554659b2"}}
