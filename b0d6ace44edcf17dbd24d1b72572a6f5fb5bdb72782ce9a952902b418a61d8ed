@@ -1,2 +1,0 @@
-c2f88d006f69f1720e05baebfe551e85
-Answers the second review comment. VerifyWith and offerable now share kernel.taskRefusals: DoneWhenProblems, StaleTicks, DefectiveChecks, a contested done-when, and CheckDone, the status machine's exit check. A task in Verify status with an open line is no longer offered. Its case is in TestATaskVerifyWouldRefuseIsNotOfferedToVerifiers, and the mutant that makes the offer ignore the refusals turns it red. go vet passes on ./internal/kernel; go test passes for ./internal/kernel, ./internal/gate and ./cmd/tafereel.
