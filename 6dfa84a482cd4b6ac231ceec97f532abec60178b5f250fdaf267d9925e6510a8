@@ -1,0 +1,2 @@
+67b84daf677c225069c6ac1e4e2928c2
+Store.Notify now calls the inbox uncapped (inbox max -1). Inbox, used by the pulse, keeps InboxMax. TestNotifyPushesEveryWaitingItemInOneRoundWhileThePulseStaysCapped pushes InboxMax+5 mentions in one round, and the pulse shows 10 and holds 5 back. 2 mutants killed: the cap back on notify, and the pulse uncapped. go vet passes on ./internal/view; Notify tests pass in internal/view and cmd/tafereel. The DESIGN.md notify paragraph and the PLAN.md notify limit are updated.
