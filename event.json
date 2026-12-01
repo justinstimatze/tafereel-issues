@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"linear-e2e-verify-red","section":"done-when","base":"a77d12fbc97dc152ffbb9302bb7212ce9514ee8b","fence":1,"texts":{"text":"17d43317a0c2f576ed826f0fc060ceca082255b8f57fec4ec010fd79bcbbbd3c"}}
+{"v":1,"kind":"status","task":"linear-e2e-verify-red","fence":1,"status":"Backlog"}
