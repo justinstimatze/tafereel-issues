@@ -1,2 +1,0 @@
-321b443fdaf74b4d34d0a85958d50e88
-Verifier: first-line-only mutant of unticked survives; the test's done-when is one line. Add a multi-line case with the open line second. Mutant removing the check is caught.
