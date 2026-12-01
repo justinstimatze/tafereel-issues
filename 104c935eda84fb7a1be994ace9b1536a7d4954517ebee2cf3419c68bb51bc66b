@@ -1,2 +1,0 @@
-bbe0a1930dc4eccf1e839217fdbd3df3
-Gate writes the ask's id in place of Q<n> (kernel.AskID); orderTask adds named(i, e.Answers). go test -p 1 -count=20 -run TestAnAnswerWrittenInTheSameSecondAsItsAskCountsWhicheverOidSortsFirst ./internal/kernel: ok (tie forced both ways). Mutants: drop the order edge -> kernel test red (answer nil); drop the gate rewrite -> TestAnAnswerNamesTheAskItAnsweredEvenIfAnotherAskArrivesFirst red (answer closed the wrong question). go test -p 1 -count=1 ./... green.
