@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-sync-failure-visible","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"connector-sync-failure-visible","fence":1,"ref":"commit:9fce06866ce2c3b4a5aaa64f0a1610ee15ebacb5","texts":{"text":"ca1b24d67449ccf75b40a1c68faf92aaddb01700f0425346d6e0b34f67b6b718"}}
