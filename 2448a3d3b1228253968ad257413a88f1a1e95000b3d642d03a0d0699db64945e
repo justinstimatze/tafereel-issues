@@ -1,2 +1,0 @@
-9b8ab7828d2495bb3cc10b40bafa0409
-Four of five lines ticked with tests and mutants (commit 9907c40); the multi-workspace connector is deployed and serving one workspace. Left: the last line needs a person to make a read-only token for the second workspace and run the setup script that adds it; it checks the token before changing anything. After that, check the box log shows workspaces=2 and that a hosted chat's pulse lists both blocks, then tick the line.
