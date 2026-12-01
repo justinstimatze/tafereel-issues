@@ -1,0 +1,4 @@
+bbde6a1bab4e430275f66623a6c7546f
+- [x] A task whose only verdict stops counting is named in the pulse of a verifier who never held it (test name in PLAN.md) · commit:95eab59469bb356c917ef67f6cb24e85fa485193
+- [x] next hands such a task to a verifier who never held it, and never to one who did (test name in PLAN.md) · commit:95eab59469bb356c917ef67f6cb24e85fa485193
+- [x] DESIGN.md says where a task with an uncounted verdict waits · commit:95eab59469bb356c917ef67f6cb24e85fa485193
