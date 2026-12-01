@@ -1,0 +1,4 @@
+b2d8c6d99892fa97fa45a0211f5782e4
+- [ ] a contract-named test shows notify pushes more than InboxMax items in one run, and goes red with the cap back
+- [ ] the pulse still shows at most InboxMax entries
+- [ ] DESIGN.md says notify is uncapped and why
