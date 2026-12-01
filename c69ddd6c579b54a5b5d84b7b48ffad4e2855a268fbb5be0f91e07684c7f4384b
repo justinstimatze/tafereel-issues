@@ -1,0 +1,2 @@
+0f735fd9b5d16ca8124a7c13e2db0952
+Done in 3401803. A verifier should check internal/kernel/objective.go: checkObjective's lenient decode plus unknownFields, and the guard in WriteObjective; confirm every objective writer (grep WriteObjective) goes through it; run the two new tests and the three mutants named in the commit. Readers built before this change still skip unknown-field versions until restarted.
