@@ -1,0 +1,4 @@
+a1ea8f8c0570080f59df8157c86014de
+- [x] the mod runs at most one export at a time per session and the child is gone after a timeout, under a test · commit:ab32b18beeb674b008fb65eb54b5b28340764f2a
+- [x] a timed-out poll shows the last counts with their time, not a warning · commit:a0a6413a3f7fe9a11527fcce9454581943c5a9a7
+- [x] the CPU of export -status done -since 14d -limit 1 on a 5,000-task copy is measured before and after any change · commit:a0a6413a3f7fe9a11527fcce9454581943c5a9a7
