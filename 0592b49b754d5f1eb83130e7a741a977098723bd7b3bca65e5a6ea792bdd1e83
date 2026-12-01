@@ -1,0 +1,2 @@
+5e73f0f5c3d43f47e28e7b3b79b6b0f9
+make tokens on the 500-task fixture after the reorder: the brief is 891 tokens at the median, 925 at p95 and 914 at its largest (2506 bytes), all under the 1k cap. Recorded in CLAUDE.md and PLAN.md.
