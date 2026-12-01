@@ -1,0 +1,2 @@
+dac402348f2d101cc0c1a7fb14fc5930
+Fixed in commit 0988ace: kernel/lease.go reopen, on a failed release transaction, calls endedBy, which syncs and walks the task's head for the marker whose parent is the lease read; signed by the releasing agent and ended by "release" means it landed, so ok. Test in kernel/remote_test.go with a host fake that lands the first push and answers every push as failed; reproduced the symptom first. A verifier should check the reap half and that a release with no remote (local only) is unaffected.
