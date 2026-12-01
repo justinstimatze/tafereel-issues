@@ -1,4 +1,0 @@
-296a7c3ec3a5b735a8c4017978ce8bc7
-- [ ] a contract-named test: a fresh snapshot gives the same findings as the API for the same rows; a stale, malformed, or source-missing snapshot is named as not readable; each mutant goes red
-- [ ] the snapshot shape is documented in DESIGN.md, and the agent writing it was told the shape
-- [ ] drift.sh reads the snapshot when one exists
