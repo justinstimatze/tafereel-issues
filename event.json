@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"linear-e2e-verify-red","fence":1,"ref":"commit:f05eb69acc6d5f4bd2b30ca6c36b6911ac0dda5f","texts":{"text":"d841e2676fa7e290efc0921208049807fb65b531fa7007410cb0c37d1536e948"}}
+{"v":1,"kind":"patch","task":"linear-e2e-verify-red","section":"done-when","base":"a77d12fbc97dc152ffbb9302bb7212ce9514ee8b","fence":1,"texts":{"text":"17d43317a0c2f576ed826f0fc060ceca082255b8f57fec4ec010fd79bcbbbd3c"}}
