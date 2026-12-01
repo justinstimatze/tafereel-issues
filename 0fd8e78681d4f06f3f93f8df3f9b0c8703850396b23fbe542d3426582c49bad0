@@ -1,0 +1,2 @@
+7ffc47ac8d78ae19506a9d9b73b50b19
+go test ./internal/kernel ./internal/gate ok. TestARetriedReleaseThatHadLandedIsOkAndOneAReapBeatIsLost reproduced "claim lost: the lease moved since it was read" before the fix and passes after; three mutants killed (no landed check, no sync before it, any marker counting as its own). One handoff: the gate's release finds the handoff it already wrote and uses ReleaseNoted.
