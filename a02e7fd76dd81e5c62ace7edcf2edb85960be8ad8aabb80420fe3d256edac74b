@@ -1,2 +1,0 @@
-436af2373e6edd886e1a7a2a84634e89
-Live on mcp.tafereel.dev: a claude.ai custom connector registered, signed in through GitHub and read a pulse. Box logs after this fix: connector `msg="mcp server" person=justin`; Caddy shows /mcp answering 200 and 202 to Claude-User requests (the 403s came before it; the SDK's localhost Host guard refused everything Caddy forwarded). The person confirmed it works from claude.ai.
