@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"drift-report","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"drift-report","fence":1,"ref":"commit:4fb65c54e0efb0176dd13848432580dc00ab3558","texts":{"text":"69bfa67eb4d5466ddca60d97cf4d407003280ebb8ad82999c6b7902fd5492ae9"}}
