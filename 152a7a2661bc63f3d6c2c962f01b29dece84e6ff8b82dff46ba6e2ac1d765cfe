@@ -1,0 +1,2 @@
+2d2b3d95fd341b195d036e4945c9b9df
+Done, pending verification. view.Store.Notify calls the inbox uncapped, through the new inbox(..., max -1, ...). Inbox, used by the pulse, keeps InboxMax. The test is in internal/view/notify_test.go; flipping either cap turns it red. The same lookback loss in the pulse is filed separately as pulse-held-back-items-age-out.

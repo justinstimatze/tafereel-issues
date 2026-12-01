@@ -1,4 +1,0 @@
-5e95e86f01ed83f762cc1e21d3b2bb0f
-- [x] a contract-named test shows notify pushes more than InboxMax items in one run, and goes red with the cap back · commit:b659b954a03d650981dc9eb92d321a3eda665f69
-- [x] the pulse still shows at most InboxMax entries · commit:b659b954a03d650981dc9eb92d321a3eda665f69
-- [x] DESIGN.md says notify is uncapped and why · commit:b659b954a03d650981dc9eb92d321a3eda665f69
