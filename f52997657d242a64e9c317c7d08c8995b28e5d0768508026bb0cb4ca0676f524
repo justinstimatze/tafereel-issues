@@ -1,2 +1,0 @@
-448af9c88caaab6c8135ee128aeddb3e
-Names are no longer compared. On the real hub, 7 of 8 "disagree" findings were workstream labels against outcome-phrased project names. drift.sh, run as cron runs it with the snapshot, gave 12 findings, and the one disagreement left is a real start-date mismatch.
