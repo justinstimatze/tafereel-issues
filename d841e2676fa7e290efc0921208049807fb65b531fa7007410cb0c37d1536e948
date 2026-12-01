@@ -1,2 +1,0 @@
-5d4f0bf0019f0c74531fbc3530064c72
-Root cause: Gate.AppendBatch stamped batches with the wall clock, ignoring Gate.Now, so the import's spec sat at today's date and outdated the test's evidence at the fixture's fixed date. Fixed in internal/gate/batch.go (g.at()); fixture gate on the fake's clock. go test -p 1 -count=1 ./... green (9 packages). TestABatchIsStampedOnTheGatesClock added; mutants (revert batch.go; fixture back on wall clock) both red.
