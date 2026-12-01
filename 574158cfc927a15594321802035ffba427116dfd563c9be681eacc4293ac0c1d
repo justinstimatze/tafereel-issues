@@ -1,2 +1,0 @@
-bd299dd75c8874d450ee482e67658396
-Fixed in f05eb69. The stale-tick gate was right; Gate.AppendBatch ignored Gate.Now and stamped batches on the wall clock, so the import's spec outdated the test's fixed-date evidence once today passed 2026-12-01T00:01Z. A verifier should check: internal/gate/batch.go passes g.at(); TestABatchIsStampedOnTheGatesClock goes red with the old `0`; go test -p 1 -count=1 ./... is green.
