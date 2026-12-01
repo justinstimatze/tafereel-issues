@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"release-reports-lost-after-landing","fence":1,"ref":"commit:0988ace2c95ca60f22afd6b008b8458eb034002a","texts":{"text":"0fd8e78681d4f06f3f93f8df3f9b0c8703850396b23fbe542d3426582c49bad0"}}
+{"v":1,"kind":"patch","task":"release-reports-lost-after-landing","section":"done-when","base":"6ad56a648baad8d9d17af9a5231fdc0e6efc54c2","fence":1,"texts":{"text":"7647a9b182bba083e67d00c8517448eaac6b0ecec730f9e1114ca40ee62bceb8"}}
