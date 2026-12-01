@@ -1,0 +1,2 @@
+a7efdfc1ee832a6abbb32fc0a8f6ab25
+Closes the verifier's two gaps: a scoped agent's filing and a scoped planner's retarget now count the objective they name, empty included. TestAScopedPlannerCannotRetargetATaskAcrossItsObjectives (kernel) and the filing-under-none case in TestAnAgentLimitedToObjectivesActsOnlyOnThoseObjectivesTasks pass; the old condition turns both red.
