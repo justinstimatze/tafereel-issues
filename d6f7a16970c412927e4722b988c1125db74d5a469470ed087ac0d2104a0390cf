@@ -1,0 +1,3 @@
+a56c72b7d3f29eea652b6e3363cf7e5d
+- [ ] a contract-named test shows a mention held back past the lookback by the cap still shows on a later pulse, and goes red without the change
+- [ ] DESIGN.md says how held-back entries keep their place

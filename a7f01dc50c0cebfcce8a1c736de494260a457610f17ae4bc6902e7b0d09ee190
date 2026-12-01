@@ -1,0 +1,2 @@
+a2a3d34c237bab03de0b1b1a9a1bcf97
+The pulse's for-you block shows at most 10 entries and says the rest wait for the next pulse. But a held-back mention is only looked for while it lies within an hour of the last pulse (InboxLookback), and the held-back ids are not stored. An agent that pulses often with more than 10 entries waiting can therefore lose a mention for good. Keep the cursor at or before the oldest held-back entry, or store the held-back ids, so every entry the pulse promised is eventually shown.

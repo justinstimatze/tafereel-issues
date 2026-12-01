@@ -1,2 +1,0 @@
-9a33fe8de247b49fe4f361328a577856
-Notify pushes at most 10 items a run. It reuses the pulse's inbox, and that inbox is capped by InboxMax, the pulse's token limit. A push has no context cost, and DESIGN.md says notify posts each new item. The cap is also lossy: an item held back is looked for again only while it lies within the hour-long lookback of the last run. So with more than 10 items waiting over a few cron runs, a mention can fall out of range and never be pushed. Notify should send every current item in one run; the pulse keeps its cap.
