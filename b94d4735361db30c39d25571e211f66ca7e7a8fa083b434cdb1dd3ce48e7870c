@@ -1,0 +1,6 @@
+20ee9b714c24378db829b1de61a8a4ab
+Done, needs verifying. -notion-snapshot reads the rows from a file (d36a17d), and names are no longer compared (0ce71c4). The private drift.sh cron script uses the snapshot when there's no token and the file exists. Known limits of the snapshot source:
+- the MCP never returns archived or trashed rows, so they appear missing rather than archived;
+- people fields hold user URLs until the writer maps them to names;
+- the snapshot reads as the person signed in, not as a read-only bot.
+The Linear end-to-end test failing on main is unrelated and already filed (linear-e2e-verify-red).
