@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"connector-sync-failure-visible","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e04b1d4b9320183319a2f4e1d0938f211b45bd25b42394598772471219cd8988","sections.spec":"2ca54e570ae722aa4eb09f6c74e9fcf1497fa5ad3b8b42c78a827561afb4d8a0"}}
+{"v":1,"kind":"status","task":"connector-sync-failure-visible","fence":1,"status":"In Progress"}
