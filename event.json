@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-sends-every-item","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"notify-sends-every-item","fence":1,"ref":"commit:b659b954a03d650981dc9eb92d321a3eda665f69","texts":{"text":"6dfa84a482cd4b6ac231ceec97f532abec60178b5f250fdaf267d9925e6510a8"}}
