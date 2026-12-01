@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-read-only","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"connector-read-only","fence":1,"texts":{"text":"cbbb0bfd274ed5c5009eaae919043fad81e8f7a65b6fe48baf4f3565279c345e"}}
