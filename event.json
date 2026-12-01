@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"drift-report","section":"done-when","base":"987c814b290817e82b72e00731998f8d5f29b0e0","fence":1,"texts":{"text":"1dff0b935b7e3ea84147f357e8318f41c0e9885c8dbd0178177913c595c8fb21"}}
+{"v":1,"kind":"status","task":"drift-report","fence":1,"status":"Backlog"}
