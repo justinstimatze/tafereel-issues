@@ -1,5 +1,0 @@
-f9b2bbd4e6a2d21defa28c13724dcb63
-- [ ] contract-named tests cover every finding kind on fixtures, and each kind's check, mutated, turns a test red
-- [ ] with NOTION_DRIFT_TOKEN unset the report says Notion is not readable and still runs the Linear and tafereel half, under a test
-- [ ] the Notion client reads every page of a data source with the 2025-09-03 version header, under an httptest server
-- [ ] DESIGN.md says what the report joins on and that it writes nowhere
