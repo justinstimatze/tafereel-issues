@@ -1,2 +1,0 @@
-2f9afbd1fd60595bb4fc938c8b37007a
-connector/ module: `go test -p 1 . -count=1` in connector/ passes TestASignedInLoginReadsTheWorkspaceAsItsPolicyIDFromAReadOnlyMenu, TestALoginThePolicyDoesNotNameIsRefusedAtTheCallback, TestATokenNeedsPKCEAndDiesWithItsPersonsPlaceInThePolicy against a fake upstream (register, authorize with S256 PKCE, callback, token exchange, bearer MCP session). Mutants, each red: callback admits anyone; membership recheck on each request removed; alias lookup removed; ReadOnly false.
