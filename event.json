@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"drift-report","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"drift-report","fence":1,"texts":{"text":"82d87ac49b64ae4c6e47f8792f98be6c4a1a9404ea12fdc9cec0a5d09c44486d"}}
