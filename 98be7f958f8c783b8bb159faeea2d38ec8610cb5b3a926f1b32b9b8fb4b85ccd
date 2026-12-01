@@ -1,5 +1,0 @@
-d8f275ae9dcb4a39a33226f20cc588e6
-- [x] a read-only MCP menu offers only read tools and refuses a write by name, under a contract-named, mutation-checked test · commit:3acdc082a607
-- [x] the connector completes registration, authorize with PKCE, a GitHub callback and a token exchange against a fake GitHub in a test, and a bearer token reaches the read-only menu as that login · commit:85faee0f4273
-- [x] a login outside the policy is refused at the callback, under a test · commit:a761c0e80d6c
-- [x] mcp.tafereel.dev serves the connector, and a claude.ai custom connector signs in and reads a pulse · commit:babba5720817
