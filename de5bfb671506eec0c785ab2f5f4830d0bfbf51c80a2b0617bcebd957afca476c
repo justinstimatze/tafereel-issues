@@ -1,0 +1,2 @@
+43ff0f2e4d988b77fd358309b43dcef1
+go test ./internal/kernel ./internal/gate ./cmd/tafereel ./internal/mcpserver all ok. TestAnAgentLimitedToObjectivesActsOnlyOnThoseObjectivesTasks passes 10 of 10; TestAPersonAddsATeammateWhoGrantsOnlyTheirOwnAgents extended. Seven mutants killed: fold check, gate check, named objective unchecked, objective read and write unscoped, change comparison ignoring the list, -objectives all not clearing.

@@ -1,4 +1,0 @@
-d37c5a7464d7be9a74e760e5825c0a56
-- [ ] an agent granted objectives a write on a task under another objective is refused by the gate and dropped by the fold (contract-named test, mutation-checked)
-- [ ] grant -objectives sets and all clears the list, and another person cannot change it (test)
-- [ ] DESIGN.md and PLAN.md say so in the same commit
