@@ -1,2 +1,0 @@
-1d7463b931237b0064886aaac1fd9bb9
-checkObjective decodes leniently and names unknown keys (case-insensitive) on Objective.Unknown; WriteObjective (called by CLI main.go, mcpserver server.go, linear apply.go, sample.go) refuses an edit when the current version has Unknown. go test -run Objective ./internal/kernel green; mutants strict-decode, no-guard, case-sensitive each red on assertion. go test -p 1 -count=1 ./... green.
