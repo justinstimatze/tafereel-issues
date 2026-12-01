@@ -1,0 +1,3 @@
+ef966515fc2d465b8c4bc6033efb856f
+- [ ] a release whose first push lands but answers an error is reported ok, not lost, with one handoff, under a contract-named, mutation-checked test
+- [ ] a release that truly lost to a reap still reports lost
