@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"pulse-held-back-items-age-out","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"d6f7a16970c412927e4722b988c1125db74d5a469470ed087ac0d2104a0390cf","sections.spec":"a7f01dc50c0cebfcce8a1c736de494260a457610f17ae4bc6902e7b0d09ee190"}}
+{"v":1,"kind":"status","task":"notify-sends-every-item","fence":1,"status":"In Progress"}
