@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-sends-every-item","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"notify-sends-every-item","fence":1,"texts":{"text":"152a7a2661bc63f3d6c2c962f01b29dece84e6ff8b82dff46ba6e2ac1d765cfe"}}
