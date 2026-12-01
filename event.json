@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"drift-notion-snapshot","fence":1,"ref":"commit:0ce71c4c893cac9bf7bc02944d4a57a97c5a11ef","texts":{"text":"f52997657d242a64e9c317c7d08c8995b28e5d0768508026bb0cb4ca0676f524"}}
+{"v":1,"kind":"patch","task":"drift-notion-snapshot","section":"done-when","base":"1c54f1963cda15e38fb3be48f6bb8b5ca013d8cc","fence":1,"texts":{"text":"de484c651026352bbefba289d822d650c603572282b386fd72f9a2d2b5437698"}}
