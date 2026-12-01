@@ -1,4 +1,0 @@
-7149dcdab9fa3030483bb95e0db3d1c2
-- [x] a contract-named test shows a mention held back past the lookback by the cap still shows on a later pulse, and goes red without the change · commit:8bc560d5e138e5e8da0b88c31637707d6a2b47de
-- [x] a contract-named test shows a batch line of new assignments held back by the cap shows on a later pulse, and goes red without the change · commit:8bc560d5e138e5e8da0b88c31637707d6a2b47de
-- [x] DESIGN.md says how held-back entries keep their place · commit:8bc560d5e138e5e8da0b88c31637707d6a2b47de

@@ -1,0 +1,2 @@
+e2265c72e40ef9c8c7094d056a898296
+Done in commit 8bc560d on main. The cursor in internal/view/inbox.go InboxFor is now min(now, oldest held-back At + InboxLookback). Batch-line members (InboxItem.of) are kept as shown only when their batch line was kept. A verifier should check the two tests in notify_test.go and the two mutants: cursor back to now, and `if kept[it.of]` replaced with true. Notify is unchanged; it is uncapped, so it never holds anything back.
