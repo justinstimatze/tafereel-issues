@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-multi-workspace","texts":{"text":"cd7520740da4bec8a11525c9fd9ea6a4e340d104c4ff5de889d691a2e96ca598"}}
+{"v":1,"kind":"file","task":"inbox-news-before-assignments","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"fdedec679f7d63a0b1cff7af2733a57ec5a1907b4960304ab78e8fbab1660659","sections.spec":"cd6873029973e86cc14704929ec1c04c8b4d68bdc215b69b00cfc1182b300b2a"}}
