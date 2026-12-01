@@ -1,4 +1,0 @@
-42d19ccfe79fa818b1540338a8604fef
-- [ ] a contract-named test covers each board check on a fixture, each mutant goes red
-- [ ] a live run reads the real board read-only once the token exists
-- [ ] DESIGN.md lists the board checks
