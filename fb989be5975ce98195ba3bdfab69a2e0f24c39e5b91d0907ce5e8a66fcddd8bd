@@ -1,2 +1,0 @@
-df9fed78f1c980c9d5e585b8de28ed5d
-Closes the verifier's gap on line 2: TestASignedInLoginReadsTheWorkspaceAsItsPolicyIDFromAReadOnlyMenu now reads a pulse that shows a question addressed only to bo; a fixed signer ("zed") in place of the token's id goes red. Also tells hosted chats to call tafereel_pulse on plain questions about the work. `go test -p 1 ./internal/mcpserver` and connector tests pass.
