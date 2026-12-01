@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-multi-workspace","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"connector-multi-workspace","fence":1,"ref":"commit:9907c40169ce43da4fdb142dd7b353b44fe120b3","texts":{"text":"a31830c22267ef2cb522c665e1cc8684f10eb81b0616f589073359526bf6f10f"}}
