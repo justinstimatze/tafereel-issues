@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"pulse-held-back-items-age-out","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"pulse-held-back-items-age-out","fence":1,"ref":"commit:8bc560d5e138e5e8da0b88c31637707d6a2b47de","texts":{"text":"24dc08b714ab728f400b41402b7bda9b20c6442c1e264fe688b2fcf87502dcb8"}}
