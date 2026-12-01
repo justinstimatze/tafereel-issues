@@ -1,2 +1,0 @@
-7c57423dd8e4a50d137fa88c2bf62d5f
--notion-snapshot reads Notion rows from a file in the API client's flattened shape. A stale snapshot (over 36h), an unknown field, no taken_at, or a missing source each make Notion not readable, with the reason. 8 mutants killed. A live run against the real snapshot joined the workstream rows, and the title read "Notion rows as of" the time the rows were taken.
