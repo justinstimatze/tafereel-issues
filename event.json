@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"release-reports-lost-after-landing","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"release-reports-lost-after-landing","fence":1,"texts":{"text":"d962aa6294209ad961b72b25cd3146f79e67d0551bfd62094ccc1bf149464767"}}
