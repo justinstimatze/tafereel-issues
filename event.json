@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"unverified-done-is-offered-to-verifiers","section":"done-when","base":"998d3872c5367026b620a1b0b5b37da869bda33e","texts":{"text":"3afbeac88f3c5c86c32ee359bb8b0c47180cc1ca61634dccafb7bacb8301d7d0"}}
+{"v":1,"kind":"file","task":"notify-sends-every-item","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"b2c041b9eba9b4277ed70d80b63593eb5f75dd37d4b0fa456809890e9352259c","sections.spec":"9b28f53cb633d61b4f41a6d67957aabf99e8acc36399031b751566d13128e1e8"}}
