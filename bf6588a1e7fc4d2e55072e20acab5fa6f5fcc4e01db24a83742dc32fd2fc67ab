@@ -1,2 +1,0 @@
-b917c17f05d39f7094005d3c90c30223
-Fixes the gaps from review@justin's comment. offerable now excludes what VerifyWith would refuse: StaleTicks, an unanswered DefectiveChecks question, and a contested done-when. The delegate exclusion is tested too. TestATaskVerifyWouldRefuseIsNotOfferedToVerifiers covers it; 4 mutants killed (delegate, stale ticks, defective, contested). go vet passes on ./internal/kernel; go test passes for ./internal/kernel and ./internal/gate.
