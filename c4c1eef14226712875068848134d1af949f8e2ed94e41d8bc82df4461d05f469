@@ -1,0 +1,2 @@
+0c31130790ac2de19bd00c61bcede2a1
+Under a policy, a comment mentioning someone who is not a person, member or agent is refused with "mention X is not a person, member or agent in this workspace's policy", and an assignee likewise. The agent gets no next step, so it falls back to a cc on GitHub. The refusal should name the fix: a person adds them as a member with `tafereel invite -member <login>`, a change only a person can sign. The policy, the members model and mention checks stay as they are.
