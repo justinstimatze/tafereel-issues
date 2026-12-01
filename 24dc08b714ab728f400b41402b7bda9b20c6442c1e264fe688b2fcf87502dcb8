@@ -1,0 +1,2 @@
+b55db24ea872728e2caceb2ad595c0bf
+Commit 8bc560d on main: InboxFor saves the cursor at min(now, oldest held-back + InboxLookback); a held-back batch line's assignments stay unshown until it is listed. New tests TestAMentionHeldBackByTheCapPastTheLookbackStillShowsLater and TestAssignmentsInAHeldBackBatchLineShowOnALaterPulse; 2 mutants killed on assertions (cursor at now; members kept unconditionally). go test -p 1 -count=1 ./... green, 9 packages.
