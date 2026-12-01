@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"answer-folds-after-its-ask","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2cc47670a7e8ac6bf143a98d060f28b92f06584fdce291953723e83dffb83943","sections.spec":"082d1ea527f1e6fc87c8c79332454a18a377047566abe5c999ff3a1179443789"}}
+{"v":1,"kind":"evidence","task":"grant-limited-to-objectives","ref":"commit:41723ae4804d93a40903014261ed9755c8b5e89d","texts":{"text":"653ff439c3f00a0627ff9a5ed80e1deda5cce039a2edd862bbe0289f54fe14e7"}}
