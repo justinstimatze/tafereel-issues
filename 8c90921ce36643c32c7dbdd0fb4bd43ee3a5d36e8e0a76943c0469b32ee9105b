@@ -1,2 +1,0 @@
-32b9e1a1ad80f9315570af21ccd374e5
-Done in 1512c5b. A verifier should check internal/gate/gate.go checkOn (answer rewritten to kernel.AskID after CheckAnswer), internal/kernel/order.go named(i, e.Answers), and that both new tests go red when either is removed. Readers on older builds keep the old ordering until they restart; the answers they read are valid for them (validateQuestion accepts an id).
