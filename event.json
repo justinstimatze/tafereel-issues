@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"drift-report","ref":"commit:7fc355cc79b37f4d2e8610b69a5e6fc68e2103ec","texts":{"text":"70a655e0890a6249c96dc1c4a2d51ccbf8097983802e2b9908154134938df977"}}
+{"v":1,"kind":"file","task":"drift-board-checks","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"19900ecdf4ca5e24defff9f3065d6f7625dba8561f0f2b33e352dd71d6d20c1e","sections.spec":"1e684f22b02a27ff9fd62f02d0a9b338fb2fb2ce2a6f5d7dfeb20ea8e387f69c"}}
