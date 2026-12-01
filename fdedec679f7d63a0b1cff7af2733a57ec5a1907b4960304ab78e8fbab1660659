@@ -1,4 +1,0 @@
-e2ad0ab6280677934d037c0bbc08e48c
-- [ ] a contract-named test shows a reader with many new assignments gets one assignment line plus every mention, and a later pulse shows neither again; red without the change
-- [ ] notify pushes one item for such a batch, not one per task
-- [ ] DESIGN.md says how assignments are batched
