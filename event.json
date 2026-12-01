@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"unverified-done-is-offered-to-verifiers","fence":1,"texts":{"text":"06389b67c4b018ef01c99c7b6c21f6dbd0765465a55dcfec754b10aea4b14296"}}
+{"v":1,"kind":"patch","task":"unverified-done-is-offered-to-verifiers","section":"done-when","base":"998d3872c5367026b620a1b0b5b37da869bda33e","texts":{"text":"3afbeac88f3c5c86c32ee359bb8b0c47180cc1ca61634dccafb7bacb8301d7d0"}}
