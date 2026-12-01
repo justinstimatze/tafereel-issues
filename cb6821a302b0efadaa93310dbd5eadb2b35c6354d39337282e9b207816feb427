@@ -1,2 +1,0 @@
-864d14bf662537f5cce3e1265564c81c
-Superseded before commit: nothing landed. Pointing at `tafereel invite` is the wrong model. A mention should resolve against identities that already exist (GitHub org members, Linear users), and the refusal should point at that resolution. The design note is out for a decision. Close this task, or rewrite its spec, once the design is picked.
