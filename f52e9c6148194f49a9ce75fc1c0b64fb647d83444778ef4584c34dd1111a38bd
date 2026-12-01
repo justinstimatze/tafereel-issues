@@ -1,0 +1,2 @@
+3b8376fd7f3cb575c7a3daa00ae989ea
+Built and deployed (commit 9fce068). connector/main.go: a freshness record on each workspace (last good sync, last error), filled by syncOnce; connector/route.go prepends the note to every routed result, so the pulse fan-out carries it per block. Tests in connector_test.go, four mutants killed. Live box restarted, workspaces=1, /mcp 401. A verifier should check the tests and the PLAN/DESIGN paragraphs; the live failure path can only be seen by breaking the box's token, which is not needed.
