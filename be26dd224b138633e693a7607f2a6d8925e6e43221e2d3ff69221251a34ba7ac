@@ -1,2 +1,0 @@
-63f03f3aa937a0422c5aca291dc9a057
-Pointing at invite is the wrong model. The refusal text moves into mention-directory, which resolves mentions against existing GitHub and Linear identities.
