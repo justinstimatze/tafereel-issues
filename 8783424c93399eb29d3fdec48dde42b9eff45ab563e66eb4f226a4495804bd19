@@ -1,3 +1,0 @@
-c0b5ea7aa3faf82a62ebc3765b2dec42
-- [ ] an objective version with a field this build does not know is still the current one, its known fields read and the unknown ones named (contract-named test, mutation-checked)
-- [ ] editing such an objective is refused until the build is upgraded, from every writer (contract-named test, mutation-checked)
