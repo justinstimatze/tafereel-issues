@@ -1,3 +1,0 @@
-28c8723297edd14d72ece5e33b8a5011
-- [x] go test ./internal/linear passes on main, with the reason the import's write did or did not stale the tick stated in the commit · commit:f05eb69acc6d5f4bd2b30ca6c36b6911ac0dda5f
-- [x] if the gate changed, a contract-named test covers the case and a mutant of it goes red · commit:f05eb69acc6d5f4bd2b30ca6c36b6911ac0dda5f
