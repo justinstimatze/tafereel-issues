@@ -1,0 +1,4 @@
+fec0380c3a4ff158a2d6ca23542f9cf1
+- [x] a read from a workspace whose last sync failed starts with the error and the data's age, and a good sync clears it (contract-named test, mutation-checked) · commit:9fce06866ce2c3b4a5aaa64f0a1610ee15ebacb5
+- [x] the pulse across workspaces names the failure only in the failing workspace's block (test) · commit:9fce06866ce2c3b4a5aaa64f0a1610ee15ebacb5
+- [x] deployed to mcp.tafereel.dev, /mcp answering 401 · commit:9fce06866ce2c3b4a5aaa64f0a1610ee15ebacb5
