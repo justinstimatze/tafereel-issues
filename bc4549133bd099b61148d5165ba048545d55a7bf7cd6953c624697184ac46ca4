@@ -1,0 +1,2 @@
+45c6f6c7206af895e52186de8184b1a5
+This closes the gap the reviewer named. An archived Linear project that no objective names now produces no finding, under TestEachKindOfDriftIsFoundAndCleanSourcesGiveNone. The mutant that drops the !p.Archived skip turns that test red.
