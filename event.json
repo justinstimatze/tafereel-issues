@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"connector-sync-failure-visible","section":"done-when","base":"518f43861498b5b08acf5b9f595636d1668a678a","fence":1,"texts":{"text":"901d26d453392c65a7afe85d25faae70bc6148b2970b92f5f013de8154d9abab"}}
+{"v":1,"kind":"status","task":"connector-sync-failure-visible","fence":1,"status":"Backlog"}
