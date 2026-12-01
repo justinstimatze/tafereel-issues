@@ -1,5 +1,0 @@
-e878c32ce981183f279e4a3c9f14952a
-- [ ] a contract-named test shows refs round-trip through a signed objective version, an old version without refs still folds, and a bad ref is refused
-- [ ] the Linear import fills refs.linear on the objectives it creates, under a test
-- [ ] re-writing an objective with the CLI keeps its refs unless -refs changes them, under a test
-- [ ] export and its schema carry refs; DESIGN.md says what refs are and the rebuild-first rule
