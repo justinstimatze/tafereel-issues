@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"notify-sends-every-item","fence":1,"ref":"commit:b659b954a03d650981dc9eb92d321a3eda665f69","texts":{"text":"6dfa84a482cd4b6ac231ceec97f532abec60178b5f250fdaf267d9925e6510a8"}}
+{"v":1,"kind":"patch","task":"notify-sends-every-item","section":"done-when","base":"640950ed3223aa8ba566bf536b4e8b7b50c81892","fence":1,"texts":{"text":"2f21b9848c50a88cd570b8190c89341a8450ece05d3c6bec507b5c780251f4fa"}}
