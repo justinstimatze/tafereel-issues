@@ -1,2 +1,0 @@
-74c2383ccbe9d6fc4a34622f0df34314
-The connector syncs each workspace every 15 s and only logs a failed sync. A person reading through a hosted chat then sees old data as if it were current: an expired token or a GitHub outage reads as a quiet workspace. Each workspace records the error of its last sync and the time of its last good one. Every routed read from a workspace whose last sync failed starts with a line naming the failure and how old the data is, and the pulse across workspaces says so in that workspace's block. A good sync clears it.

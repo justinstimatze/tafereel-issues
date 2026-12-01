@@ -1,0 +1,2 @@
+2bdedf085bac4048e5244ccd82e794d5
+go test ./connector: TestAReadFromAWorkspaceWhoseSyncFailsNamesTheFailureAndTheDataAgeUntilASyncWorks and TestAWorkspaceWhoseSyncCannotRunRecordsTheFailure pass; four mutants killed (router ignores the note, good sync does not clear, loop records nothing, note on every workspace). Deployed to mcp.tafereel.dev: unit active, log workspaces=1, /mcp answers 401.
