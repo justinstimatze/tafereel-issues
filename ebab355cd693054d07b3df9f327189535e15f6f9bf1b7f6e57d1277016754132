@@ -1,0 +1,2 @@
+998f5e675fabd4b73186115922b4759a
+Verified: scoped tests pass; fold-check mutant turned TestAnAgentLimitedToObjectives... red. Residual gaps, not spec violations: OutOfScope passes a scoped agent's filing with no objective (CheckFiling allows it) and a retarget of its own task to no objective, since an empty e.Objective touches nothing (policy.go OutOfScope).
