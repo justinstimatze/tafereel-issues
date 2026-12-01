@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"connector-read-only","objective":"open-it","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"165fe8997922893a90c3a379755046b1eb0b4ae5269c87ee5defed9667b6bf94","sections.spec":"a4237197777d9f8fd424bf05ae89853375b424a819c0148b94da3df6e9cd66c1"}}
+{"v":1,"kind":"status","task":"connector-read-only","fence":1,"status":"In Progress"}
