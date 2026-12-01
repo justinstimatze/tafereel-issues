@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"notify-sends-every-item","section":"done-when","base":"640950ed3223aa8ba566bf536b4e8b7b50c81892","fence":1,"texts":{"text":"2f21b9848c50a88cd570b8190c89341a8450ece05d3c6bec507b5c780251f4fa"}}
+{"v":1,"kind":"status","task":"notify-sends-every-item","fence":1,"status":"Backlog"}
