@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"answer-folds-after-its-ask","fence":1,"ref":"commit:1512c5bb5b0c9dab8ed45a38eab76400838d7df2","texts":{"text":"104c935eda84fb7a1be994ace9b1536a7d4954517ebee2cf3419c68bb51bc66b"}}
+{"v":1,"kind":"patch","task":"answer-folds-after-its-ask","section":"done-when","base":"98277ce2d6e6a7f1ffcf0af065138d98eb2f155d","fence":1,"texts":{"text":"f52efa20c4e1b30b257e846cc11e9703aa2b5f08a9eb6bd01309b4181f80cc7f"}}
