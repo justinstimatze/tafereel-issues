@@ -1,0 +1,5 @@
+30e5f5fb802d053088d325baeaba2d40
+- [ ] a read-only MCP menu offers only read tools and refuses a write by name, under a contract-named, mutation-checked test
+- [ ] the connector completes registration, authorize with PKCE, a GitHub callback and a token exchange against a fake GitHub in a test, and a bearer token reaches the read-only menu as that login
+- [ ] a login outside the policy is refused at the callback, under a test
+- [ ] mcp.tafereel.dev serves the connector, and a claude.ai custom connector signs in and reads a pulse
