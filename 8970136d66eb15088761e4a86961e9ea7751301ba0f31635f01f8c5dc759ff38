@@ -1,2 +1,0 @@
-aa85ede3a97d435516f55d1a35699f88
-- [x] tafereel with no arguments names every verb main dispatches; a test compares the line with the dispatch's verbs and is red when one is missing · commit:5f2f5b7b51ac219b9e8d91b658820173432c16dc

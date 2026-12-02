@@ -1,0 +1,2 @@
+4a1c9b03cf2c10eb2a1cc967738dc364
+Done in 5f2f5b7: usage built from the verbs list in main.go; usage_test.go holds it to the dispatch via go/ast. Verifier: run the test, drop a verb from the list, see it red.
