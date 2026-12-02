@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tagged-release","fence":1,"status":"Backlog"}
+{"v":1,"kind":"file","task":"stale-ready-ref-after-done","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e1d1aca6a145e94c5f2faddc162a154ffb1ccdd09104f85c1087c9e497716b5c","sections.spec":"7149742175e15e363ce2f8603ee10f9121ff5157b4cc3224c1bbf08e6af59da1"}}
