@@ -1,0 +1,9 @@
+e3c7a7c4cbe3942b9864693afed18959
+93368d965158262ef6cb7ff66284620f
+Let a mention name a teammate who has a GitHub or Linear account but no place in the workspace policy, without anyone signing a policy change.
+
+- `tafereel directory sync`, run by the bridge, reads the GitHub org's members (read:org) and the Linear workspace's users. It writes one signed version to refs/tafereel/directory, folded like objectives: the newest valid version wins. Only agents holding a single writer role (the bridge) may write it.
+- Entries are keyed by GitHub login, lowercased, and carry a name and the Linear user id when matched (by email hash, then by exact name). Linear-only users are keyed `linear-<displayName>`. Emails are stored only as AliasOf hashes.
+- The gate resolves a mention against people, members, agents and then the directory, with no network call. An unknown name is refused with the three closest entries and the directory's age and writer.
+- `linear push` turns a mention of an entry with a Linear id into Linear's mention markup. Before building that part, write one API comment in the IWS sandbox and confirm it renders as a mention and notifies the user. If it does not, push keeps plain @login, and the planner hears before that part is built.
+- Being named grants nothing: the policy is unchanged.
