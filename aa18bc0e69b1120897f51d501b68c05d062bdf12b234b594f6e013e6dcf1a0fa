@@ -1,4 +1,0 @@
-e45ecaf1c6d4515db368e4b6b9ea92c8
-- [x] tafereel hook with only TAFEREEL_SECRET set reads the workspace the secret names; a test is red when the hook skips applySecret · commit:c720595d7574c0c8f7903f97f94378a28b0dd377
-- [x] tafereel hook with only TAFEREEL_CLONE set reads that clone; a test is red when it falls back to the working directory · commit:c720595d7574c0c8f7903f97f94378a28b0dd377
-- [x] TAFEREEL_CLONE and TAFEREEL_REPO both set is refused with both names, on every verb · commit:c720595d7574c0c8f7903f97f94378a28b0dd377
