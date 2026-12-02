@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"rewrite-guard-narrow-reset","fence":1,"ref":"commit:fac8eac","texts":{"text":"981a3494ef18df8f7684279b70e16c6e1535dd44438c79474ac1f4a4b28f3e4e"}}
+{"v":1,"kind":"patch","task":"rewrite-guard-narrow-reset","section":"done-when","base":"ef9856bed6eae9b8f10a84e9a9c1b6c80ff04c33","fence":1,"texts":{"text":"656aefeb8781ba5f44285691bc2541b70ad63a09f9bfc48209cb5e1c8aa65255"}}
