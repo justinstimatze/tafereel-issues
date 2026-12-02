@@ -1,0 +1,3 @@
+5861ba61aafad2bbd6fc33463f499e95
+- [ ] a contract-named, mutation-checked test shows a date Linear moved is taken, a date a person edited in tafereel is kept, and an unchanged import writes nothing
+- [ ] DESIGN.md says how the import follows Linear's dates
