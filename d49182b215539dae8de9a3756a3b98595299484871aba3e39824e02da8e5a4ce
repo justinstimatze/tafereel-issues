@@ -1,0 +1,2 @@
+6c5c9d6a8054a2601810bfdf64eacc82
+export where filter over every scalar field (case folded, none for unset), on the CLI and MCP. TestExportFiltersByFieldValuesAsALinearViewDoes, TestMCPExportFiltersByFieldValues, TestExportWhereNarrowsByFieldOnTheCLI; 8 mutants killed (none ignored, case folding, unknown field accepted, empty value accepted, where ignored, MCP drops where, MCP skips the check, CLI drops where). go test -p 1 on view, mcpserver and cmd/tafereel green; built.

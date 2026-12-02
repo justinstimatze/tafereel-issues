@@ -1,3 +1,0 @@
-d4e7cad737028c180732a69f8e617c04
-- [x] a contract-named, mutation-checked test shows export narrowed by priority and cycle, alone and together and with a label, and the CLI and MCP pass where through and refuse a field that is not one · commit:9aa1d3d
-- [x] docs/building-views.md shows a saved view as a named export command · commit:9aa1d3d
