@@ -1,0 +1,3 @@
+ddc77bd73e9a137dac71e7599ca431a3
+- [x] a contract-named, mutation-checked test shows a date Linear moved is taken, a date a person edited in tafereel is kept, and an unchanged import writes nothing · commit:acd4651
+- [x] DESIGN.md says how the import follows Linear's dates · commit:acd4651
