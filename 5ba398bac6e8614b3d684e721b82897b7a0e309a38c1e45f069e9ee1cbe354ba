@@ -1,0 +1,2 @@
+c6cd3c996caec62081521fbaad8158d2
+A first outside user installs a tagged release, not a commit. tafereel has no tag, no version command and no binaries: tafereel version is an unknown command, and go install records only a pseudo-version. Cut v0.1.0 when the repo opens: the version string comes from the git tag alone (ldflags, then the module version go install records, then the commit), a make dist target cross-builds static binaries for linux and darwin on amd64 and arm64, and CHANGELOG.md says what the first release holds.

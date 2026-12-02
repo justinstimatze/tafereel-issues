@@ -1,5 +1,0 @@
-b14a636748ed70656dccd3776cd1feb2
-- [ ] every setup command in README.md and docs/ was run against tafereel sample, each failure fixed, recorded in evidence
-- [ ] a joining-as-a-second-fleet section exists, from being added as a person to a first claim with scopes
-- [ ] docs/coming-from-linear.md maps Linear's issues, projects, cycles, statuses, assignees, labels, comments and views onto tafereel, and says what tafereel deliberately does not have
-- [ ] the README links both
