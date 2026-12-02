@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"mention-directory","section":"spec","base":"4d3c9ec0d7da64385766784d776a0460c7670101","texts":{"text":"926eea946dcece839750d553b44f5be8807a2a671b4aab08e5896619574de3b4"}}
+{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"9dd7995ab84897fe365190bad4e428dde003bcaf","fence":1,"texts":{"text":"b058c28d47d1baf520662968ed00d11e11c36bf444c3ec8e60993b9f52df659e"}}
