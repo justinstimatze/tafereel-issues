@@ -1,0 +1,7 @@
+7d32c9d880a4c0327735232b5b37fb21
+An agent that has held a task may still rewrite its done-when and spec, since a wrongly framed task is best fixed by whoever found it, but a narrowing must not reach Done as a footnote. Of 53 holder rewrites read across both workspaces, 8 removed or loosened a check, and today's flag only says "rewritten, see the log".
+
+- The fold keeps the done-when claims as they stood before a holder's first rewrite, and the spec before a holder's first edit; a rewrite by an agent that never held the task resets both.
+- The brief lists each agreed claim line the current list no longer has, word for word, and the spec as it stood before the holder's edit. Additions and a first fill of an empty list are not flagged.
+- Verify refuses while such lines exist unless the verifier passes accept_rewrite, having judged them against that spec; the Done marker names the rewrite it accepted. The check sits where verify's other refusals are, so the CLI and MCP refuse alike.
+- Done verdicts already recorded are not re-judged.
