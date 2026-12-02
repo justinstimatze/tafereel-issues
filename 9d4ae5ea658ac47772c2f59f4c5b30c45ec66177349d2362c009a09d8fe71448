@@ -1,2 +1,0 @@
-5173312ec2fe64ba1916d242e814e53a
-Built and pushed as fac8eac; done-when ticked with wording unchanged. A non-holder's done-when edit now clears the rewrite guard only when it keeps every agreed line (keepsAll in kernel/done.go, used in the fold's !held branch). Verifier: check the new test and that the two earlier reset tests still mean what their names say.
