@@ -1,0 +1,4 @@
+12f3331227dcd4caa5794d0ed9f5c4f6
+- [x] a contract-named, mutation-checked test shows a non-holder's edit that adds a line keeps the dropped lines listed and verify still needing accept_rewrite · commit:fac8eac
+- [x] a contract-named test shows a non-holder's edit restoring every agreed line clears the guard · commit:fac8eac
+- [x] DESIGN.md says what resets the guard · commit:fac8eac
