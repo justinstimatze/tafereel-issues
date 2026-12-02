@@ -1,0 +1,2 @@
+03d494a8462e9794a7142d83acb9edb6
+Built and pushed as 7b8e2da; done-when ticked with wording unchanged. Beyond the spec: the import also fills an existing objective's dates while it lacks them (so objectives imported before this get dates), and an issue's milestone into the task's milestone field. Old readers keep reading dated objectives through unknown-field tolerance but refuse to edit them until upgraded. Verifier: check the four tests, that a date an objective holds is never overwritten, and the export schema test.
