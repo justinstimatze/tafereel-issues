@@ -1,2 +1,0 @@
-0bac5ea1bf435dc135bbb6ea490f87bd
-go test ./cmd/tafereel green (74.8s); TestVersionPrintsTheTagBakedInAtBuild red with the baked value ignored, restored green; make dist wrote 4 static tarballs (4.0-4.6 MB) and checksums.txt; the linux/amd64 binary extracted and printed its version
