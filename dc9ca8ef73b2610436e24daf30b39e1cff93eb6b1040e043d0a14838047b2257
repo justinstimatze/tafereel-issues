@@ -1,0 +1,2 @@
+63d758329b26da621d2df118ffd8f5b8
+Sync deletes a ready, claim or done marker the remote lacks when it is in the history of the remote's head for its task. TestSyncDropsADeletedMarkerAfterASyncThatFailedLocally holds a ref lock so the first sync's local update fails after its fetch pruned the mirror; the mutant without published() leaves only [refs/tafereel/ready/t1]. Full suite green.
