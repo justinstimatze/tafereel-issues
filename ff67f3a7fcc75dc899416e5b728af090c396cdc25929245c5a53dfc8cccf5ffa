@@ -1,0 +1,2 @@
+bec3b6fc449247d451598c963dbca905
+Review fix: DESIGN.md's import paragraph no longer says priority and cycle are "not modelled"; they are kept in source and also filled as fields.

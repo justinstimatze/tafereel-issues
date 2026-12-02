@@ -1,2 +1,0 @@
-baf388a63a874a2bf9a8e1c7efeb0465
-Fixed in f4ece33: the import paragraph now says parent, delegate, priority and cycle are kept in `source` beside the fields filled from them, matching internal/linear/plan.go and fill.go.
