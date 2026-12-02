@@ -1,2 +1,0 @@
-2f4b96f7847e95009583fb1fda95aa37
-Tree scan (git grep over 272 tracked files): pilot org and agent names gone from CLAUDE.md, DESIGN.md, PLAN.md and members_test.go; planet -> agent outside docs/; go test ./internal/kernel green. Left in tree: docs/linear-strict-parity.md says planet (6 lines), waiting on the setup-docs agent's push. History: 10 commits name the pilot org, 17 carry Claude-Session trailers; origin has branches claude/linear-agentic-redesign-3bnf1b and m4-reads.

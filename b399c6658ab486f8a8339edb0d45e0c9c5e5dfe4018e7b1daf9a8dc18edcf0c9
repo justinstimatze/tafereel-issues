@@ -1,0 +1,2 @@
+37ba632e81288ec5d287696674a34611
+Side agent ran every setup command in README.md and docs/ against tafereel sample (690-line log in the session scratchpad). Fixed: no workspace-creation steps, -agent-key format, mcp without -roots failing, enroll undocumented, plugin env vars, hook clone steps, stale status paragraph, building-views listing 4 of 17 personal tools. Added docs/joining-a-workspace.md and docs/coming-from-linear.md, linked from the README. Not run live: Desktop opening the .mcpb, the connector's real GitHub sign-in, linear import against the API (used -backup).
