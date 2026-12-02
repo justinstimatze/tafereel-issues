@@ -1,0 +1,2 @@
+b872135c87c4b541f5cd67d51acbbb25
+TestAPersonAddedWithInviteReachesPulseThroughTheConnectorWithoutGitOrKeygen (connector/join_test.go): builds the CLI, makes the sample workspace, opens it as the connector does (OpenManaged + loadRoots), shows an uninvited login refused, runs `tafereel invite -member newbie` as the sample person, runs one connector sync, then the login signs in and pulse and backlog answer without error. go test ./... in connector green (12 s). Mutants, each red then restored: sync not reloading the policy (403 after sync); memberOf ignoring Members (403).
