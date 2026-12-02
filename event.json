@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"export-view-filters","fence":1,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"export-view-filters","section":"spec","base":"aca40eec94cb36ba055202493ed3029556a39fe6","fence":1,"texts":{"text":"5f281ebf2148410ff08643b291ef250e00f4cf85f7063b41e2eac8b17e18bfbe"}}
