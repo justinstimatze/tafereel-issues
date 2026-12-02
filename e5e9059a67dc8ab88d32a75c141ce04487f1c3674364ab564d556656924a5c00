@@ -1,2 +1,0 @@
-1efe2d9ee4951c0d836daaf4f12107c3
-- [ ] tafereel with no arguments names every verb main dispatches; a test compares the line with the dispatch's verbs and is red when one is missing

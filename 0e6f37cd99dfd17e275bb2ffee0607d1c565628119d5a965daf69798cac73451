@@ -1,0 +1,2 @@
+9308dec356d356b54ac93c51d715e576
+TestTheHookReadsTheWorkspaceASecretOrCloneNames green: a built binary in a non-git dir with only TAFEREEL_SECRET, then only TAFEREEL_CLONE, runs hook and hears the enrolled agent's filing; hook and pulse with REPO and CLONE both set exit nonzero naming both; pulse -repo settles it. Mutants killed: the hook ignoring the clone, the refusal removed. go test ./cmd/tafereel green (113.5s).
