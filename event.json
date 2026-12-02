@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"hook-honours-clone-and-secret","fence":1,"ref":"commit:c720595d7574c0c8f7903f97f94378a28b0dd377","texts":{"text":"0e6f37cd99dfd17e275bb2ffee0607d1c565628119d5a965daf69798cac73451"}}
+{"v":1,"kind":"patch","task":"hook-honours-clone-and-secret","section":"done-when","base":"5ef999deb57fdbe3bbf3d037be4dc2b0bb6de0fd","fence":1,"texts":{"text":"aa18bc0e69b1120897f51d501b68c05d062bdf12b234b594f6e013e6dcf1a0fa"}}
