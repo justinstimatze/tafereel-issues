@@ -1,0 +1,2 @@
+ee50608a4c83d50e4ec732acda7a10cc
+Found live in the second-fleet rehearsal: tangles fire only when two fleets type the same scope string, and next, the claim step of the standard loop, declares no scope. So between real fleets they almost never fire. Normalize scopes when compared (case, surrounding space, a trailing slash), let next take scopes like claim, and name a live tangle in the claim's own reply.
