@@ -1,2 +1,0 @@
-900d62d993cb45a53309e9980ddbb0a4
-version command, make dist and CHANGELOG landed in 01abe005da0c. Left: tag v0.1.0 and attach make dist's tarballs to a GitHub release, only after the public-release sweep opens the repo (use the release skill; date CHANGELOG in the tag commit).

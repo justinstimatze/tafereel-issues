@@ -1,0 +1,4 @@
+60c33ad26e40e7a081be67f0ac7915ed
+- [ ] A test: a task readied on clone A and marked Done from clone B leaves no ready ref on A after A syncs, red when sync keeps it
+- [ ] The brief of such a task says Done, not Backlog
+- [ ] The dogfood clone's stray ready ref for objective-unknown-fields is gone and the warning no longer prints
