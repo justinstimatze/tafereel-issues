@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"export-view-filters","fence":1,"texts":{"text":"01e0d855df8032a7f7873083872a4ba14921c1f2adb8416ab8127ed0a2a9ed08"}}
+{"v":1,"kind":"file","task":"done-when-rewrite-guard","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"273fdc852a3758772d2b0724d9833b45ed6bacbf2a55ca4d855343d0737c6154","sections.spec":"85b21e13dd0c9aba6d98f2440bcee306ec4b3098f98ea529ac141ef51b697886"}}
