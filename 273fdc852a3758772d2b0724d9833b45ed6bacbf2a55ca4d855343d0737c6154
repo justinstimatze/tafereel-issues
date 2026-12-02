@@ -1,5 +1,0 @@
-0486385f2d00ba958dc9f4f776c42a4c
-- [ ] a contract-named, mutation-checked test shows verify refused while a holder removed or changed a claim, naming the lines, and accepted with accept_rewrite on the CLI and through MCP
-- [ ] a contract-named test shows added claims and a first fill of an empty done-when need no acceptance
-- [ ] a contract-named test shows the brief lists the removed lines and the spec before the holder's edit
-- [ ] DESIGN.md describes the guard in place of the flag
