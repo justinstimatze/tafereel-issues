@@ -1,0 +1,6 @@
+847a2e671d543f128112dda0cfc4c6bf
+- [x] a person in two workspaces under different ids reads both: the pulse with no workspace shows each workspace's item for them, and a named workspace routes there, under a contract-named, mutation-checked test · commit:9907c40169ce43da4fdb142dd7b353b44fe120b3
+- [x] a person not in a workspace gets nothing from it, named or through the pulse, and loses it at once when removed, under a test whose per-call check removed goes red · commit:9907c40169ce43da4fdb142dd7b353b44fe120b3
+- [x] a login whose GitHub numeric id differs from the first one seen is refused at the callback, under a test · commit:9907c40169ce43da4fdb142dd7b353b44fe120b3
+- [x] every person's server over one workspace shares one reader, so it is folded once, under a mutation-checked test · commit:9907c40169ce43da4fdb142dd7b353b44fe120b3
+- [x] the live connector serves tafereel-issues and a second workspace, and a claude.ai chat reads both · fact:2026-12-01 a claude.ai chat's pulse with no workspace showed each workspace's moves and items, after the box logged workspaces=2
