@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"usage-line-names-every-verb","objective":"open-it","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e5e9059a67dc8ab88d32a75c141ce04487f1c3674364ab564d556656924a5c00","sections.spec":"946d134c37d126220bcd515029e0198a9b6da04c9225fbbf7c8a93397a536287"}}
+{"v":1,"kind":"status","task":"hook-honours-clone-and-secret","fence":1,"status":"In Progress"}
