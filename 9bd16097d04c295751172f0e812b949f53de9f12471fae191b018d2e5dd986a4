@@ -1,0 +1,2 @@
+d9f752b8d28a204025ba519431a66e58
+Review follow-up: text after an unclosed backtick is now scanned, and an @ after '.' or '-' is escaped. Both cases added to TestAPushMentionsOnlyDeclaredDirectoryEntriesInLinear; 2 mutants killed; internal/linear green; built.
