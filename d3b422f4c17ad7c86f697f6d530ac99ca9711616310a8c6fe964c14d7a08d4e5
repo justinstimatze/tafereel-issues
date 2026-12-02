@@ -1,0 +1,3 @@
+f2e0e604e678cf44254e0d1a115bb282
+- [ ] a contract-named, mutation-checked test shows export narrowed by label, priority and cycle, alone and together, on the CLI and through MCP
+- [ ] docs/building-views.md shows a saved view as a named export command

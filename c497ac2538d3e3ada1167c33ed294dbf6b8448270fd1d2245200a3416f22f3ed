@@ -1,2 +1,0 @@
-498fe50d38c333542e05347cada203a4
-Roadmaps, as decided in linear-habits-revisit: an objective may carry a target date, and dated milestones inside it, each a name and a date that tasks under the objective can name (the existing `milestone` field). Export carries the dates so a person's view (Claude Code panel, claude.ai connector) can draw a timeline; tafereel draws none. Linear import maps a project's target date and its milestones' dates when present. Unknown-field tolerance on objectives already lets old readers keep reading.
