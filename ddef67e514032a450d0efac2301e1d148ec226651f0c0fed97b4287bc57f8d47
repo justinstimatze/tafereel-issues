@@ -1,5 +1,0 @@
-b0af183aee13f4f7319f4bb7c749d085
-- [ ] tafereel version prints the tag baked in at build; a test builds with a fake tag and reads it back, red when the baked value is ignored
-- [ ] make dist writes static binaries for linux and darwin, amd64 and arm64, with checksums
-- [ ] CHANGELOG.md names what v0.1.0 holds
-- [ ] v0.1.0 is tagged and its binaries attached to a GitHub release once the repo is public
