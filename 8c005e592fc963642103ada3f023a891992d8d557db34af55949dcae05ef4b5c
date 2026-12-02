@@ -1,5 +1,0 @@
-27d16b02f7398a4111045957165c5bd3
-- [x] a contract-named, mutation-checked test shows verify refused while a holder removed or changed a claim, naming the lines, and accepted with accept_rewrite on the CLI and through MCP · commit:daf6dee
-- [x] a contract-named test shows added claims and a first fill of an empty done-when need no acceptance · commit:daf6dee
-- [x] a contract-named test shows the brief lists the removed lines and the spec before the holder's edit · commit:daf6dee
-- [x] DESIGN.md describes the guard in place of the flag · commit:daf6dee
