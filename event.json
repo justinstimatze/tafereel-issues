@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"rewrite-guard-narrow-reset","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"rewrite-guard-narrow-reset","fence":1,"ref":"commit:fac8eac","texts":{"text":"981a3494ef18df8f7684279b70e16c6e1535dd44438c79474ac1f4a4b28f3e4e"}}
