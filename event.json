@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stale-ready-ref-after-done","section":"done-when","base":"94add4813db8f715f8a9418b39afd9dd4026f59e","texts":{"text":"da42f6c011c37a5325b80662242123d11ffe73b148a5eea78339443dc62a1207"}}
+{"v":1,"kind":"evidence","task":"public-release-sweep","fence":1,"ref":"commit:73e24c1","texts":{"text":"fdbfc4d6dc11b5fe572e2c029bdfdeec14d74b7a3f75a3b6668ce8e1323934ec"}}
