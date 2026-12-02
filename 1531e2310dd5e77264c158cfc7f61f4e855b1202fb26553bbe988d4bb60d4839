@@ -1,2 +1,0 @@
-12374bae50bac6d4f23ede0c28318fe1
-Built and pushed as daf6dee; all four done-when lines ticked with their wording unchanged. Beyond the spec, at a side agent's prompt: the fold re-checks the acceptance on read for verdicts from RewriteGuardSince (2026-12-01 17:46 PST), so a verifier on an old build cannot skip it; earlier Dones stand. Verifier: check the six named tests, that a never-holder edit resets what was agreed, and that the pre-cutoff verdicts in both workspaces still count after a rebuild.

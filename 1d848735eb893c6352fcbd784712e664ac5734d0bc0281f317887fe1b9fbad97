@@ -1,0 +1,4 @@
+f0a7fe6c8c8979863812ddeddf33dba4
+- [ ] a contract-named, mutation-checked test shows a non-holder's edit that adds a line keeps the dropped lines listed and verify still needing accept_rewrite
+- [ ] a contract-named test shows a non-holder's edit restoring every agreed line clears the guard
+- [ ] DESIGN.md says what resets the guard

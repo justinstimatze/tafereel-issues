@@ -1,0 +1,2 @@
+8a0c30725d2933737780aa1fef14a34a
+The done-when rewrite guard resets whenever an agent that never held the task edits the done-when's claims. A planner adding an unrelated line therefore clears the lines a holder removed without anyone judging them. Narrow the reset: a non-holder's claims edit clears the guard only when its claims include every line that was agreed before the holder's first rewrite; otherwise the agreed lines and the rewrite stay, the dropped lines stay listed, and verify still needs accept_rewrite. A non-holder that puts every line back clears it, as before.
