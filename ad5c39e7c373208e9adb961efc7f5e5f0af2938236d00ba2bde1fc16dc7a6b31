@@ -1,0 +1,2 @@
+5b9704a44edf1b700ff64ffa6aaceef6
+linear push posts a declared mention of a directory entry as its Linear name and puts a word joiner after the @ of every other @word (outside code and emails); with no directory synced, text goes as written. IWS check of escape forms: plain, backslash and &#64; are read as mentions; a word joiner and a code span are not. go test -p 1 ./...: green apart from TestEvidenceCitingACommitOnlyTheRemoteHasFetchesItAndPasses, which took 28 s under load and passed 3 of 3 alone in 2.9 s. 8 mutants killed.
