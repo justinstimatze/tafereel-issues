@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"join-without-git","fence":1,"ref":"commit:02a2b4492ed453e7db8aa777d688dab546ce4bd5","texts":{"text":"60dbb4b0e6233f5af6d8c8e57ccb2210055cd9a9c8e270179509eca9e112565a"}}
+{"v":1,"kind":"patch","task":"join-without-git","section":"done-when","base":"feed7c4bb6f8fc6018e21dfc6e2fa52e9e36302a","fence":1,"texts":{"text":"532802a21dfb6c9bfdc43484e3bf03525067194494ea287d59905b0198eb6ece"}}
