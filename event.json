@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"linear-habits-revisit","fence":1,"ref":"commit:224c19e","texts":{"text":"dae4655c6bc32bb2f5438e82b32ab2a9c88cc08caf2e5b7ffcd84becda8811a6"}}
+{"v":1,"kind":"patch","task":"linear-habits-revisit","section":"done-when","base":"6f757c7ba653416ee4f2c8262083d3b2bbcf959f","fence":1,"texts":{"text":"d9e073de7ccb1a274705bc354615ac7d32e44c95f1c07ff6e5091b34cbf3033f"}}
