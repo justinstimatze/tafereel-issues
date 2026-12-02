@@ -1,2 +1,0 @@
-6a86bb7a0ee94358f66630d096e3092b
-Brief names the status through kernel.StatusName with the workspace workflow. TestADoneTasksBriefShowsTheDoneStatusNotTheOneItsReleaseLeft; mutants (raw t.Status; ignore the given workflow) both red. Live: brief of objective-unknown-fields header ends 'status Done'; after sync the dogfood clone has no ready ref for it and the stray-ref warning no longer prints.
