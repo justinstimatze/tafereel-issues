@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"join-without-git","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"join-without-git","fence":1,"ref":"commit:02a2b4492ed453e7db8aa777d688dab546ce4bd5","texts":{"text":"60dbb4b0e6233f5af6d8c8e57ccb2210055cd9a9c8e270179509eca9e112565a"}}
