@@ -1,0 +1,2 @@
+3522f3e6bb42870c183c8af39149be87
+Built as one `where` filter instead of -priority/-cycle flags (spec patched to say so); labels already existed. Commit 9aa1d3d: view.Filter.Where with CheckWhere/ParseWhere, CLI -where, MCP where, docs/building-views.md "A saved view" recipe. Verifier: check the done-when against the three named tests and that MCP refuses an unknown field before reading.
