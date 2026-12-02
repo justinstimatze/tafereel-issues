@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"usage-line-names-every-verb","fence":1,"status":"Backlog"}
+{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"204ec3831acdeaf17b416fcaf51862b37bf11aac","fence":1,"texts":{"text":"b255ae04ffcd8c9cf885ebebfc2f0235317ce82fa6dcbcb9d085b46f04756f48"}}
