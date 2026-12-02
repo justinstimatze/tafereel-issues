@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tagged-release","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"tagged-release","fence":1,"ref":"commit:01abe005da0c7e36b4dd633604d559277375f993","texts":{"text":"acf6a6196fa28460a870df3a88fbec088263bac33198d48bb24d2f1ae51e5cd8"}}
