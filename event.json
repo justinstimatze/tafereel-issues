@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"stale-ready-ref-after-done","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"stale-ready-ref-after-done","fence":1,"ref":"commit:f98e1bc","texts":{"text":"dc9ca8ef73b2610436e24daf30b39e1cff93eb6b1040e043d0a14838047b2257"}}
