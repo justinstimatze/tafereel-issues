@@ -1,0 +1,2 @@
+533f7d2e30a90e7b22e13d5c88fb702f
+A non-holder's claims edit resets the guard only when keepsAll(new claims, AgreedClaims). TestANonHoldersEditKeepsTheHoldersNarrowingUntilEveryAgreedLineIsBack: a planner adding a line keeps the dropped line listed and a verdict without acceptance discounted; restoring every agreed line clears it. Mutants killed: always reset, never reset. The two earlier reset tests now restore the agreed lines. go test -p 1 ./... green; built.
