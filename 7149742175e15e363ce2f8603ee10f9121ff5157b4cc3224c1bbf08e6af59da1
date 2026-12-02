@@ -1,2 +1,0 @@
-f3e6c593b4ab4df638124f85fd179cf8
-A clone kept refs/tafereel/ready/<task> after the remote's done marker replaced it: the remote has only done and head for the task, the clone has done, head and a ready ref written 2026-12-01 22:52Z. Every CLI read on that clone then warns that 1 ref exists only in this clone, written before it had a remote, and the brief shows the Done task as Backlog. Find why sync keeps a ref the remote deleted (or why the warning calls it pre-remote), and make a clone's lease refs match the remote after a sync.
