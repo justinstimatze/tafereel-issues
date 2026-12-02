@@ -1,2 +1,0 @@
-f3fa9f381d166ea83c39938dfaad2635
-Built and pushed as acd4651; done-when ticked with wording unchanged. Objectives the import created before this commit carry no trailer, so their dates are filled once (with the trailer) and follow Linear from then on. Verifier: check the sync test, that a version signed by a person without the trailer is never taken as the import's, and the two extra guard tests.
