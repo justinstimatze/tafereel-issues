@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"setup-docs-for-agents","fence":1,"status":"Backlog"}
+{"v":1,"kind":"file","task":"hook-honours-clone-and-secret","objective":"open-it","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"c6fdc5ff350be39a38984945ac69ff43a00331791864765028df4aec1d87eb7b","sections.spec":"65cbe8cf600524e13b678edf386bfd56a9044ac6902da7242577782d3cec02a7"}}
