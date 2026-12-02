@@ -1,2 +1,0 @@
-397c8be7061ab7383fe421efcee33d8b
-TestTheUsageLineNamesEveryVerbMainDispatches green (parses main.go's switches on cmd and cmd == comparisons, then runs the binary with no args); removing stats from the list turns it red. go test ./cmd/tafereel green (55.6s).
