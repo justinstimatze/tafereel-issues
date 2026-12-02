@@ -1,2 +1,0 @@
-ece989a5683e36a5ea874f454c648918
-Fixed in c720595: hook opens the managed clone for TAFEREEL_CLONE (the secret sets it), never fetching in line; REPO and CLONE both set is refused by hook and all verbs via workspaceConflict in secret.go. README hook section now shows TAFEREEL_CLONE. Mutants: hook ignoring clone, refusal removed, applySecret skipped (red at the file step), each red. Verifier: run TestTheHookReadsTheWorkspaceASecretOrCloneNames and read cmd/tafereel/hook.go.
