@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"tagged-release","objective":"open-it","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"ddef67e514032a450d0efac2301e1d148ec226651f0c0fed97b4287bc57f8d47","sections.spec":"5ba398bac6e8614b3d684e721b82897b7a0e309a38c1e45f069e9ee1cbe354ba"}}
+{"v":1,"kind":"status","task":"tagged-release","fence":1,"status":"In Progress"}
