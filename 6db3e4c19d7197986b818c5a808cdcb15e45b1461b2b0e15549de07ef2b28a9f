@@ -1,0 +1,2 @@
+5f49eb9d7dd5ae1ea80424c90a0b3af6
+Fixed the verifier's finding in 7a01350: the trailer names the fields the import set, and what it last set is read per field. Verifier: rerun the earlier probe sequence (now TestALinearMoveOfOneDateNeverMarksAPersonsEditToTheOtherAsLinears) and check that a trailer without field names, as acd4651 wrote, is ignored (the pilot has none).
