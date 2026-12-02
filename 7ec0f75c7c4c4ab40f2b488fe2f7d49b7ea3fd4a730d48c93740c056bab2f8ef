@@ -1,0 +1,2 @@
+67376678b590c6799feb446764c7ef76
+A-324 answered yes: desk@justin erased the text of 14 events (13 scan hits across objective-external-refs, connector-multi-workspace, mention-directory, flaky-repro-laptop and public-release-sweep, plus the first spec version of lease-heartbeat); current versions had been superseded with clean text first. Workspace scan re-run after: 7652 objects, 0 hits, exit 0. It runs again right before the flip.
