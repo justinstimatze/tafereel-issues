@@ -1,0 +1,6 @@
+74175f8d3ee224568c52dbf4817ed555
+- [x] the IWS check of Linear's mention markup is recorded as evidence before push maps mentions · commit:3458ee2
+- [x] a contract-named test shows a mention of a directory entry is accepted with no policy change, and goes red without the directory lookup · commit:1bb40a3
+- [x] a contract-named test shows an unknown mention is refused with the nearest directory entries and the directory's age · commit:1bb40a3
+- [x] a contract-named test shows a directory version from an agent without the writer role does not count · commit:1bb40a3
+- [x] DESIGN.md describes the directory · commit:1bb40a3
