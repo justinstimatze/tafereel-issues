@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"setup-docs-for-agents","fence":1,"ref":"commit:2ffb62603892a53ac3ede1fab2f743e9c38aa1bc","texts":{"text":"b399c6658ab486f8a8339edb0d45e0c9c5e5dfe4018e7b1daf9a8dc18edcf0c9"}}
+{"v":1,"kind":"patch","task":"setup-docs-for-agents","section":"done-when","base":"62bf8aa210e97723e61916e087d9fef82d4ccf1c","fence":1,"texts":{"text":"c3e5d45c8c28154e8ed31e6179b014a35c3151e52e455c77145ca8fea2fbb5fa"}}
