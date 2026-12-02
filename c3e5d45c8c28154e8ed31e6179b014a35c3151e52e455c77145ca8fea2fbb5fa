@@ -1,5 +1,0 @@
-1ea42826cbf34907664922ee4e25ebd1
-- [x] every setup command in README.md and docs/ was run against tafereel sample, each failure fixed, recorded in evidence · commit:2ffb62603892a53ac3ede1fab2f743e9c38aa1bc
-- [x] a joining-as-a-second-fleet section exists, from being added as a person to a first claim with scopes · commit:2ffb62603892a53ac3ede1fab2f743e9c38aa1bc
-- [x] docs/coming-from-linear.md maps Linear's issues, projects, cycles, statuses, assignees, labels, comments and views onto tafereel, and says what tafereel deliberately does not have · commit:2ffb62603892a53ac3ede1fab2f743e9c38aa1bc
-- [x] the README links both · commit:2ffb62603892a53ac3ede1fab2f743e9c38aa1bc
