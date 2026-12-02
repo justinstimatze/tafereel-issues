@@ -1,0 +1,2 @@
+12d7cfca0488338863798e7e4eacc18c
+Verified at 7a01350. Kernel, linear and cmd tests pass. The earlier failure (a person's edit to one date carried in an import version and then taken as Linear's) is covered by TestALinearMoveOfOneDateNeverMarksAPersonsEditToTheOtherAsLinears. Mutants killed: trailer naming every field (that test), oldest version winning in ObjectiveFrom (the follow-and-keep test). A trailer without field names is ignored because no fields parse from it. DESIGN.md matches.
