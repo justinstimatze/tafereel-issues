@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"join-without-git","fence":1,"texts":{"text":"b0aa90a8faa55554d7affd58d0db2dc945b8d927d7f68e9e9351691ba67b4ac9"}}
+{"v":1,"kind":"file","task":"connector-writes","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"5505fc61536039ceb33b8ffc43bfb78e58a9a314e1bb027b0decb8cc2e0e755f","sections.spec":"562e529afde67a4a3fa0e0bd6cfc8c450287c4783ca3197df69979a20e62a7c5"}}
