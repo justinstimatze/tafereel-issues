@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"done-when-rewrite-guard","fence":1,"ref":"commit:daf6dee","texts":{"text":"44cdd3195b1b7b441a23fa4fef362784e7d2bdd3715a2dda7e172eb8b3129815"}}
+{"v":1,"kind":"patch","task":"done-when-rewrite-guard","section":"done-when","base":"e4314e870024f9960a9ace99bf2ee4d9d9156173","fence":1,"texts":{"text":"8c005e592fc963642103ada3f023a891992d8d557db34af55949dcae05ef4b5c"}}
