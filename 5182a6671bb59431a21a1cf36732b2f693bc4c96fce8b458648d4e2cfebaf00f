@@ -1,2 +1,0 @@
-1306fc7d6bcf4ec01413fc26246ec76d
-Views, as decided in linear-habits-revisit: a saved view is a named export command kept in the person's own panel or mod, so export needs the filters a Linear view uses most. Add -label, -priority and -cycle to export on the CLI and the MCP export tool, combinable with the existing status, since, assignee and objective filters. Shared, signed views wait until a second person asks to reuse someone else's.
