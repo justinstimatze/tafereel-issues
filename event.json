@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"stale-ready-ref-after-done","fence":1,"ref":"commit:c2d4807","texts":{"text":"683f1f019ae5d09d96981c667a9be4a77cb7a741c609233121ec6bfc290ac4dc"}}
+{"v":1,"kind":"handoff","task":"stale-ready-ref-after-done","fence":1,"texts":{"text":"a5670c6b6cb818aab24dad40af4138748a8c47bad2bc03cd7d494e43abdf670e"}}
