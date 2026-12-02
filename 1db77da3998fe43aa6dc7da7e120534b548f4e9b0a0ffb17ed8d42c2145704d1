@@ -1,0 +1,4 @@
+44440934da4797dcb8be354a43959843
+- [x] a contract-named, mutation-checked test shows an objective version with a target date and milestones folds, and export carries both · commit:7b8e2da
+- [x] the Linear import fills an objective's target date and milestone dates from a recorded fixture · commit:7b8e2da
+- [x] DESIGN.md describes objective dates and milestones · commit:7b8e2da
