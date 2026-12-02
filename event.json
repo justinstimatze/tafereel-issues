@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"mention-directory","section":"done-when","base":"4d3c9ec0d7da64385766784d776a0460c7670101","fence":1,"texts":{"text":"4b9a85f8636b28216a958bb4fdd28883aefd4e2c208f90bb4256de0bde5d77d8"}}
+{"v":1,"kind":"evidence","task":"mention-directory","fence":1,"ref":"commit:13b0fd9","texts":{"text":"c7d78d88f1a3948173c3ebb3e321e32327dc7a66bde848171b7e2317f56ab02e"}}
