@@ -1,4 +1,0 @@
-658637cef6aff22887f32afc18ca018d
-- [ ] tafereel hook with only TAFEREEL_SECRET set reads the workspace the secret names; a test is red when the hook skips applySecret
-- [ ] tafereel hook with only TAFEREEL_CLONE set reads that clone; a test is red when it falls back to the working directory
-- [ ] TAFEREEL_CLONE and TAFEREEL_REPO both set is refused with both names, on every verb

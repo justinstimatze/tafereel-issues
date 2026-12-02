@@ -1,2 +1,0 @@
-37ad6224f0f7bc3994268186b9fc773d
-Found by the setup-docs audit: tafereel hook ignores TAFEREEL_CLONE and TAFEREEL_SECRET, though DESIGN.md says it honours the secret, so a newcomer set up with enroll or a clone gets 'not a git repository' from the hook. Separately, with TAFEREEL_CLONE and TAFEREEL_REPO both set the clone silently wins. The hook reads its workspace the way every other verb does, and two conflicting workspace settings are refused with both named.

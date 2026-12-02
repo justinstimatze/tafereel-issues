@@ -1,0 +1,2 @@
+2cb95b1b12f767dfd7b9338ab32b4f0f
+tafereel with no arguments prints a usage line that omits status, fields, ask, answer, redact, sync, stats and others, so a newcomer's agent cannot discover them. Derive the line from the one list of verbs the dispatch uses, so it cannot drift again.
