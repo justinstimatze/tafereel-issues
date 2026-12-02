@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"rewrite-guard-narrow-reset","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"1d848735eb893c6352fcbd784712e664ac5734d0bc0281f317887fe1b9fbad97","sections.spec":"95068b09ab696bac815922a67bb817f180d49b40c2d9ccf63a6cc52d4b506f9d"}}
+{"v":1,"kind":"status","task":"rewrite-guard-narrow-reset","fence":1,"status":"In Progress"}
