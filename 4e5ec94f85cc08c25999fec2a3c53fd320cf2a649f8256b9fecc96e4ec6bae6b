@@ -1,0 +1,2 @@
+e128a2523e71204df11da4157019de00
+Looser second matching pass in directory sync (login without trailing digits, or first name, linked only when unique both ways), and a Linear name that is an email replaced by the display name. TestAMemberTheExactKeysMissIsLinkedOnlyByAKeyNoOneElseShares; 6 mutants killed; cmd/tafereel green. Live re-sync on the pilot workspace: members linked to Linear went from 5 of 13 to 8 of 13; no email left in the clear.
