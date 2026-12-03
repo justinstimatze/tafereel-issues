@@ -1,2 +1,0 @@
-e86eb1ff22839fa0209a0a28fbfb2747
-Evidence and ticks recorded against 369600f on main. Next: a fresh verifier. Do not retire any agent (grant -retire) until every reader runs this build: older builds read the policy strictly and refuse its new retired_upto field.
