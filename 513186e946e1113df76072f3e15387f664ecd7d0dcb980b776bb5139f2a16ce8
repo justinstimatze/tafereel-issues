@@ -1,2 +1,0 @@
-2b166158c4e9b4862b514ac2f6d93d02
-Pushed to main in the one trust-fix push. Tests: TestAForgedEarlyReapLeavesTheHoldersFencedWorkCounted, TestAForgedClaimAnEpochSkipAndAnEndOfADroppedLeaseAreEachDroppedAndNamed, TestAHolderThatErasesItsTenureStillCannotVerifyItsOwnWork, TestAnUnsignedCommitOnAHeadIsSteppedOverAndTheHistoryUnderItStands; nine mutants killed, listed in the commit message. Old and new builds folded copies of both live workspaces to the same hash. CI on the pushed head: run 47052685509.
