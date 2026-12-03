@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"policy-rollback-refused","fence":2,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"policy-rollback-refused","fence":2,"ref":"commit:b73518db747f0b8fb0b93573f64af02d80894ef5","texts":{"text":"561cbf4417108efb1048360e96362dd22d20786fc72d9563cfb7e689daa74c2e"}}
