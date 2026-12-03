@@ -1,2 +1,0 @@
-5352b6536a78fbab4fb64941b5874641
-Every time-based check trusts the signer's own clock: a reaped holder writes evidence dated before the reap and it counts; a retired agent backdates past RetiredAt; a reopen dated 2100 revokes Done for good; a patch dated 2100 stales ticks forever. Enforce a monotonic At per lane, ignore events dated beyond the reader's now plus a skew until that time comes, and retire an agent at a lane commit (events count only if they are ancestors of it), not a date.

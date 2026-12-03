@@ -1,0 +1,4 @@
+b2eef55c12b08452391fc8acea06af9e
+- [ ] a policy reset to an older signed version is refused and named, and the revoked agent stays revoked
+- [ ] an objective rolled back to a bigger budget is refused
+- [ ] a lane, claim or done ref deleted on the remote stays in the clone and the sync says so

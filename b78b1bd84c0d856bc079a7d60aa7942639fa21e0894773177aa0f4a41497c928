@@ -1,5 +1,0 @@
-c9cc58a4e196520b6ae98f9bccf50331
-- [ ] an event dated before its lane parent is ignored and named
-- [ ] an event dated beyond now plus the skew does not count until then
-- [ ] a fenced holder's backdated evidence does not count
-- [ ] a retired agent's events after its cutoff commit do not count whatever their date
