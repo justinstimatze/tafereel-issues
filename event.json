@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"next-verify-offer-counts-as-holding","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"566f76b15f6ad4f5057d5be98761542ba70506f6fde22505b770ee320f804b10","sections.spec":"91c74928e9344f51351e248c47564708b7ab13608f8627554da3aae4eb1816f1"}}
+{"v":1,"kind":"evidence","task":"public-release-sweep","ref":"commit:e012343","texts":{"text":"aa3d1e999b2a03de1bb370cb7d0d6175d85046e9e51ea21ff6e9b515c49c4e3c"}}
