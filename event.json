@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"connector-multi-workspace","section":"done-when","base":"b3800bb1314ddd2ba939097346d4c2b3c5401090","fence":2,"texts":{"text":"0f7adecc0900a357a99589b7ff35a0a71bbedfa833c95613026b7f729e5ab1de"}}
+{"v":1,"kind":"status","task":"connector-multi-workspace","fence":2,"status":"Backlog"}
