@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"public-release-sweep","fence":3,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"public-release-sweep","fence":3,"ref":"commit:bfe503bd7c141a571a840ecb6778dbd1bdddb3f3","texts":{"text":"70f889528ea4ae616354c1f2f856fe39baef62443f0878948d4c5ded93b68788"}}
