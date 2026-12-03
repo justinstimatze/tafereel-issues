@@ -1,0 +1,2 @@
+6c8400efc24fec163f02361595b86974
+Ticks restored to the filed wording, each citing the commit; tests named in the evidence. Recorded against 369600f on main. Next: a fresh verifier. Do not retire any agent (grant -retire) until every reader runs this build: older builds read the policy strictly and refuse its new retired_upto field.
