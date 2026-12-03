@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"snapshot-temp-files-cleaned","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"snapshot-temp-files-cleaned","fence":1,"texts":{"text":"863e07a0571238ad9930adc7f335febc63dbb512a58a7a1b42cb0213f504bfd1"}}
