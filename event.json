@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"events-counted-once","fence":1,"texts":{"text":"917d9209f1f63861e477bbf22b71a1ba9f9a78c50fdbefe0609e988acb1e4bd7"}}
+{"v":1,"kind":"patch","task":"lease-chain-checked-on-read","section":"done-when","base":"13cb754a2a5d4ad0e7e1eb1e47baed9ed50ddbd1","fence":3,"texts":{"text":"56eb94a77a9e94b63223a0cd58e856d488f0599603fcf58f005511796d815897"}}
