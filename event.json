@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"second-fleet-rehearsal","section":"done-when","base":"58eefdfab45ace3f24a66079deb2eaba74e560ed","texts":{"text":"f5001cfc6b37139071630b83382b014077ab5b1af2b813a6966e3260b8498e0f"}}
+{"v":1,"kind":"file","task":"lease-chain-checked-on-read","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"2928824b11253658409a90db11ca2572659af66a8b540666aff1e892411bbed6","sections.spec":"f4bd105054e65d2b2a5f5fe6b53a532b04e97fa5f8b73072da40c749179e48c9"}}
