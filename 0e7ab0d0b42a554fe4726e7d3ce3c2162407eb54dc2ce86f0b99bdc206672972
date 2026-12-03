@@ -1,0 +1,5 @@
+dbfe5a166fc9763fceb6c2eb52c04cdb
+- [ ] a client named by its metadata document's URL signs in and gets a token, and one whose document names another URL or sits on a private address is refused, under contract-named tests each red under its mutant
+- [ ] every authorization redirect carries iss and the metadata advertises it and client metadata documents, tested
+- [ ] a test reads both discovery documents and the 401 from /mcp with its resource_metadata
+- [ ] README names https://<host>/mcp as the connector URL and DESIGN.md says how clients register
