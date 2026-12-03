@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"tagged-release","fence":3,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"tagged-release","section":"done-when","base":"cf18a5a7a290787162360df5148499326dc42c85","fence":3,"texts":{"text":"a2390518bb402caf1e83f20c98920b6669cadfbe70202afaf5ec2078d172ec9a"}}
