@@ -1,0 +1,2 @@
+80f7cc1fcfb1eb585a43a0f0c42a2d47
+Fixed in bfe503b and pushed to main; both done-when lines ticked with that commit. A verifier should check: the new test in internal/kernel/take_test.go, the three mutants named in the evidence, and that DESIGN.md's next section states the rule. Readers need a rebuild to get it.
