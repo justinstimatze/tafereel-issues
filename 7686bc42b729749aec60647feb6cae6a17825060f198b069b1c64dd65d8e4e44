@@ -1,0 +1,4 @@
+5d97bcab358c56ceafc5b55276e5f91f
+- [ ] evidence citing commit:<owner>/<repo>@<sha> is checked by the gate against that repository and refused, naming why, when the commit is absent there
+- [ ] verify and landed treat such a commit as on main only when it is reachable from that repository's default branch; a contract-named test turns red without it
+- [ ] DESIGN.md states which repositories a workspace may cite and how they are reached
