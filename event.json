@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"public-release-sweep","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"public-release-sweep","fence":1,"texts":{"text":"b567427cf254fb5af67d8c61b1530afff39301425aaed080d2b4136a9626f863"}}
