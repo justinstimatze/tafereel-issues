@@ -1,0 +1,3 @@
+a3d8893ee2c3dfbee4620a93117bcc94
+- [x] the path that handed a held or leased verify-only task is named, from the agent's call output or a reproduction · commit:bfe503bd7c141a571a840ecb6778dbd1bdddb3f3
+- [x] next never hands a fully ticked task to an agent that verify would then refuse as its holder; a contract-named test turns red without the fix · commit:bfe503bd7c141a571a840ecb6778dbd1bdddb3f3
