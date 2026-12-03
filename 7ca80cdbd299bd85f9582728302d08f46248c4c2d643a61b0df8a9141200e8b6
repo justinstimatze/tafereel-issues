@@ -1,4 +1,0 @@
-e304a5a5c08dbcd210c182f952ac8fd6
-- [x] bench render writes each menu as the model receives it (name, description, input_schema) and the held-lease menu as the server offers it while a lease is held; tokencount counts them as tools through count_tokens · commit:1f43ed74b95e69456bc4e65f0662b9ec2af9bf59
-- [x] a test fails when the full or held-lease menu grows past its byte budget · commit:1f43ed74b95e69456bc4e65f0662b9ec2af9bf59
-- [x] the full menu is at most 5,000 tokens and the held-lease menu at most its target, measured with make tokens · commit:1f43ed74b95e69456bc4e65f0662b9ec2af9bf59
