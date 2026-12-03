@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"connector-mcp-2026-07-28","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"0e7ab0d0b42a554fe4726e7d3ce3c2162407eb54dc2ce86f0b99bdc206672972","sections.spec":"461687e1eb796c3227ab8a39e390fbb078197466774cb8399f0d2c72febc7c5f"}}
+{"v":1,"kind":"status","task":"connector-mcp-2026-07-28","fence":1,"status":"In Progress"}
