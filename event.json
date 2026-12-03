@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"policy-rollback-refused","fence":2,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"policy-rollback-refused","fence":2,"texts":{"text":"968c4876cad0bd2127c6985c1c1a051d818eaeb9ee92552bafdc7e47907edb16"}}
