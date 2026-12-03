@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-chain-checked-on-read","fence":2,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"lease-chain-checked-on-read","fence":2,"ref":"commit:bcdb4b5143e3e0cc5ce9bb3e196474f43178d047","texts":{"text":"513186e946e1113df76072f3e15387f664ecd7d0dcb980b776bb5139f2a16ce8"}}
