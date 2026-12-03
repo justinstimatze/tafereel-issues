@@ -1,4 +1,0 @@
-af6f75dfa50a6a8f4858b0142c855a59
-- [ ] two lane refs at one tip count each event once
-- [ ] a re-armored copy of a signed event (extra blank line, trailing bytes) is refused by sshsig verification
-- [ ] a lane ref outside <agent>/<digits> or <agent>/text is ignored and named

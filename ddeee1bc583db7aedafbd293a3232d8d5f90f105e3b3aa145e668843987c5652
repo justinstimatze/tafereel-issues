@@ -1,2 +1,0 @@
-366aa9e50fb771213a4cade423e99571
-A pusher with no key can point extra lane refs at an agent's tip and every event counts once per ref, so Debits can exhaust any objective's budget. Deduping by oid is not enough: the signature is malleable (trailing bytes in the blob, extra armor whitespace give a new oid with a valid signature). Dedupe on a hash of the signed payload, reject non-canonical armor and trailing bytes, and accept lane refs only as <agent>/<digits> or <agent>/text.
