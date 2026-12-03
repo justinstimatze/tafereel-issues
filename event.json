@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-verify-offer-counts-as-holding","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"next-verify-offer-counts-as-holding","fence":1,"texts":{"text":"1f55a66f559cfdcf4a1f41abba782b84a125622ee86fb64d0f4f1faf5db17257"}}
