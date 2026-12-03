@@ -1,0 +1,2 @@
+d6baa328f2d0803ad0503b395a3ba45c
+Released as v0.2.4 (CI green on the fix commit, run 47191267365). Rebuilt the local binary, restarted the long-lived MCP server on it, and after its first read the clone's two snapshots were rewritten (12:05 PST) and `find <clone>/tafereel -maxdepth 1 -name '*.tmp'` returned 0 files, 0 MB, from 10 files, 167.7 MB before.
