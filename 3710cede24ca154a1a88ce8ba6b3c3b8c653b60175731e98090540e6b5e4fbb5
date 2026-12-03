@@ -1,0 +1,2 @@
+5cf5c78df90eebb0dc51259a5153bfaa
+The remote connector shipped and runs at mcp.tafereel.dev: read-only, GitHub sign-in, joined by invite, serving every workspace a person is in (task connector-multi-workspace, Done). Writes are their own task, connector-writes.

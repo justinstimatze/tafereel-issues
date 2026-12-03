@@ -1,2 +1,0 @@
-15227aa4d436d9dc92d230a37740c789
-Done-when fully ticked with commit 1f43ed7; CI green (run 47201133986). For the verifier: run make tokens (key in ~/.config/tafereel/.env) and read mcp-tools-full.json and mcp-tools-narrow.json in tokens.json (4,961 and 3,531 here); run go test ./internal/mcpserver -run TheToolList -v; mutate by removing leanList from AddReceivingMiddleware in server.go (should go red). The held-lease target is 3,700 tokens, explained in the comment on this task. Check that no description cut dropped something an agent needs to call a tool correctly.
