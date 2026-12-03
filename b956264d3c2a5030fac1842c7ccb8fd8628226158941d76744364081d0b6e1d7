@@ -1,0 +1,2 @@
+b11f92cb40bbdd86e9b3346933f1d706
+A fold snapshot is written to <file>.<pid>.tmp and renamed into place; a process killed in between leaves its temporary file for good. A long-lived clone on one machine had gathered ten of them, 168 MB, in two days. Each write should first remove its own file's temporaries older than an hour, matched by exact name so one snapshot never clears another's. Separately, tafereel runs no git maintenance, so pack count only grows: a sync that brought refs should also run git gc --auto, if a no-op run costs about what any git call does.
