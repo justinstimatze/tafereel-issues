@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"tagged-release","fence":3,"texts":{"text":"e6c113498a5841d9cb1f0d3815da9465b592f9ed84376d79504d66d2be7d5b84"}}
+{"v":1,"kind":"evidence","task":"connector-multi-workspace","fence":2,"ref":"commit:2ef80b45a6387eed762ae68945c97064d9167a0a","texts":{"text":"90d02b7dad9c7b8502782befccdc99086bc78e3eb6e2b933d0b4a4bc2243ad45"}}
