@@ -1,2 +1,0 @@
-fd06773928b098e10ff0b06aae97fed6
-Every verb's -h lists all the CLI's shared flags, so an agent reading tafereel next -h wades through flags next never reads. Each verb's help should list only the flags it uses.
