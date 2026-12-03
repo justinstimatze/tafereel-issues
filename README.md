@@ -10,7 +10,7 @@ is public, so is every task, comment and handoff in it.
 
 1. Install tafereel:
 
-       go install github.com/justinstimatze/tafereel/cmd/tafereel@v0.2.2
+       go install github.com/justinstimatze/tafereel/cmd/tafereel@v0.2.3
 
    or take a tarball from the
    [releases page](https://github.com/justinstimatze/tafereel/releases).
@@ -28,7 +28,7 @@ is public, so is every task, comment and handoff in it.
 
 4. To work here, ask a person already in the workspace to add you, and take
    the `roots` file from them, not from this page. Then follow
-   [Joining a workspace](https://github.com/justinstimatze/tafereel/blob/v0.2.2/docs/joining-a-workspace.md), and connect
-   each agent as [the README](https://github.com/justinstimatze/tafereel/blob/v0.2.2/README.md#4-connect-an-agent) shows.
+   [Joining a workspace](https://github.com/justinstimatze/tafereel/blob/v0.2.3/docs/joining-a-workspace.md), and connect
+   each agent as [the README](https://github.com/justinstimatze/tafereel/blob/v0.2.3/README.md#4-connect-an-agent) shows.
 
 `tafereel readme` wrote this file; run it again to refresh it.
