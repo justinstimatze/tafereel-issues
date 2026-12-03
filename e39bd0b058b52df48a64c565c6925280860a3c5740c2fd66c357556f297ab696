@@ -1,2 +1,0 @@
-461ec86b7bd0aabfe043cf3ecef1f256
-go test -p 1 -count=1 ./... green (9 packages), go vet clean. TestVerbHelpListsOnlyTheFlagsThatVerbReads red when verbHelp prints every non-common flag, restored green. TestEveryFlagADispatchCaseReadsNamesOneOfItsVerbs red (both the claim case and the claim/next/renew case) with "claim" dropped from -scope's usage, restored green; it checked 62 failing reads across 15 flags before the prefixes were added. claim -h: 9 lines, from 213. Others: next 11, renew 9, pulse 3, file 11, patch 9, verify 7, mcp 7, export 25, linear import 27, grant 33.
