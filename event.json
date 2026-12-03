@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"next-verify-offer-counts-as-holding","fence":1,"ref":"commit:bfe503bd7c141a571a840ecb6778dbd1bdddb3f3","texts":{"text":"4cd615eab6e8811a183fd31784e064891dc56ab65316357f02ae68067cc79212"}}
+{"v":1,"kind":"patch","task":"next-verify-offer-counts-as-holding","section":"done-when","base":"3c7de248b834cbd7f9ca3df73182de6a7296f546","fence":1,"texts":{"text":"485b64f0c62d1cfeb1e9a5c3e8d48cdb1740df7c59224f6543aaae44b3407329"}}
