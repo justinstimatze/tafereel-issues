@@ -1,0 +1,4 @@
+0294f477dbaa61eaefca9397ae5ddea2
+Evidence citing commits from history that was later rewritten blocks verify for good
+
+verify checks every commit: ref in a task's evidence, not only those its done-when cites, against the default branch of a -code checkout (kernel.OffMain, citedCommits). Evidence is append-only. When a repository's history is squashed or rewritten, commits cited before the rewrite exist only in a private archive, so the task is unverifiable from the public checkout forever, and a public reader cannot check that proof at all. Today the only way through is a verifier pointing -code at the archive too. Decide what counts: only the commits the current done-when cites (evidence older than the last done-when change being history), or a way to mark evidence superseded, or a recorded mapping from old commits to the rewrite. Related: commit-ref-names-its-repo.
