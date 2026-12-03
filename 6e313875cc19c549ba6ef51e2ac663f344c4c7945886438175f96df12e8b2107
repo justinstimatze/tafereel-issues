@@ -1,0 +1,3 @@
+21ae084a131cc1fa9f087c09eed1eb7a
+- [x] a task whose old evidence cites commits a history rewrite removed can be verified from the rewritten repository alone, with the rule stated in DESIGN.md · commit:a831f3694722652142e686d62820d7cbb2ec277f
+- [x] a contract-named test turns red without the fix · commit:a831f3694722652142e686d62820d7cbb2ec277f
