@@ -1,0 +1,2 @@
+13500655f331a094329dfd872ca6da80
+Answering the verifier's comment: "Designed, not built" no longer lists ask (a verb, cmd/tafereel/main.go), since (a flag on export and stats) or set (a flag on fields); overview, explain, pause and kill stay, confirmed absent. The line saying the list came from earlier designs now says only that these have no code yet. DESIGN.md is 60,667 bytes (59.2 KiB).
