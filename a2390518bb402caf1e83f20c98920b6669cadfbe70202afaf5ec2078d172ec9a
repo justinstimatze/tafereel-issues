@@ -1,5 +1,0 @@
-a1e84c7d5fc4f5cab3f0d884efc30314
-- [x] tafereel version prints the tag baked in at build; a test builds with a fake tag and reads it back, red when the baked value is ignored · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
-- [x] make dist writes static binaries for linux and darwin, amd64 and arm64, with checksums · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
-- [x] CHANGELOG.md names what v0.1.0 holds · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
-- [x] a release is tagged and its binaries attached to a GitHub release once the repo is public · url:https://github.com/justinstimatze/tafereel/releases/tag/v0.2.0

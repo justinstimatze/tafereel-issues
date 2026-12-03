@@ -1,0 +1,2 @@
+7c4e0a88ed61189428185bf93711792b
+Main was squashed to one commit when the repo opened, so the earlier citation no longer exists. The squash commit holds the same work: cmd/tafereel/version_test.go TestVersionPrintsTheTagBakedInAtBuild, the Makefile dist target, CHANGELOG.md. go test -run TestVersionPrintsTheTagBakedInAtBuild ./cmd/tafereel green at HEAD.
