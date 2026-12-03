@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"scopes-on-renew","section":"done-when","base":"a6514505ba61c36f67bf458876e6c168b5ef5820","fence":1,"texts":{"text":"f1c8e65dd0e8dee1a4dd5d338cba1ec0883fe645112dd1b2294ae2a56aa5c652"}}
+{"v":1,"kind":"status","task":"scopes-on-renew","fence":1,"status":"Backlog"}
