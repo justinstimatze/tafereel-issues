@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"next-verify-offer-counts-as-holding","fence":1,"texts":{"text":"1f55a66f559cfdcf4a1f41abba782b84a125622ee86fb64d0f4f1faf5db17257"}}
+{"v":1,"kind":"file","task":"commit-ref-names-its-repo","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"7686bc42b729749aec60647feb6cae6a17825060f198b069b1c64dd65d8e4e44","sections.spec":"232e88a5e417164fe2bad9ef2aa4cba6fbaa48d98fc71c61cf1fcfd6996307bf"}}
