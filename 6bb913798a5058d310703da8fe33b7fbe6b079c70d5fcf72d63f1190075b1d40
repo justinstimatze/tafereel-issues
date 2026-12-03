@@ -1,4 +1,0 @@
-b85a0f880a8e03427499dd8b4a3c78ef
-- [x] a forged reap marker by a keyed agent with no role leaves the holder's fenced events counted; a test turns red without the check · commit:bcdb4b5
-- [x] a forged claim, an epoch skip and a reap before expiry are each ignored and named as dropped · commit:bcdb4b5
-- [x] a holder who rewrites the head chain to erase its tenure still cannot verify its own work · commit:bcdb4b5

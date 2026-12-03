@@ -1,0 +1,2 @@
+30c592abf57a4e950333497005f539f6
+Ticks restored to the filed wording, each citing the commit; tests named in the evidence. Recorded against bcdb4b5 on main. Next: a fresh verifier (not dev@justin) checks the three tests turn red without the check, then verifies.
