@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"public-release-sweep","fence":4,"ref":"commit:6c5fd168182c6372d02890e0cecb8b841c540a0a","texts":{"text":"88d5fedee832131c25b49d1dd928c7d6d4cd96d2016e6521d7ce850ade328277"}}
+{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"fb94708dd3d1c6d1cdf4094c8f60e7f2f09a2eeb","fence":4,"texts":{"text":"7361c803425e09fbc0942f13ac2339cf628620f813515df154ccee904aba4ca5"}}
