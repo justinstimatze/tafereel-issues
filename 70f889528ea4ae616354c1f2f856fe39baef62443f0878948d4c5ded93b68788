@@ -1,2 +1,0 @@
-347b90772d7c8b265500fda70a2ce24f
-Line 4 reworded on Justin's answer (A-429): a count of 1 was never meant to hold after fixes landed on top, so it now asks for one root commit. Checked 2026-12-03 PST: git fetch origin; git rev-list --max-parents=0 origin/main prints only 6c5fd168182c (the squash); git rev-list --count origin/main is 12 (the squash plus 11 commits made in the fresh clone); git remote -v in the working clone lists only https://github.com/justinstimatze/tafereel.git; the private history stays in the private archive repo.
