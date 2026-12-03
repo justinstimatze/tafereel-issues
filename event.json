@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"public-release-sweep","fence":1,"texts":{"text":"b567427cf254fb5af67d8c61b1530afff39301425aaed080d2b4136a9626f863"}}
+{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"a1ca87a490b93a30cbd88cb0fb1dba16aaa47633","fence":2,"texts":{"text":"94794a5849a6855d152a407c394ab54a9870210092ebd111cedce1d7dd8ca3bb"}}
