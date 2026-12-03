@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"verb-help-shows-its-flags","fence":1,"texts":{"text":"5447c9759d02d13d12113e10605005e30c5551a24ed626f023180ca0e1253b8f"}}
+{"v":1,"kind":"file","task":"snapshot-temp-files-cleaned","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"f45b55b6963617aa487da15c1d755be4a0b1abda005b0084aa78c840518bc0b4","sections.spec":"b956264d3c2a5030fac1842c7ccb8fd8628226158941d76744364081d0b6e1d7"}}
