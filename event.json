@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"verb-help-shows-its-flags","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"e7c3921cd2d37459ab0bcd752bbf6d290c64cfea13928fc0cde7df0fa411eec8","sections.spec":"e1b96cb46e42d523ced78a869db0f9b5b97865a084ed1feadb91bdf379e2fbf7"}}
+{"v":1,"kind":"status","task":"verb-help-shows-its-flags","fence":1,"status":"In Progress"}
