@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"verb-help-own-flags","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"98112114df6d56e3fa2a5ae2453eddadaef42d8ea942a1b8403552527e2bc745","sections.spec":"743971f5b8d8612641879bd8ce1b473817ed34a179f631522d441c7f067e62ff"}}
+{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"75ca212c21e5e124fa2dd61e93a4017175b28117","fence":1,"texts":{"text":"a931384bbf774a3cd708d5edf6d29860b448453019830c730bafe6eb82ce7969"}}
