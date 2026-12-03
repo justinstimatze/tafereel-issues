@@ -1,3 +1,0 @@
-ab115a610b7361ce271f9e47a05b735c
-- [ ] tafereel mcp serves a static ui:// page showing decisions waiting and recently shipped, linked from tafereel_export, with nothing added to go.mod; a test reads the resource back
-- [ ] the page renders in Claude Desktop, recorded as evidence
