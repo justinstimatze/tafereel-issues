@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"next-verify-offer-counts-as-holding","section":"done-when","base":"3c7de248b834cbd7f9ca3df73182de6a7296f546","fence":1,"texts":{"text":"485b64f0c62d1cfeb1e9a5c3e8d48cdb1740df7c59224f6543aaae44b3407329"}}
+{"v":1,"kind":"status","task":"next-verify-offer-counts-as-holding","fence":1,"status":"Backlog"}
