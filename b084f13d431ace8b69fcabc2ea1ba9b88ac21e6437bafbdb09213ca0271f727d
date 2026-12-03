@@ -1,0 +1,3 @@
+bd185bd4b7ec397db13d24a02ce0e9c7
+- [ ] a worker can mark a commit it cited as superseded by a named commit on main, and verify then reads the new one, under a contract-named, mutation-checked test
+- [ ] DESIGN.md says how a superseded citation is shown
