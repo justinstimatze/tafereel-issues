@@ -1,0 +1,2 @@
+2903eda0ad4a617f1fe169a79bdde42c
+Pushed to main in the one trust-fix push. Tests: TestAnEventDatedBeforeAnEarlierEventInItsLaneIsDroppedAndNamed, TestAnEventDatedAheadOfTheReadersClockCountsOnlyOnceThatTimeComes, TestAReapedHoldersEvidenceWrittenAfterTheReapDoesNotCountWhateverItsDate, TestARetiredAgentsEventsAfterItsCutoffDoNotCountWhateverTheirDate; 13 mutants killed, listed in the commit message. Both live copies: identical fold hash and Done sets, nothing dropped or held. CI on the pushed head: run 47052685509.
