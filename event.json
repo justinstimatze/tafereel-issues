@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"lease-chain-checked-on-read","section":"done-when","base":"13cb754a2a5d4ad0e7e1eb1e47baed9ed50ddbd1","fence":3,"texts":{"text":"56eb94a77a9e94b63223a0cd58e856d488f0599603fcf58f005511796d815897"}}
+{"v":1,"kind":"status","task":"lease-chain-checked-on-read","fence":3,"status":"Backlog"}
