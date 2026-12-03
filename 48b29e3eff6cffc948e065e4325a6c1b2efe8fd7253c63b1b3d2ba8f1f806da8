@@ -1,4 +1,0 @@
-e3fdd2c35c4133c360d3e597cb95e613
-Cut DESIGN.md down to the rules and why each holds
-
-DESIGN.md is 148 KB and every agent is told to read it first. It grew one appended paragraph per decision. Rewrite it to the rules and the reason for each. Drop notebook-style notes on how tafereel itself evolved (what was tried, measured or changed along the way); that history belongs in commit messages and the changelog. Keep citations to outside influences and prior art. Use the resection report's claim table to find paragraphs that describe what the code no longer does. Every removed rule is either covered by a named test or moved, never silently lost. Apply the same pass to README.md and the docs/ guides.
