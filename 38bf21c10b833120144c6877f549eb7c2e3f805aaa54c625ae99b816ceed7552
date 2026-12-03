@@ -1,0 +1,5 @@
+251ed82f13ea458c842a633372915ebc
+- [ ] DESIGN.md is under 60 KB, with no notes on tafereel's own evolution and every outside citation kept
+- [ ] each rule removed from DESIGN.md is named in the commit message with the test that holds it, or moved
+- [ ] README.md and the docs/ guides get the same pass
+- [ ] the resection report's drift rows are settled in the docs or filed as tasks

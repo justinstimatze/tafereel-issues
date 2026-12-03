@@ -1,2 +1,0 @@
-e0180b1d2d6f8bd5ec9865d33c4cee67
-Related, from the verify of evidence-cites-rewritten-history (a831f36): "no checkout has it" is judged against the verifier's -code roots. A commit that lives in a repository the verifier's -code omits now reads as rewritten away, and stops counting once a later done-when cites any other commit. Naming the repository in the citation, as this task proposes, would let verify tell "rewritten away" from "in a repository I was not given"; do that when building it.
