@@ -1,0 +1,2 @@
+89ca3fb7c065ea1a76c762f3e6cfaf2f
+The repo opened at v0.2.0, not v0.1.0, so the last line now names any tagged release. gh release view v0.2.0: 5 assets (4 tarballs and checksums.txt); the release page answers 200. v0.2.1 to v0.2.3 followed the same way.
