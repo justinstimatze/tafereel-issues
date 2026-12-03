@@ -1,4 +1,0 @@
-155319f5d0ac4822c4634ed9bb9ea3c8
-- [x] tafereel claim -h lists -scope and -ttl and not flags claim never reads, under a test red when help prints every flag · commit:e8ea5bbb3b77e46498fd646a199a91858b6fb117
-- [x] every flag a dispatch case reads is common or names one of that case's verbs in its usage prefix, under an AST test red when a verb is dropped from a prefix · commit:e8ea5bbb3b77e46498fd646a199a91858b6fb117
-- [x] claim -h line count measured against 213 before · commit:e8ea5bbb3b77e46498fd646a199a91858b6fb117

@@ -1,0 +1,2 @@
+ad6a9a1e3adf59845352dcf57e9a31ff
+Done-when ticked on e8ea5bb: help.go (serves, usageFor, verbHelp), twelve flags prefixed, -code made common, two tests in usage_test.go. claim -h is 9 lines from 213. A verifier should run tafereel claim -h and grant -h and check both tests go red under their mutants.
