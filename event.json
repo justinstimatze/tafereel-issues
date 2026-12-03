@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"public-release-sweep","section":"spec","base":"cd876c7c69cd13b28f220ae9c3af82c4c2a32426","fence":1,"texts":{"text":"9025cfe5e9a2645b6006369200855ac552facc87e8392ca7805e8cd2c1cb0562"}}
+{"v":1,"kind":"patch","task":"second-real-fleet","section":"done-when","base":"922fcdf7040bfd19e613332de24c562dbf9a1993","texts":{"text":"a7866404d9ce6d98d22d5a2416132bfc5573017fafed9d6f7274c9324ae962fe"}}
