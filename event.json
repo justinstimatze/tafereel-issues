@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"mcp-apps-first-page","fence":2,"ref":"commit:83052f4","texts":{"text":"1dbeed387db08d24080f7e8b67485f699becc4fb3b1c8a1e429ed65d6d5f3402"}}
+{"v":1,"kind":"patch","task":"mcp-apps-first-page","section":"done-when","base":"500db5dfefab3c5d05f322ed1a8e2942e3dc545a","fence":2,"texts":{"text":"de7937f01108aa17e881046dc32ceae3da1c180417c8f3f710cd7ca03e1ad751"}}
