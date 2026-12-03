@@ -1,2 +1,0 @@
-faa101db174cb4c7f7e9834072cad6c7
-All four done-when lines ticked. The last line was reworded from v0.1.0 to any tagged release, because the repo opened at v0.2.0 and v0.1.0 was never cut; it cites the v0.2.0 release page. A verifier should accept that rewrite against the spec's intent (a first outside user installs a tagged release).
