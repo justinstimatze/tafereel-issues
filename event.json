@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"events-counted-once","fence":3,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"events-counted-once","section":"done-when","base":"fcc0fbc42eed2e7a09738b23a175537600d295f1","fence":3,"texts":{"text":"4395c84e28dfce24550e0db9e29321f5076312b74bfd6447c4e29baf5d3110d0"}}
