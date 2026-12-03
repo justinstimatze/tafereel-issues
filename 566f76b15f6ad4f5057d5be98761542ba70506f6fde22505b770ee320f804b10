@@ -1,0 +1,3 @@
+0312776dc3bee570ddd48962b4dbcf14
+- [ ] the path that handed a held or leased verify-only task is named, from the agent's call output or a reproduction
+- [ ] next never hands a fully ticked task to an agent that verify would then refuse as its holder; a contract-named test turns red without the fix
