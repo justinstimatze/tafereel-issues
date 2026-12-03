@@ -1,6 +1,0 @@
-b214e8b24f745a4b9ae639e223485721
-The connector signs clients in the way MCP 2026-07-28 prefers, and says where it is served
-
-MCP 2026-07-28 prefers Client ID Metadata Documents (a client named by the https URL of a JSON document it hosts) to dynamic registration, and has the authorization response name its issuer (RFC 9207). The connector offers dynamic registration only, sends no iss, and no test reads its discovery documents. Its README tells people to add the bare issuer URL, where only /mcp serves MCP.
-
-Accept a client id that is an https URL: fetch its document (short timeout, size cap, no redirects, public addresses only, checked at connect time), require it to name that same URL, and take its redirect URIs as a registration's. Keep dynamic registration for older clients. Name the issuer on every authorization redirect and advertise both in the metadata.
