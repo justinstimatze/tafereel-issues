@@ -1,2 +1,0 @@
-5394d8b0f11f6eb16c80e01a130a7dbf
-Repository-named commit citations, gated by the objective's repos list. go test ./internal/kernel: TestACommitCitedInAnotherRepositoryIsCheckedThere (red when the mirror check is skipped), TestACommitInAnotherRepositoryIsOnMainOnlyWhenItsDefaultBranchReachesIt (red when such commits are judged by this checkout's main), TestACommitInARepositoryTheObjectiveDoesNotListIsRefused (red when the list check is skipped). Full suite green with -p 1; connector builds. CI green on this commit.
