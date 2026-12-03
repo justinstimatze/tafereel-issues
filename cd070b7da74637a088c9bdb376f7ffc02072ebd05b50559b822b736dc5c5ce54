@@ -1,0 +1,4 @@
+1f38503b83272c86016e81b449e90a56
+- [x] a policy reset to an older signed version is refused and named, and the revoked agent stays revoked · commit:b73518d
+- [x] an objective rolled back to a bigger budget is refused · commit:b73518d
+- [x] a lane, claim or done ref deleted on the remote stays in the clone and the sync says so · commit:b73518d
