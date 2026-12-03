@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"commit-ref-names-its-repo","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"7686bc42b729749aec60647feb6cae6a17825060f198b069b1c64dd65d8e4e44","sections.spec":"232e88a5e417164fe2bad9ef2aa4cba6fbaa48d98fc71c61cf1fcfd6996307bf"}}
+{"v":1,"kind":"status","task":"public-release-sweep","fence":3,"status":"In Progress"}
