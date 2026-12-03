@@ -1,4 +1,0 @@
-aac694d5035209a7425e68cff62e82da
-- [x] a snapshot write removes its own file's temporaries over an hour old and leaves fresh ones and another snapshot's alone, under a test red with no age check, a prefix match, or no sweep · commit:31579a44cccec66d47ec290279fdb65770bfac8a
-- [x] a no-op git gc --auto measured on a copy of a long-lived clone, and run after a sync that brought refs only if it is under 20 ms · commit:31579a44cccec66d47ec290279fdb65770bfac8a
-- [x] after the release, the long-lived clone's temporary files are gone after one read, measured: 10 files, 167.7 MB before; 0 after · commit:c2cda5edbf40cd10579c09fd786629fbeb3b25bf
