@@ -1,0 +1,5 @@
+b09b21975feb9f79b6c8056542c67c15
+- [ ] scopes declared on renew raise a tangle in the other fleet's next pulse, under a test red when renew ignores them
+- [ ] renew adds scopes and never drops ones declared earlier, under a test red when renew replaces instead of merging
+- [ ] the CLI renew takes -scope and the MCP renew tool takes scopes, both through the gate
+- [ ] docs/joining-a-workspace.md and DESIGN.md say scopes may be added on renew, and the MCP tool list's token count is measured after the change

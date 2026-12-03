@@ -1,2 +1,0 @@
-9c3474088e0d7e955be3d13d78db0d3d
-All three done-when lines ticked. The sweep and gc --auto are in the fix commit, released as v0.2.4; the live measurement is in the newest evidence. A verifier should run TestASnapshotWriteRemovesTempFilesAKilledWriterLeft at HEAD and check both cited commits are on main.
