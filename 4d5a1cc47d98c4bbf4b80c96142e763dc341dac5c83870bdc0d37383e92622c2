@@ -1,0 +1,2 @@
+15767d7777fd6499747e13b2b9aef596
+Fixed in a831f36, pushed to main. A verifier should check the rule in kernel.superseded and OffMain (internal/kernel/filing.go), rerun the named test and at least one mutant, and read DESIGN.md's rule beside the squash-merge paragraph. The gate's note naming superseded commits (internal/gate/gate.go) has no test of its own; it is text only.
