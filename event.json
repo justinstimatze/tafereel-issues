@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"scopes-on-renew","fence":1,"ref":"commit:dfdffd742cf183b0601e4cc4d3e32b25f77b9ac5","texts":{"text":"d9496315dd98e9d42a4bcb11b22ae62d48d78389e8403401d3bbed77b1b3c635"}}
+{"v":1,"kind":"patch","task":"scopes-on-renew","section":"done-when","base":"a6514505ba61c36f67bf458876e6c168b5ef5820","fence":1,"texts":{"text":"f1c8e65dd0e8dee1a4dd5d338cba1ec0883fe645112dd1b2294ae2a56aa5c652"}}
