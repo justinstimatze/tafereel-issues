@@ -1,0 +1,2 @@
+6bcf0d64862a19ba5507ad80a33a316d
+tafereel <verb> -h prints every flag of the one shared flag set: claim -h is 213 lines, most of them flags claim never reads. An agent asking for help pays for all of it and still has to find its own. Each flag's usage already starts with the verbs it serves ("claim: ..."); help should print only the flags whose prefix names the verb, then one line naming the flags every verb takes (-repo, -clone, -as, -key, -roots). Twelve flags have no prefix yet and get one.
