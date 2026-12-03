@@ -1,0 +1,3 @@
+d6d25ecc1a21901e8dd688dbec2b5c84
+- [ ] a retried release whose spend already landed adds no second spend, shown by a contract-named, mutation-checked test
+- [ ] stats on the retried case sums the spend once

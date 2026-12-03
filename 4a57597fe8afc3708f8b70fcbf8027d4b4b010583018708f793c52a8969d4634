@@ -1,2 +1,0 @@
-046162acb5bdde777b0673e8dab6c95d
-A done-when box ticked in Linear arrives ticked on import, and a verifier cannot tell it from a box an agent ticked with a citation. An imported tick should be marked as the tracker's, so a verifier knows nothing in tafereel proved it.

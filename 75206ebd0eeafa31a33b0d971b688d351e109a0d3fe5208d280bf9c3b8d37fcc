@@ -1,3 +1,0 @@
-3ffc37196003a77ec30232cadfbe8fa1
-- [ ] an imported ticked line is shown as ticked by the import in the brief and the export, under a contract-named, mutation-checked test
-- [ ] verify treats an import-ticked line as unproven until a citation is added, tested

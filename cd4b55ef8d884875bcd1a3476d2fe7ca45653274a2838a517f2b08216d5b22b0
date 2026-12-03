@@ -1,0 +1,2 @@
+0178e9a37163cbdffccb5a1f15e8936d
+A release the agent retries after its spend evidence already landed reports that spend twice, so stats over-counts tokens and dollars for the objective.
