@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"connector-mcp-2026-07-28","section":"done-when","base":"af95a10f244c076ecb0400e2731085bb99178f26","fence":1,"texts":{"text":"68245b886e9b38739f67e9ed97e4b6519f9faa082693677f9b14fb394a744225"}}
+{"v":1,"kind":"evidence","task":"connector-mcp-2026-07-28","fence":1,"ref":"run:47207669598","texts":{"text":"eeb1071488d54c2411d8fda8cc94186a648d29675d11c1f820595779151580a6"}}
