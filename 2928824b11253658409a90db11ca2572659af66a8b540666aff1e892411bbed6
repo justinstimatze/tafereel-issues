@@ -1,0 +1,4 @@
+5b5184ccfd5d101b3d214dd14b453f0b
+- [ ] a forged reap marker by a keyed agent with no role leaves the holder's fenced events counted; a test turns red without the check
+- [ ] a forged claim, an epoch skip and a reap before expiry are each ignored and named as dropped
+- [ ] a holder who rewrites the head chain to erase its tenure still cannot verify its own work
