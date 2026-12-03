@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"snapshot-temp-files-cleaned","section":"done-when","base":"18e81b761079bfca58c734436597bb0e5fbc565b","fence":1,"texts":{"text":"6ef1d2773c83bb76b1c62deb46c3f4ab8223198da5091fad525b94fb94401c38"}}
+{"v":1,"kind":"status","task":"snapshot-temp-files-cleaned","fence":1,"status":"Backlog"}
