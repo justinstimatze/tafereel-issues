@@ -1,0 +1,2 @@
+e48ceb7d92398307a530ae38bdeb6307
+- [ ] tafereel <verb> -h lists only that verb's flags, for every verb, under a test that fails when a verb lists a flag it does not read
