@@ -1,2 +1,0 @@
-33837a7905ab322adb7ff6c929dc4031
-Line 4 stays open on purpose. Its first two clauses hold: this clone's only remote is the public repo and the old folder never pushed. Its last clause cannot: the public repo has 11 commits, the squash plus the trust fixes pushed on top of it by the agreed one-push plan, so the count will never read back 1. Justin's call whether to reword that clause to 'one root commit' and tick it.
