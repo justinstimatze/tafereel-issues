@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"policy-rollback-refused","section":"done-when","base":"9cc16fa77e6f913243a212f862115a4b154f513f","fence":4,"texts":{"text":"cd070b7da74637a088c9bdb376f7ffc02072ebd05b50559b822b736dc5c5ce54"}}
+{"v":1,"kind":"status","task":"policy-rollback-refused","fence":4,"status":"Backlog"}
