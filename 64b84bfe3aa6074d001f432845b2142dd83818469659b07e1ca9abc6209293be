@@ -1,0 +1,2 @@
+a412e9d06b07fb974bba67450b4a900d
+Live on mcp.tafereel.dev, read from the host's access log (paths and status only): claude.ai signed in through a Client ID Metadata Document, client_id https://claude.ai/oauth/mcp-oauth-client-metadata, with no /register call. Sequence: POST /mcp 401 → protected-resource doc 200 → AS metadata 200 → /authorize 302 → GitHub callback → /consent 302 → /token 200 → MCP calls 200, 22 s end to end.
