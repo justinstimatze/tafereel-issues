@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"events-counted-once","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"9c7c21d5a47c801c3ce0acaaed2a53b58712af9c38c518716dc0e069efdfb2ee","sections.spec":"ddeee1bc583db7aedafbd293a3232d8d5f90f105e3b3aa145e668843987c5652"}}
+{"v":1,"kind":"comment","task":"public-release-sweep","fence":1,"texts":{"text":"2fcf634a986b82d1ba7134f529bdfd229a15bd4a558365dce1a37cb7d0c84dda"}}
