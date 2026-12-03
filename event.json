@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"lease-chain-checked-on-read","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"lease-chain-checked-on-read","fence":1,"texts":{"text":"d56c372c0b1f31745dba24f32bf80c38324138765c9a0dd7cd91f4fe7ed702f0"}}
