@@ -1,0 +1,2 @@
+edf731c5134aa6c595504839af8c4218
+All four done-when lines ticked against the one commit on main; evidence names the tests, the two mutants and the token count. A verifier should run both renew-scope tests at HEAD, apply the two mutants in internal/kernel/lease.go RenewWith (skip the merge loop; start next.Scopes empty), and walk docs/joining-a-workspace.md step 4 on a fresh `tafereel sample` built from HEAD.
