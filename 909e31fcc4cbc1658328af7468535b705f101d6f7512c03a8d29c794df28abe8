@@ -1,0 +1,2 @@
+9cd560f0de846f5d555d3c8f715dc272
+Same work as verb-help-shows-its-flags, which is Done: tafereel <verb> -h lists only the flags that verb reads, under a test that fails when a dispatch case reads a flag whose usage does not name its verb.
