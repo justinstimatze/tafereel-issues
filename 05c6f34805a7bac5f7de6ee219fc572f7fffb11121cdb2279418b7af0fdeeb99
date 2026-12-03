@@ -1,0 +1,2 @@
+ebaabaf19c7e41c397eb56ecf5366345
+make tokens (count_tokens, tools param, claude-opus-5-5) on the 500-task fixture: mcp-tools-full.json 12,404 bytes = 4,961 tokens (from 6,527); mcp-tools-narrow.json 8,584 bytes = 3,531 tokens (from 4,844; it was written identical to the full list before this commit). TestTheToolListStaysInsideItsTokenBudget: full 12,404 <= 12,500 bytes, held 8,584 <= 8,700. Mutants: no leanList middleware -> 13,114 / 9,102 bytes, red; tafereel_diff description grown 100 bytes -> 12,501, red; restored green. go test -p 1 ./... green.

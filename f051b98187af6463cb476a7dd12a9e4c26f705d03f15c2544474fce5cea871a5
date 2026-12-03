@@ -1,6 +1,0 @@
-273681fe542059401b8f33ce49e75277
-The MCP tool list costs a host that loads it whole about 6,500 tokens; trim it and keep it trimmed
-
-A host that loads every tool definition up front (Claude Desktop, a custom agent) pays for each tool's name, description and input schema on every turn. Measured through count_tokens with the tools param: the full list is about 6,500 tokens. bench/tokencount counts the raw tools/list JSON as message text instead, output schemas included, which the model never receives, and bench render writes the held-lease list identical to the full one because it lists tools before the background fold switches the menu.
-
-Fix the measurement, add a budget test that fails when the lists grow past it, then cut descriptions and schemas toward the targets without changing what any tool does. Start with the export schema and the task parameter repeated on most tools.
