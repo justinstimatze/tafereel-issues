@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"daa3cc6e8aead2febee97c3f8af1ee2775c23c9d","fence":1,"texts":{"text":"f53e14a0af252eec82ca4c4e9104fd789f8a709c9eade7c9d9287788efa2d9bd"}}
+{"v":1,"kind":"file","task":"imported-ticks-unmarked","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"75206ebd0eeafa31a33b0d971b688d351e109a0d3fe5208d280bf9c3b8d37fcc","sections.spec":"4a57597fe8afc3708f8b70fcbf8027d4b4b010583018708f793c52a8969d4634"}}
