@@ -1,4 +1,0 @@
-fcb7361130fc4fd05a0afa05959ef6e1
-An agent next offered a fully ticked task to was then refused its own verify
-
-A fleet agent called next and was given a task whose done-when was fully ticked with citations, its status a tracker import's Triage rather than Verify. The agent checked the work independently, but verify refused it as a holder, so another session had to verify. checking() in internal/kernel/take.go already treats a fully ticked task as waiting on a check, and next should offer it as to-verify with no lease, never to an agent that held it. Either the offer path took a lease, or the agent had held the task before and next offered it anyway. Find which from the agent's call output and tafereel version, then fix that path.
