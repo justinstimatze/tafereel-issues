@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"policy-rollback-refused","fence":3,"status":"In Progress"}
+{"v":1,"kind":"patch","task":"policy-rollback-refused","section":"done-when","base":"af6edf8932ac2d1da771759013545da8f3a11423","fence":3,"texts":{"text":"cd93658ea1edbd91734b79a257fff7a77e3dadf73829a6eb82da2b55d1d49766"}}
