@@ -1,0 +1,2 @@
+d477c8df0aec3cc7c1649c47d036f8b7
+On the verifier's note that /authorize error redirects carry no iss: none reach the client. go-oauth2's ValidationAuthorizeRequest returns a nil request with every error, so redirectError returns it and the connector answers 400 itself. On a first /authorize, userOf never errors: it redirects to GitHub or answers 503 (connector/oauth.go:282-290). Every redirect to the client's redirect_uri comes from /consent, which wraps issWriter. No change needed. Revisit if userOf gains an error return.
