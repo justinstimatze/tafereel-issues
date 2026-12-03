@@ -1,4 +1,0 @@
-0ee8029b6030373449e56a984a0f461c
-- [ ] tafereel claim -h lists -scope and -ttl and not flags claim never reads, under a test red when help prints every flag
-- [ ] every flag a dispatch case reads is common or names one of that case's verbs in its usage prefix, under an AST test red when a verb is dropped from a prefix
-- [ ] claim -h line count measured against 213 before
