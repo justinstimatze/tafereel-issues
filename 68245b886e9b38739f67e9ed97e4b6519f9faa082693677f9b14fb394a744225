@@ -1,5 +1,0 @@
-8fec8e8098bd535abb9fd472fa2c184e
-- [x] a client named by its metadata document's URL signs in and gets a token, and one whose document names another URL or sits on a private address is refused, under contract-named tests each red under its mutant · commit:9ac6f853ae9a585eebf6fcb9b6ce2e7573ed04f7
-- [x] every authorization redirect carries iss and the metadata advertises it and client metadata documents, tested · commit:9ac6f853ae9a585eebf6fcb9b6ce2e7573ed04f7
-- [x] a test reads both discovery documents and the 401 from /mcp with its resource_metadata · commit:9ac6f853ae9a585eebf6fcb9b6ce2e7573ed04f7
-- [x] README names https://<host>/mcp as the connector URL and DESIGN.md says how clients register · commit:9ac6f853ae9a585eebf6fcb9b6ce2e7573ed04f7
