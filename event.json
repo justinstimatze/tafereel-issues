@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"snapshot-temp-files-cleaned","fence":1,"ref":"commit:c2cda5edbf40cd10579c09fd786629fbeb3b25bf","texts":{"text":"724d120f1aae1094ec6cd50f790003ed5dce7208680a6316eba567f0cb0ce0b4"}}
+{"v":1,"kind":"patch","task":"snapshot-temp-files-cleaned","section":"done-when","base":"18e81b761079bfca58c734436597bb0e5fbc565b","fence":1,"texts":{"text":"6ef1d2773c83bb76b1c62deb46c3f4ab8223198da5091fad525b94fb94401c38"}}
