@@ -1,0 +1,3 @@
+e64dc08a14e03bda36207075a44928d4
+- [x] tafereel mcp serves a static ui:// page showing decisions waiting and recently shipped, linked from tafereel_export, with nothing added to go.mod; a test reads the resource back · commit:83052f4
+- [ ] the page renders in Claude Desktop or in claude.ai through the connector, recorded as evidence
