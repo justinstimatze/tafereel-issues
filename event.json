@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-multi-workspace","fence":2,"ref":"commit:2ef80b45a6387eed762ae68945c97064d9167a0a","texts":{"text":"90d02b7dad9c7b8502782befccdc99086bc78e3eb6e2b933d0b4a4bc2243ad45"}}
+{"v":1,"kind":"patch","task":"connector-multi-workspace","section":"done-when","base":"b3800bb1314ddd2ba939097346d4c2b3c5401090","fence":2,"texts":{"text":"0f7adecc0900a357a99589b7ff35a0a71bbedfa833c95613026b7f729e5ab1de"}}
