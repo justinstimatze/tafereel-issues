@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"snapshot-temp-files-cleaned","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"snapshot-temp-files-cleaned","fence":1,"ref":"commit:31579a44cccec66d47ec290279fdb65770bfac8a","texts":{"text":"39c1aa6ea2b042a6b9ffa0980ae4df0673fe047a3bd4d3c3d6834e032111b8c0"}}
