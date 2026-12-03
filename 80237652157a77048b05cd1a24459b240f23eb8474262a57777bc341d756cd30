@@ -1,0 +1,2 @@
+0d020213b008a7347750f60c3980789c
+On Justin's answer (A-460): line 5 now allows dependabot's PR branches, line 6 drops the homepage, tafereel-issues has topics, and lines 1 and 8 cite the squash 6c5fd16 in place of pre-squash commits. A verifier passes accept_rewrite for lines 4, 5 and 6, each approved by Justin (A-429, A-460).
