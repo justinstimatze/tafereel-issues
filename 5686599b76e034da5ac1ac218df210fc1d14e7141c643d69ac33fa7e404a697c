@@ -1,2 +1,0 @@
-6b0506c45e71c5d9ae80841465090be3
-A squashed change that main edited over before verify conflicts and reads as off main, and its evidence still blocks Done, because evidence cannot be withdrawn. The worker has no way to say a commit it cited is superseded by another.

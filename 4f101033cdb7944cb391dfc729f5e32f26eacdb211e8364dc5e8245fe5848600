@@ -1,0 +1,3 @@
+7ce5c4344efc60a570ba31a4d9f163dc
+- [ ] a cold fold of a 5,000-task copy peaks lower than before, measured before and after and recorded as evidence
+- [ ] the fold's output is byte-identical to the old fold on the same events, tested

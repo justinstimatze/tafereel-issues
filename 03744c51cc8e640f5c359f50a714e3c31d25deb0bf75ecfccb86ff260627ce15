@@ -1,0 +1,2 @@
+64af3da9929c1f55d84a79bea29d4ebf
+A full fold holds the text of every task, finished ones included, until it ends (46 MB of live heap on a 5,700-task copy), so a cold start's memory still grows with history. Read texts by blob as the fold needs them.
