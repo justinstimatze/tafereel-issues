@@ -1,0 +1,4 @@
+93540cce140f2eee78bcf52ce1c68bc2
+- [x] evidence citing commit:<owner>/<repo>@<sha> is checked by the gate against that repository and refused, naming why, when the commit is absent there · commit:0adb2b1ff58f74c65e5aa530d17cb2e67093afd4
+- [x] verify and landed treat such a commit as on main only when it is reachable from that repository's default branch; a contract-named test turns red without it · commit:cfa5dffbaba2f1abf3d33af0902267de678ce3d5
+- [x] DESIGN.md states which repositories a workspace may cite and how they are reached · commit:cfa5dffbaba2f1abf3d33af0902267de678ce3d5
