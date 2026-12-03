@@ -1,2 +1,0 @@
-d7ee2107417c57b0efa2861ef2525332
-Ticks restored to the filed wording, each citing the commit; tests named in the evidence. Recorded against d56ff7f on main. Next: a fresh verifier. Dedupe is by commit id, made one per signed event by accepting only the canonical commit and armor encoding (DESIGN.md, Each signed event counts once).
