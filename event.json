@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"no-backdated-events","fence":2,"ref":"commit:369600f03ba3b34c53b455e1e9192446c58a62dc","texts":{"text":"cdcd0369b48d304485bc892e0b3e1112a937c2ebcf0e3cb497bc2009a66bdc79"}}
+{"v":1,"kind":"status","task":"no-backdated-events","fence":2,"status":"Backlog"}
