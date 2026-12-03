@@ -1,5 +1,0 @@
-076ebf1c250d4c149b818153cdb10554
-- [ ] two fleets' scopes that differ only in case, surrounding space or a trailing slash raise a tangle, shown by a test that goes red without the normalizing
-- [ ] next accepts scopes on the CLI and over MCP, and a tangle it causes shows in both pulses, shown by a test
-- [ ] a claim or next that starts a tangle names it in its reply, shown by a test
-- [ ] DESIGN.md says how scopes are compared and that next takes them
