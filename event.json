@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"commit-ref-names-its-repo","fence":2,"ref":"commit:0adb2b1ff58f74c65e5aa530d17cb2e67093afd4","texts":{"text":"77dd7a1386b7461af6e527a8e5cca3ad8ca003ee1a5510eba684a3734bbc0307"}}
+{"v":1,"kind":"patch","task":"commit-ref-names-its-repo","section":"done-when","base":"0ac053a08c97b133769ce31d0f901c837e8a41ab","fence":2,"texts":{"text":"837190c3c4434c3e41e02f0965748408e3035c89bce7af845297c5511c3bd2ce"}}
