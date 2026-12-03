@@ -1,2 +1,0 @@
-250317aeb1629b85219bb4b545634915
-Ticks restored to the filed wording, each citing the commit; tests named in the evidence. Recorded against b73518d on main. Next: a fresh verifier. Repair for a named rollback is in DESIGN.md (A clone never takes the remote's word that history went backwards).

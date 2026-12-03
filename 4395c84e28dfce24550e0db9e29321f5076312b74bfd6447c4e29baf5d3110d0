@@ -1,0 +1,4 @@
+ecb5fbda3a6a5048b7750c0fe27459b2
+- [x] two lane refs at one tip count each event once · commit:d56ff7f
+- [x] a re-armored copy of a signed event (extra blank line, trailing bytes) is refused by sshsig verification · commit:d56ff7f
+- [x] a lane ref outside <agent>/<digits> or <agent>/text is ignored and named · commit:d56ff7f
