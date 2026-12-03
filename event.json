@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"verb-help-shows-its-flags","fence":1,"ref":"commit:e8ea5bbb3b77e46498fd646a199a91858b6fb117","texts":{"text":"e39bd0b058b52df48a64c565c6925280860a3c5740c2fd66c357556f297ab696"}}
+{"v":1,"kind":"patch","task":"verb-help-shows-its-flags","section":"done-when","base":"157835d9dc56f3f52a7a75cb822e1615596543e2","fence":1,"texts":{"text":"a728f81d8128eb90dc9861efd85577aa8da6e45f24f2ad11fe8efc4a5848a177"}}
