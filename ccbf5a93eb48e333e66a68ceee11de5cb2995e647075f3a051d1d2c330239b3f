@@ -1,0 +1,4 @@
+1a57e8fa77f0415d140587a712c5fcc7
+- [x] two lane refs at one tip count each event once (TestTwoLaneRefsAtOneTipCountEachEventOnce) · commit:d56ff7f
+- [x] a re-armored copy of a signed event (extra blank line, trailing bytes) is refused by sshsig verification (TestAReArmoredCopyOfASignedEventIsRefusedAndNamed) · commit:d56ff7f
+- [x] a lane ref outside <agent>/<digits> or <agent>/text is ignored and named (TestALaneRefOutsideAgentEpochOrTextIsIgnoredAndNamed) · commit:d56ff7f

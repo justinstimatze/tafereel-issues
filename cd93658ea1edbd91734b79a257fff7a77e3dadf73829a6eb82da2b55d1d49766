@@ -1,4 +1,0 @@
-2b97f0fd5890ca33d7ff31b305e32f8d
-- [x] a policy reset to an older signed version is refused and named, and the revoked agent stays revoked (TestAPolicyResetToAnOlderSignedVersionIsRefusedAndTheRevokedAgentStaysRevoked) · commit:b73518d
-- [x] an objective rolled back to a bigger budget is refused (TestAnObjectiveRolledBackToABiggerBudgetIsRefused) · commit:b73518d
-- [x] a lane, claim or done ref deleted on the remote stays in the clone and the sync says so (TestALaneClaimOrDoneRefDeletedOnTheRemoteStaysInTheCloneAndTheSyncSaysSo) · commit:b73518d
