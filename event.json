@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"events-counted-once","fence":1,"ref":"commit:d56ff7f7d1eeaf0bf93ac2a2c6de7dfefb9eb6c9","texts":{"text":"a7aa0083fd33869af69f5d7c5ea431b11863b57a18970c5d9a281e4f1ef061c9"}}
+{"v":1,"kind":"status","task":"events-counted-once","fence":1,"status":"Backlog"}
