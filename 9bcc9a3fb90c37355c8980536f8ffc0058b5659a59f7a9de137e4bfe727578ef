@@ -1,5 +1,0 @@
-0f0d53ae835a396e32651a14a03c8973
-- [x] an event dated before its lane parent is ignored and named (TestAnEventDatedBeforeAnEarlierEventInItsLaneIsDroppedAndNamed) · commit:369600f
-- [x] an event dated beyond now plus the skew does not count until then (TestAnEventDatedAheadOfTheReadersClockCountsOnlyOnceThatTimeComes) · commit:369600f
-- [x] a fenced holder's backdated evidence does not count (TestAReapedHoldersEvidenceWrittenAfterTheReapDoesNotCountWhateverItsDate) · commit:369600f
-- [x] a retired agent's events after its cutoff commit do not count whatever their date (TestARetiredAgentsEventsAfterItsCutoffDoNotCountWhateverTheirDate) · commit:369600f
