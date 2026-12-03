@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"public-release-sweep","section":"done-when","base":"78e13020157ea4227d3f4d47917a4442c499fc5e","fence":3,"texts":{"text":"aed21f672cccbdff0d5519eca401404e73e2f1f087a5c0dc78c927d31c0b27a8"}}
+{"v":1,"kind":"status","task":"public-release-sweep","fence":3,"status":"Backlog"}
