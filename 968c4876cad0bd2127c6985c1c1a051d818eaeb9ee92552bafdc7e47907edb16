@@ -1,0 +1,2 @@
+52b43259543d5884f2efc2a24fcc7a21
+Evidence and ticks recorded against b73518d on main. Next: a fresh verifier. Repair for a named rollback is in DESIGN.md (A clone never takes the remote's word that history went backwards).
