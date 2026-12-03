@@ -1,0 +1,5 @@
+505d66d76e4822f51e8baa2a68c60fb1
+- [x] DESIGN.md is under 60 KB, with no notes on tafereel's own evolution and every outside citation kept: 60,718 bytes (59.3 KiB) by wc -c; Prior art citations kept · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
+- [x] each rule removed from DESIGN.md is named in the commit message with the test that holds it, or moved: named with tests in the doc cut's message (archive branch public-2026-12, da55a3e); unbuilt designs moved to "Designed, not built" · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
+- [x] README.md and the docs/ guides get the same pass: README quickstart and joining guide commands run as written · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
+- [x] the resection report's drift rows are settled in the docs or filed as tasks: budget 0 and patch debits stated under Objectives · commit:2ef80b45a6387eed762ae68945c97064d9167a0a
