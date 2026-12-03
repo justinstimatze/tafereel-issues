@@ -1,2 +1,0 @@
-d75b59882d7196abdbaf131edadf9706
-Line 4 reworded on Justin's answer (A-429) from "commit count reads back 1" to "one root commit, the squash", and ticked; evidence shows rev-list --max-parents=0 origin/main is only 6c5fd16. All 9 lines ticked. The verifier must pass accept_rewrite, judging line 4's new wording against Justin's answer.
