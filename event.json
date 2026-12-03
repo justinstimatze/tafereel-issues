@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"next-verify-offer-counts-as-holding","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"next-verify-offer-counts-as-holding","fence":1,"ref":"commit:bfe503bd7c141a571a840ecb6778dbd1bdddb3f3","texts":{"text":"4cd615eab6e8811a183fd31784e064891dc56ab65316357f02ae68067cc79212"}}
