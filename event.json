@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-mcp-2026-07-28","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"connector-mcp-2026-07-28","fence":1,"ref":"commit:9ac6f853ae9a585eebf6fcb9b6ce2e7573ed04f7","texts":{"text":"bee52528a9d926165ce72483d81f22e5e8962996623f6a41c2edd23271b272e4"}}
