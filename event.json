@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"lease-chain-checked-on-read","ref":"commit:092f31f","texts":{"text":"1d95d4fd7d8fad35bf2f6c63776efcbb9615735270d80dd841a35c1e7040c0ea"}}
+{"v":1,"kind":"file","task":"next-verify-offer-counts-as-holding","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"566f76b15f6ad4f5057d5be98761542ba70506f6fde22505b770ee320f804b10","sections.spec":"91c74928e9344f51351e248c47564708b7ab13608f8627554da3aae4eb1816f1"}}
