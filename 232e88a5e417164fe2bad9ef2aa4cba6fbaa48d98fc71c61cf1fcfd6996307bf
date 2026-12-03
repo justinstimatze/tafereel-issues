@@ -1,4 +1,0 @@
-f9ca69e20fb2815aa532facc26d31fc5
-A commit: citation can name a repository tafereel has no checkout of
-
-A fleet whose work lands in a repository other than the one tafereel's -code checkout points at cannot cite commit:<sha>: the gate fetches origin, does not find the commit, and refuses with ErrBadRef. Its agents fall back to pr: links or untyped evidence marked as not checked, so every close in that repository rests on a weaker citation than the rest of the fleet's. Let a citation name its repository, e.g. commit:<owner>/<repo>@<sha>, and check it through a fetched mirror of that repository or the forge API (through gh, as internal/derive already does). Decide which repositories a workspace may cite (a policy list, or any the reader's token can read), what 'on main' means for landed and verify there, and keep commit:<sha> meaning the -code checkout. No network on the hook hot path.
