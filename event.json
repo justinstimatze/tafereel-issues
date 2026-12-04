@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"secrets-refused-in-text","section":"done-when","base":"25c5b079509b3bb7737013f359db2542d460eaa6","fence":1,"texts":{"text":"88749fd8bfdae193e55abff2292e3ba5a0193142f817e77bf7d6a8394ff718c6"}}
+{"v":1,"kind":"status","task":"secrets-refused-in-text","fence":1,"status":"Backlog"}
