@@ -1,0 +1,4 @@
+4817abca6a5b4ebdd06ca74f0655805d
+- [ ] a task whose assignee is a member with a Linear alias pushes that user as the issue's assignee, shown by a test against the recorded fixture
+- [ ] a member with no matching Linear user is skipped with a note naming the task, and nothing else in the push changes, shown by a test
+- [ ] an assignee cleared in tafereel clears it in Linear on the next push, shown by a test
