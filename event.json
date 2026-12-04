@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"connector-writes","section":"done-when","base":"897fa8d6ccf9ee52c1fea10c5b7ee29eb86898e2","fence":1,"texts":{"text":"02a394e0a804f3d4a75453a486717062c208024ebfbbbcef8641c8ae80931913"}}
+{"v":1,"kind":"evidence","task":"connector-writes","fence":1,"ref":"run:47237394332","texts":{"text":"a108de44ff122ae1e6b9ac8ad4c8f848c9464438a50a568f6a53e98d803f7446"}}
