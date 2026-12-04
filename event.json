@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"connector-writes","fence":1,"texts":{"text":"f28007452fb4d11ffa368a21ac217396fd2324752bb7c76db5f10d47581e9306"}}
+{"v":1,"kind":"file","task":"linear-push-assignee","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"28a55aecf90a3c55ad5c87ad7d26d7aad0e82f69dd75adce61561ee9d379d3f5","sections.spec":"e1a1065d3c2afdefcc951f756f571f00e15b30c940d50be2f0a7490df94a5726"}}
