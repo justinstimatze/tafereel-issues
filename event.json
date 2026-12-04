@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"spine-answer-from-chat","fence":1,"ref":"commit:85121ce","texts":{"text":"f8cd66283c0e521435e01d604ed12f88db3dbdff1ae9c01900769258b8bf3f1b"}}
+{"v":1,"kind":"patch","task":"spine-answer-from-chat","section":"done-when","base":"6d0c00326210080ff669d42221d24d490f1c1b1c","fence":1,"texts":{"text":"6de7d082a1ce07cee1d1d90ee7afdde3c70559c62c5784fc39a672af127c3f06"}}
