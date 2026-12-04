@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"stall-reasons-on-release","fence":1,"ref":"commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4","texts":{"text":"ecaeea84590c7037be80c4bbfeaf4b61e4b9af913c1f60aae4a7ee70032aba91"}}
+{"v":1,"kind":"patch","task":"stall-reasons-on-release","section":"done-when","base":"0992a14f920b671b60d2d449b269d24f5eac316c","fence":1,"texts":{"text":"8e3a3a8c7d3913e8ddb4d34a8d891b3872635a8809a109e698867d1a28179b45"}}
