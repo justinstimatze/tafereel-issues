@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"secrets-refused-in-text","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"secrets-refused-in-text","fence":1,"ref":"commit:27251fadb70602aaeb6f1661e9e1b9951fc996ae","texts":{"text":"dc024df0e7c64ca04def385a541c82fbec851f475fee7d8efba02521ff3fbe85"}}
