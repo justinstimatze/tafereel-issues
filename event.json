@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"spine-answer-from-chat","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"a75367f44f2f0446d10599083016d388ca630323ddc660146bc050245931e875","sections.spec":"14a1d82951cc73e7f7b4a7e678ca7444acea73c6f81ef06e8a32234a7e9e78fc"}}
+{"v":1,"kind":"ask","task":"spine-answer-from-chat","to":"justin","texts":{"text":"a746bcf3767f7320736068db470857cb3515bafece2be7b5c00679bfa802a8b6"}}
