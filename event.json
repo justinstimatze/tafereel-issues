@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"release-spend-counted-twice","fence":1,"ref":"commit:727505a7186d4a7e1e3dbe1e1051acfee381bf38","texts":{"text":"0b79fe55e8e1949cfb4f598cab70c5956a29d7736e71d20f2dd78d74115dcd8e"}}
+{"v":1,"kind":"patch","task":"release-spend-counted-twice","section":"done-when","base":"8d4628fec723b2dcd3bef0334112ef815f13bb15","fence":1,"texts":{"text":"eb89cacd0b38be44efc1df5cfa755af1c2e89e401a894c18b1e83c2deed978e4"}}
