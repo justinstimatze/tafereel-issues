@@ -1,2 +1,0 @@
-4fd7032a3bb8265d3374a6ff0da06b64
-When the connector invalidates a chat's sign-in (a deploy that changes what a grant covers, or a revoked token), claude.ai does not offer to sign in again: the person has to delete the custom connector and add it back. Find what claude.ai expects to start a fresh sign-in (the 401 and its WWW-Authenticate resource_metadata, an invalid_token error code, refresh-token handling) and make an invalidated sign-in lead to a reconnect prompt.
