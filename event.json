@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-reconnect-without-reinstall","fence":1,"ref":"commit:4fa9283a563325c1cbbc1ab568258afa1ae6cac4","texts":{"text":"07e93e93ba33e76a1a7516fbbfe79d4ca820928ce5277af35ce1edd6b9be21fa"}}
+{"v":1,"kind":"patch","task":"connector-reconnect-without-reinstall","section":"done-when","base":"fb4ea75e1b5fbf0a86727068e3d419b55764b8c8","fence":1,"texts":{"text":"2af29d67bafe79ae6325451463d64ab0ee5a63c875b757494dc4c1e229288e5f"}}
