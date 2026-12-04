@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"release-spend-counted-twice","ref":"commit:dba3e17a6e7a87f080d0b8cd137f2874da943e2b","texts":{"text":"db2bab1373ab16576bdc3c2bbe5efe7df1d96de15c7e99795a5a53894600c4b7"}}
+{"v":1,"kind":"file","task":"connector-reconnect-without-reinstall","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"f44d4bd75053f4ca1181beecb43cfabc9ffc25617a6fdf1357e9e811e79a53a9","sections.spec":"81798f5471688e1a379b95284ee133a4133b3bee807c887a4ee4e90e2c3f15b3"}}
