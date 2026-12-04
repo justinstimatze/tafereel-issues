@@ -1,0 +1,5 @@
+7b9d5cbae2545229af163d6378cb295b
+- [ ] a comment, evidence, handoff, question or section holding any listed secret kind is refused, naming the kind and field but not the value, shown by a test per kind
+- [ ] the same secret base64-wrapped is refused, shown by a test
+- [ ] ordinary text that looks close (a commit sha, a uuid, a short sk- word) passes, shown by a test
+- [ ] the CLI and the MCP server both refuse, since the check is in internal/gate
