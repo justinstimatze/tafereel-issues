@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"connector-reconnect-without-reinstall","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"f44d4bd75053f4ca1181beecb43cfabc9ffc25617a6fdf1357e9e811e79a53a9","sections.spec":"81798f5471688e1a379b95284ee133a4133b3bee807c887a4ee4e90e2c3f15b3"}}
+{"v":1,"kind":"status","task":"connector-reconnect-without-reinstall","fence":1,"status":"In Progress"}
