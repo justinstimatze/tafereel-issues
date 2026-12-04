@@ -1,2 +1,0 @@
-5d0a11deac35e97940313945952ed14b
-Follow-up: the first fix remembered the written spend only in the running server, so a retry from a restarted server double-counted. The spend evidence now names its lease epoch ("spend reported at release, lease epoch N") and release looks for that text on the task before writing. TestARetriedReleaseCountsItsSpendOnce retries stint 2 from a fresh server; mutants killed: skip removed, epoch dropped from the text. Full and connector suites green.

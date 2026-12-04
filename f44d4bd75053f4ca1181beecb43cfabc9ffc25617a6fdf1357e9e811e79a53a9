@@ -1,0 +1,3 @@
+50f4252f4b747cc1223b3f3ef33e6179
+- [ ] a chat whose sign-in the connector invalidated reconnects from the chat itself, without removing the connector, checked live in claude.ai
+- [ ] the cause is named in the evidence, with the response the connector now sends
