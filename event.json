@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-writes","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"connector-writes","fence":1,"ref":"commit:a1dca2a","texts":{"text":"4ac9494f3966090fbf082515feac46f5e2b02c8ae3e34a0af2a9051a2a8a9aa6"}}
