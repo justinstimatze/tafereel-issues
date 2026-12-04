@@ -1,4 +1,0 @@
-4dad99218a6588aece4ebb6a5a3a8cc8
-- [ ] a person's pulse lists, per objective, shipped, in progress, stuck and waiting-on-you, with no per-agent movement lines, by a contract-named test
-- [ ] an agent's pulse is unchanged, by the existing pulse tests
-- [ ] a hosted chat's first answer to 'what's happening?' on the dogfood workspace reads as plain language, checked live in claude.ai
