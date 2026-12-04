@@ -1,0 +1,2 @@
+5712433173bc95ba929dc5619f8cbb20
+Fixed in internal/mcpserver/server.go release(): the server keeps the (task, lease epoch, cost) of the release spend it wrote and skips writing it again on a retry. Check first: TestARetriedReleaseCountsItsSpendOnce in internal/mcpserver/spend_test.go, and that the second stint is still counted. Ready to verify.
