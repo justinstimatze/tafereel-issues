@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"release-spend-counted-twice","fence":1,"texts":{"text":"bb6a0482a6d581f4cfe3f5f5fc706b11152d3f2f6f0fde6401385eead5defb95"}}
+{"v":1,"kind":"evidence","task":"release-spend-counted-twice","ref":"commit:dba3e17a6e7a87f080d0b8cd137f2874da943e2b","texts":{"text":"db2bab1373ab16576bdc3c2bbe5efe7df1d96de15c7e99795a5a53894600c4b7"}}
