@@ -1,1 +1,1 @@
-{"v":1,"kind":"close","task":"scratch-stall-reason-check","outcome":"obsolete","texts":{"text":"cf4462d23d60ac902311fb04447433dc67bf21203d08c39af079bc6fb3dd5277"}}
+{"v":1,"kind":"evidence","task":"stall-reasons-on-release","fence":1,"ref":"commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4","texts":{"text":"ecaeea84590c7037be80c4bbfeaf4b61e4b9af913c1f60aae4a7ee70032aba91"}}
