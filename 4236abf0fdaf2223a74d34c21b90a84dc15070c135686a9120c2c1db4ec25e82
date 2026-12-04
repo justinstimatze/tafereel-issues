@@ -1,0 +1,2 @@
+e9b97594e93ce8eb15fba4d7df2e55b8
+Fix deployed (commit 4fa9283): a refused token's refresh now fails with invalid_grant instead of minting another refused token. Cause line ticked. Left: the live line. It needs a person in claude.ai the next time the connector invalidates a sign-in; check that the chat offers to connect again on its own.

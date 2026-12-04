@@ -1,3 +1,0 @@
-788dad1620d3b466c4937bc11cccbe56
-- [ ] a chat whose sign-in the connector invalidated reconnects from the chat itself, without removing the connector, checked live in claude.ai
-- [x] the cause is named in the evidence, with the response the connector now sends · commit:4fa9283a563325c1cbbc1ab568258afa1ae6cac4
