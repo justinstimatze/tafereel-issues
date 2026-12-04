@@ -1,2 +1,0 @@
-867b32926fe1325a13190546f3bc7ac5
-Live run: claude.ai chat called tafereel_whoami, the -limited grant for connector@justin was run as the person, dev@justin asked Q1, the chat found it through the pulse and the person answered "supermoon" through the connector (signed connector@justin). The asker's pulse did not show the answer until commit 85121ce; with it, `tafereel pulse` as dev@justin prints "Q1 on Scratch task… answered by connector@justin: supermoon". Test TestTheAskerIsShownTheAnswerToItsQuestionOnce, three mutants killed.
