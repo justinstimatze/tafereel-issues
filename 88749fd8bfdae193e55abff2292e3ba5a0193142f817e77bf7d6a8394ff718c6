@@ -1,5 +1,0 @@
-c48d9125ae787ec0493995ec86197771
-- [x] a comment, evidence, handoff, question or section holding any listed secret kind is refused, naming the kind and field but not the value, shown by a test per kind · commit:27251fadb70602aaeb6f1661e9e1b9951fc996ae
-- [x] the same secret base64-wrapped is refused, shown by a test · commit:27251fadb70602aaeb6f1661e9e1b9951fc996ae
-- [x] ordinary text that looks close (a commit sha, a uuid, a short sk- word) passes, shown by a test · commit:27251fadb70602aaeb6f1661e9e1b9951fc996ae
-- [x] the CLI and the MCP server both refuse, since the check is in internal/gate · commit:27251fadb70602aaeb6f1661e9e1b9951fc996ae

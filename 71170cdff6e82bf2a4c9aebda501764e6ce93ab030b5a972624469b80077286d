@@ -1,0 +1,2 @@
+e2ec0b62b593850cfadf69991b86e9ff
+Built in commit 27251fa: wider keyShaped, base64 rescan, and the batch path now checked. All four done-when lines ticked with that commit. Left for a verifier: confirm CI on main is green for 27251fa and run the four named tests in internal/gate/secrets_kinds_test.go with their mutants. JWT, Bearer and KEY=value are deliberately not refused (DESIGN.md, Deletion bullet).
