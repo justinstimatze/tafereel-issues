@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"connector-reconnect-without-reinstall","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"connector-reconnect-without-reinstall","fence":1,"reason":"needs-person","texts":{"text":"4236abf0fdaf2223a74d34c21b90a84dc15070c135686a9120c2c1db4ec25e82"}}
