@@ -1,0 +1,4 @@
+6783661a37178930a8992052093adfc4
+- [x] a person added with invite comments, answers a question and files a task through the connector without git or keygen, each event signed by their connector-held grant, shown by a test · commit:a1dca2a TestAPersonJoinedByInviteCommentsAnswersAndFilesThroughTheConnector
+- [x] retiring that grant refuses the next write at once, shown by a test · commit:a1dca2a TestRetiringTheConnectorGrantRefusesTheNextWriteAtOnce
+- [x] DESIGN.md says where the connector keeps the keys and what a leak of the box exposes · commit:a1dca2a DESIGN.md "Signing through the connector"
