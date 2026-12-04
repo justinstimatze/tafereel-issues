@@ -1,0 +1,5 @@
+0a8bb0cadfaa76603b9df03df1c3998a
+- [ ] release and handoff accept a reason from the fixed list and refuse any other, from both the CLI and MCP, shown by a test
+- [ ] a reaped lease records lease-expired, shown by a test
+- [ ] stats counts stalls by reason over its window, and the brief names the last reason, shown by tests
+- [ ] the MCP tool list stays inside its token budget (TestTheToolListStaysInsideItsTokenBudget)

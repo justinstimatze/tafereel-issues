@@ -1,5 +1,0 @@
-6ffc6f0c6e4fb86a0930efa966b296e7
-- [ ] filing a task whose title normalises to an open task's under the same objective is refused, naming that task, shown by a test
-- [ ] the same title under another objective, or matching only a done or closed task, files, shown by a test
-- [ ] allow-duplicate files it anyway, from both the CLI and MCP, shown by a test
-- [ ] the MCP tool list stays inside its token budget (TestTheToolListStaysInsideItsTokenBudget)
