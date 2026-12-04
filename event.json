@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"release-spend-counted-twice","section":"done-when","base":"8d4628fec723b2dcd3bef0334112ef815f13bb15","fence":1,"texts":{"text":"eb89cacd0b38be44efc1df5cfa755af1c2e89e401a894c18b1e83c2deed978e4"}}
+{"v":1,"kind":"status","task":"release-spend-counted-twice","fence":1,"status":"Backlog"}
