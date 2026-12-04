@@ -1,3 +1,0 @@
-54375f1abcb2e1756899aa402b2b6f35
-- [ ] a process holding only an agent key and no GitHub login reads a workspace's pulse and search, by a contract-named test or a measured live run
-- [ ] the chosen path and the one not taken are written in DESIGN.md with the reason
