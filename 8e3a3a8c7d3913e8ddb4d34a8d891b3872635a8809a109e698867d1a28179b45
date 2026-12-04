@@ -1,0 +1,5 @@
+d7381926ca6299fc5eaa54be29c36552
+- [x] release and handoff accept a reason from the fixed list and refuse any other, from both the CLI and MCP, shown by a test · commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4
+- [x] a reaped lease records lease-expired, shown by a test · commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4
+- [x] stats counts stalls by reason over its window, and the brief names the last reason, shown by tests · commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4
+- [x] the MCP tool list stays inside its token budget (TestTheToolListStaysInsideItsTokenBudget) · commit:f1e5b5a4d65aa3a872128866f4d1619fd5a65da4
