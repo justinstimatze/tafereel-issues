@@ -1,0 +1,2 @@
+fbdd5bb6d365cbb7b4a4b13ce7f358af
+The MCP server remembers the release spend it wrote for (task, lease epoch, cost) and skips writing it again on a retry. TestARetriedReleaseCountsItsSpendOnce (internal/mcpserver/spend_test.go): a release refused for a bad reason after its spend landed, then retried, leaves stats at 3000 tokens/$0.10; a second claim and release brings it to 6000/$0.20. Mutants killed: skip removed, epoch dropped from the key, written spend not recorded. go test -p 1 ./... and the connector suite green.
