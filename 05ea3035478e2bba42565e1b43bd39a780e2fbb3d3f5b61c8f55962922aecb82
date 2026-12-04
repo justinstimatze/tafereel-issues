@@ -1,0 +1,4 @@
+f13feadf2f4384fc7691d586a3e0e8c9
+- [ ] a bot process writes an answer signed as a person through a limited key it holds, and the fold shows that person as the answerer, by a contract-named test
+- [ ] a write through a person with no grant is refused with a message naming the grant line, the same text the connector shows, by a test
+- [ ] docs/building-views.md or a new guide says how a bot front door holds keys and what it must never do (close, set status or fields)
