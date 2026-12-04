@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-writes","fence":1,"ref":"commit:a1dca2a","texts":{"text":"4ac9494f3966090fbf082515feac46f5e2b02c8ae3e34a0af2a9051a2a8a9aa6"}}
+{"v":1,"kind":"patch","task":"connector-writes","section":"done-when","base":"897fa8d6ccf9ee52c1fea10c5b7ee29eb86898e2","fence":1,"texts":{"text":"02a394e0a804f3d4a75453a486717062c208024ebfbbbcef8641c8ae80931913"}}
