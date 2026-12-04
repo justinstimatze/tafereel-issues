@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-writes","ref":"commit:be38e2d","texts":{"text":"3b2e041af2f9d514abc2c58cb793d9da83ed1f9ccdae15641022c7b69f9dd94d"}}
+{"v":1,"kind":"file","task":"secrets-refused-in-text","objective":"hardening","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"81df241c413ace912a52b2a3f5a40bc6a6d08f2c684cf5be6164ee3c89806d16","sections.spec":"3ca8745c3ffae3d45050a196a0dfe8bf51e7dd61c60c759a8a6de06220936e5c"}}
