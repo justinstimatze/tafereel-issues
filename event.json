@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"stall-reasons-on-release","section":"done-when","base":"0992a14f920b671b60d2d449b269d24f5eac316c","fence":1,"texts":{"text":"8e3a3a8c7d3913e8ddb4d34a8d891b3872635a8809a109e698867d1a28179b45"}}
+{"v":1,"kind":"status","task":"stall-reasons-on-release","fence":1,"status":"Backlog"}
