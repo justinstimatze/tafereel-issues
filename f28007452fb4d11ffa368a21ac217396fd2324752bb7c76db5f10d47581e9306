@@ -1,0 +1,2 @@
+6b493cd05abb44a8312ecaaabeb73e08
+Built and deployed in a1dca2a, and CI is green. All three done-when lines are ticked with their tests. For the verifier: rerun connector/write_test.go and internal/kernel/member_agent_test.go, and check the DESIGN.md section "Signing through the connector". Still open, and tracked apart from this task: the live run on claude.ai, where the person grants the key whoami shows, answers a question in the chat, and the agent's pulse shows the answer. It waits on the person pasting the grant line.
