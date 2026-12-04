@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"release-spend-counted-twice","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"release-spend-counted-twice","fence":1,"ref":"commit:727505a7186d4a7e1e3dbe1e1051acfee381bf38","texts":{"text":"0b79fe55e8e1949cfb4f598cab70c5956a29d7736e71d20f2dd78d74115dcd8e"}}
