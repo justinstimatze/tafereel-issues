@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"linear-push-assignee","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"28a55aecf90a3c55ad5c87ad7d26d7aad0e82f69dd75adce61561ee9d379d3f5","sections.spec":"e1a1065d3c2afdefcc951f756f571f00e15b30c940d50be2f0a7490df94a5726"}}
+{"v":1,"kind":"evidence","task":"connector-writes","ref":"commit:be38e2d","texts":{"text":"3b2e041af2f9d514abc2c58cb793d9da83ed1f9ccdae15641022c7b69f9dd94d"}}
