@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"connector-writes","fence":1,"ref":"run:47237394332","texts":{"text":"a108de44ff122ae1e6b9ac8ad4c8f848c9464438a50a568f6a53e98d803f7446"}}
+{"v":1,"kind":"status","task":"connector-writes","fence":1,"status":"Backlog"}
