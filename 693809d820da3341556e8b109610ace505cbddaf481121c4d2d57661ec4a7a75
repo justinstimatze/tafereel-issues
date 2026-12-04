@@ -1,0 +1,2 @@
+22623d1e728c336006ef321b8ee44c13
+A service such as a team's chat bot needs to read a workspace (pulse, search, brief, export) to answer people, but it has no GitHub login, so it cannot sign in to the connector, and holding a clone plus a pinned tafereel build in its image is heavy. Give a service a read path: either a read-only connector token issued to an enrolled agent key (no GitHub), or a documented clone-and-read recipe with a read-only deploy key and the binary, whichever is smaller. Reads only; writes go through bot-front-door-signs-as-person.
