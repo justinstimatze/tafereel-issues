@@ -1,1 +1,1 @@
-{"v":1,"kind":"handoff","task":"connector-reconnect-without-reinstall","fence":1,"reason":"needs-person","texts":{"text":"4236abf0fdaf2223a74d34c21b90a84dc15070c135686a9120c2c1db4ec25e82"}}
+{"v":1,"kind":"file","task":"spine-answer-from-chat","objective":"no-local-binary","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"a75367f44f2f0446d10599083016d388ca630323ddc660146bc050245931e875","sections.spec":"14a1d82951cc73e7f7b4a7e678ca7444acea73c6f81ef06e8a32234a7e9e78fc"}}
