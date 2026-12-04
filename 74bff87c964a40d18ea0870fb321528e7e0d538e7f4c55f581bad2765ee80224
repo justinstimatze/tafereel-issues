@@ -1,4 +1,0 @@
-b37ec08b318ad9cbc9f28d17b9378126
-- [ ] an objective update with a health from a fixed list folds deterministically and the newest one is in the export, by a contract-named, mutation-checked test
-- [ ] the board page and a person's pulse show the newest update's health and first line
-- [ ] export.schema.json and DESIGN.md say what an update is
