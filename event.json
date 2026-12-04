@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"secrets-refused-in-text","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"secrets-refused-in-text","fence":1,"texts":{"text":"71170cdff6e82bf2a4c9aebda501764e6ce93ab030b5a972624469b80077286d"}}
