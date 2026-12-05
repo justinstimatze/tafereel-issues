@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-slack","fence":1,"status":"In Progress"}
+{"v":1,"kind":"evidence","task":"notify-slack","fence":1,"ref":"commit:5b91ff7","texts":{"text":"2098f16ce0404f2e1a3d00987bd7e906749610cf7b814fe7a4e5fae028d7801e"}}
