@@ -1,4 +1,0 @@
-7393b91d52e77e6cd98d5eb1b8eaf1dd
-- [ ] notify posts a question and a decision to a Slack webhook once each, mentioning the person, and posts nothing that only informs, by a contract-named, mutation-checked test
-- [ ] the webhook URL is a secret: never in an error, never in a child's environment
-- [ ] DESIGN.md, docs/coming-from-linear.md and the changelog say how to set it up
