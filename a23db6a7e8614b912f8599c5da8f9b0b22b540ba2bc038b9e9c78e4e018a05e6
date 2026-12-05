@@ -1,4 +1,0 @@
-cbae54f88ac427615a01e6d6dd4158af
-- [x] an objective update with a health from a fixed list folds deterministically and the newest one is in the export, by a contract-named, mutation-checked test · commit:36d8344 TestAnObjectiveUpdateHasAHealthFromAFixedListAndKeepsItsAuthorAcrossOtherEdits, TestAStatusUpdateOnAnObjectiveReachesTheExportAndThePersonsPulse
-- [x] the board page and a person's pulse show the newest update's health and first line · commit:aa7c3fc checked live in claude.ai: board Objectives row and pulse answer
-- [x] export.schema.json and DESIGN.md say what an update is · commit:36d8344
