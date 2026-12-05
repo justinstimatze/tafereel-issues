@@ -1,0 +1,4 @@
+d3f3dcf73a400d3606919c40bf7d4c0f
+- [x] notify posts a question and a decision to a Slack webhook once each, mentioning the person, and posts nothing that only informs, by a contract-named, mutation-checked test · commit:5b91ff7 TestNotifyPostsWhatNeedsAPersonToSlackOnce
+- [x] the webhook URL is a secret: never in an error, never in a child's environment · commit:5b91ff7 TestGitRunByTafereelSeesNoneOfItsSecrets
+- [x] DESIGN.md, docs/coming-from-linear.md and the changelog say how to set it up · commit:5b91ff7
