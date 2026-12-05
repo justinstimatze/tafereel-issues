@@ -1,1 +1,1 @@
-{"v":1,"kind":"status","task":"notify-slack","fence":1,"status":"Backlog"}
+{"v":1,"kind":"handoff","task":"notify-slack","fence":1,"texts":{"text":"8934500cb244465444c4bcd236efefa8fb0535624378db3f50c540e513df01c8"}}
