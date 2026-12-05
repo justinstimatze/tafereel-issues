@@ -1,2 +1,0 @@
-d17f4fcb345163a089a462c8fcc020eb
-Done-when all ticked (commit 060224f, deployed to the connector, checked live in claude.ai). Verifier: read internal/view/personpulse.go and its test; check the MCP pulse picks PersonPulse only for Personal/ReadOnly/Hosted (internal/mcpserver/server.go pulse) and that the agent path still calls view.Pulse. Shipped counts from the store's last-look file (first look: 7 days). The CLI pulse stays the agent pulse; -person on the CLI was left out because the CLI pulse is the hook's hot path.
