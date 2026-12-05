@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"notify-slack","section":"done-when","base":"9878620d7e53894f1ed78fce6cf4bf8954b0139e","fence":1,"texts":{"text":"35797471b11f5924df39d7a6736bbd1add9d99452151cab067a335c0c2fba7ba"}}
+{"v":1,"kind":"status","task":"notify-slack","fence":1,"status":"Backlog"}
