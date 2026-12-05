@@ -1,4 +1,0 @@
-877ed434c5f62b24fa783394e5b72258
-- [x] a person's pulse lists, per objective, shipped, in progress, stuck and waiting-on-you, with no per-agent movement lines, by a contract-named test · commit:060224f TestAPersonsPulseListsPerObjectiveShippedInProgressStuckAndWaitingOnYou
-- [x] an agent's pulse is unchanged, by the existing pulse tests · commit:060224f view.Pulse untouched; go test -p 1 ./... green
-- [x] a hosted chat's first answer to 'what's happening?' on the dogfood workspace reads as plain language, checked live in claude.ai · run:claude.ai chat 2026-12-05T03:30Z, answer led "Mostly shipping, with one thing waiting on you"
