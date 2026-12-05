@@ -1,2 +1,0 @@
-61393f49343c97f633906e8b3f1cd3c0
-All done-when lines ticked (36d8344, plus aa7c3fc for the board). Scope differs from the spec in one way: a planner posts through the CLI only, since the agent MCP menu sits 62 bytes under its token budget; people and personal agents use objective draft/commit. Verifier: check versionsOf in internal/kernel/objective.go (a planner's version counts only if it differs from the last valid version in update alone) and the forged-version cases in TestAPlannerPostsAnObjectivesStatusUpdateAndNothingElse.
