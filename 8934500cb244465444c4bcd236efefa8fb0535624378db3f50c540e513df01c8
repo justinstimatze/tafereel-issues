@@ -1,0 +1,2 @@
+317d3e6eae547b04a30a6a5483f1230b
+Done-when ticked (5b91ff7). Verifier: read slack.send in cmd/tafereel/notify.go (only question and decision kinds, escaping, mention, URL never echoed) and TestNotifyPostsWhatNeedsAPersonToSlackOnce. Not yet live: the webhook needs a person to create a Slack app in a workspace they pick (asked as A-557). Scripts ready outside the repo: save-slack.sh stores the URL and member id, notify-slack.sh runs notify for the dogfood workspace from cron.
