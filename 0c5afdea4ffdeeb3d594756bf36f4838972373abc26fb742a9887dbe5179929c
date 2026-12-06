@@ -1,0 +1,2 @@
+3c38de9379932d29238a07727a15aa1e
+A commit cited as <owner>/<repo>@<sha> in a repository its objective does not list is refused, and the refusal named only a person's fix (tafereel objective -repos). An agent whose code checkout has the commit can cite it bare as commit:<sha>, which is checked against the checkout; the refusal should say so.
