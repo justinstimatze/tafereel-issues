@@ -1,2 +1,0 @@
-b595cf845a89af9be45b0abbf67517dc
-Removed in commit:c5aad56. tafereel pushes nothing to people; what waits on a person is in their pulse. The ntfy topic, the -exec command and TAFEREEL_NTFY_URL / TAFEREEL_NTFY_TOKEN are gone with the verb.

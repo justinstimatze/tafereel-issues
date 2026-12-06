@@ -1,0 +1,2 @@
+b00109607be17d58c14280975f693e6c
+When an agent claims (or next hands it) a task waiting to be checked that another agent built as its delegate, the lease result says so: the delegate built it and the claimer holds it as its verifier. Without it, an agent that keeps off other agents' delegated work reads the lease as a misroute and releases it with wrong-task.
