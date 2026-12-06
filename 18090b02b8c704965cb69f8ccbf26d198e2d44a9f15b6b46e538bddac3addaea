@@ -1,2 +1,0 @@
-1179cb9c6e4ebd6905c793461873b7eb
-TestACommitInARepositoryTheObjectiveDoesNotListIsRefused asserts the bare commit:<sha> form in the evidence refusal; the old message turns it red. The verify-time message (gate.go) got the same wording with no test of its own. go vet and go test -p 1 ./... green.
