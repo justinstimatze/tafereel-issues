@@ -1,0 +1,2 @@
+eb49d0e94978798562d986d0919386d8
+next -mine offered a task delegated to another agent when its assignee was the claimer's person, because tier() ranked any assigned task as assigned to the claimer. An agent asking for its own work then got a check of another agent's delegated work. Separately, after a release, a client that defers tools listed tafereel_next and tafereel_claim as unloaded and an agent read that as having lost them; the release result should say the full menu is back.
