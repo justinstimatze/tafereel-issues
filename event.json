@@ -1,1 +1,1 @@
-{"v":1,"kind":"file","task":"claim-of-check-says-so","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"7f742d5352f4ecd46deb94c48f8ddad81d68e63a58c4236afd39a20f80dc55b7","sections.spec":"2734e61d69fd37455a4c0394fbfdb1284f1dd78741139659130c2c46830b3084"}}
+{"v":1,"kind":"evidence","task":"claim-of-check-says-so","ref":"commit:cb4f1cc","texts":{"text":"987c9da75069814fa7502440b9d9ce915870b46df22daceff0786a9e6983825f"}}
