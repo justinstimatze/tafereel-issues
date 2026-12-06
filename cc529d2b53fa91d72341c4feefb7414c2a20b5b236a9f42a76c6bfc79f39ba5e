@@ -1,0 +1,4 @@
+450e7c6c9374e2c9fcaea1aadd5a36a5
+- [ ] a patch that cuts a long section to a small fraction of its length is refused without an explicit shrink flag, with the sizes named, tested on Append and over MCP
+- [ ] an agent can add a line to a section without resending its text, under the same base check, tested
+- [ ] the patch tool description says a patch replaces the whole section

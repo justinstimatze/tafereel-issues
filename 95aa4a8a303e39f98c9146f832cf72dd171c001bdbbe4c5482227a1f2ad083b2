@@ -1,0 +1,6 @@
+15e37a5d651eba26e8c9284a3bdc5512
+A patch meant as an append silently cuts a long section to one line
+
+Patch replaces a section's whole text. An agent that wanted to add one line to a long imported section sent only the new line, and the section dropped from 22 lines to 1; the bridge then mirrored the stub into Linear's description before anyone noticed. Commit fbbb339 lets the full text go back (the cap now measures against the longest version so far), but nothing stops the cut itself and there is no way to add a line without resending everything.
+
+Two options, pick one or both: (a) an append mode on patch (MCP `append: true`, CLI `-append`) that adds lines to the current text under the same base check; (b) a patch that shrinks a section past some ratio (say to under a quarter of its length, and more than a few lines) is refused unless it says it means to (`shrink: true`), naming the old and new sizes. Both checks live in internal/gate.
