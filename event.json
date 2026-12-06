@@ -1,1 +1,1 @@
-{"v":1,"kind":"patch","task":"next-mine-skips-others-delegated-checks","section":"done-when","base":"fa433447d6a10d985736fdb92a3b742b0afaa16d","texts":{"text":"8f1e59d283deee047afaed36a063d0f8543184d1eac846f6b241d3e671c5c652"}}
+{"v":1,"kind":"file","task":"patch-cuts-long-section-to-stub","objective":"agents-do-better","sections":{"done-when":"","spec":""},"texts":{"sections.done-when":"cc529d2b53fa91d72341c4feefb7414c2a20b5b236a9f42a76c6bfc79f39ba5e","sections.spec":"95aa4a8a303e39f98c9146f832cf72dd171c001bdbbe4c5482227a1f2ad083b2"}}
