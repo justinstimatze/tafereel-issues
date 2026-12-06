@@ -1,0 +1,2 @@
+5340df552e18806a8ebcf0ff74e1d91f
+- [x] a claim of another delegate's task in review carries a note naming the delegate and the verify verb, on the MCP and the CLI; the delegate's own claim, an unbuilt delegated task and an undelegated task in review carry none · commit:cb4f1cc

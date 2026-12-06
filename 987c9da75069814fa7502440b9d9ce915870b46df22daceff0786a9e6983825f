@@ -1,2 +1,0 @@
-75ce1a001e8dfa736661c1a68bf6f8e2
-TestAClaimOfAnotherDelegatesWorkInReviewSaysItIsACheck (internal/gate) passes; mutants killed: dropping the Checking guard, the empty-delegate guard, the delegate-is-holder guard. go vet, go test -p 1 ./... and the connector suite green.
