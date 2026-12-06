@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"unlisted-repo-refusal-names-bare-form","ref":"commit:6a0be0b","texts":{"text":"18090b02b8c704965cb69f8ccbf26d198e2d44a9f15b6b46e538bddac3addaea"}}
+{"v":1,"kind":"patch","task":"unlisted-repo-refusal-names-bare-form","section":"done-when","base":"1e0d4d24554ca3433460d86301fa254ec1c3ddb8","texts":{"text":"03b93f1848ee686c0c695b8a20d9c86240858dba1858f527cdb0719ce9fc1af6"}}
