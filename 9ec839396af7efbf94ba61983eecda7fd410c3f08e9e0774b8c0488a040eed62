@@ -1,2 +1,0 @@
-b37e56f32d927bb6245bd0c93994242c
-TestACheckIsOfferedToEveryoneButTheDelegate: Pick.Mine passes over a Merged task delegated to another agent and assigned to the claimer's person; mutant (drop the delegate-elsewhere tier case) killed. TestHoldingALeaseNarrowsTheMenuAndIsEnforcedOnCall: release names next and claim as offered again; mutant (no note) killed. go vet, go test -p 1 ./..., connector suite green.
