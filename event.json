@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"next-mine-skips-others-delegated-checks","ref":"commit:ab7300b","texts":{"text":"9ec839396af7efbf94ba61983eecda7fd410c3f08e9e0774b8c0488a040eed62"}}
+{"v":1,"kind":"patch","task":"next-mine-skips-others-delegated-checks","section":"done-when","base":"fa433447d6a10d985736fdb92a3b742b0afaa16d","texts":{"text":"8f1e59d283deee047afaed36a063d0f8543184d1eac846f6b241d3e671c5c652"}}
