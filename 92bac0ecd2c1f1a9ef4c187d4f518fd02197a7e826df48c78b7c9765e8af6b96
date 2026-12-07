@@ -1,0 +1,2 @@
+5325654c3006e0d524a99d370df2acc0
+go test -p 1 -count=1 ./... and the connector suite green. TestAJudgeResolvesAContestOverMCPAndOnlyAJudgeIsOfferedIt: worker and verifier menus lack tafereel_resolve, the judge's has it; verify while contested names tafereel_resolve; a worker's resolve is refused naming judge; after the judge's resolve verify passes. TestTheToolListStaysInsideItsTokenBudget unchanged and green (its fixture has no judge). Mutants killed: judge-for-all, no-judge-menu, refusal-unnamed, resolve-noop, no-role-check.

@@ -1,2 +1,0 @@
-c1c03be425ef38aadca5c7640d62a260
-Done in 7f53ba9, every done-when line ticked and cited; needs an independent verify. Check first: the three named tests and the mode parameter on tafereel_patch (append, shrink). The menu budgets grew 100 bytes each for it.
