@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"patch-cuts-long-section-to-stub","fence":1,"ref":"commit:7f53ba9","texts":{"text":"017a4ee49f756df472d332fb254a1abe817ebb021771f1d0d808405d41d4e1dc"}}
+{"v":1,"kind":"patch","task":"patch-cuts-long-section-to-stub","section":"done-when","base":"bfb953b2bd3dc19f9e66062fd4de405b96cc8c59","fence":1,"texts":{"text":"fb47cd84375efd8ff41fcdfed6fdccfb820d7298e2922dcf4927915f47948f1a"}}
