@@ -1,1 +1,1 @@
-{"v":1,"kind":"evidence","task":"mcp-resolve-for-judges","fence":1,"ref":"commit:d71cc80","texts":{"text":"92bac0ecd2c1f1a9ef4c187d4f518fd02197a7e826df48c78b7c9765e8af6b96"}}
+{"v":1,"kind":"patch","task":"mcp-resolve-for-judges","section":"done-when","base":"d78a588803bc5cf69d94d6161e0d62d2f7aad8a0","fence":1,"texts":{"text":"bb50d86d28d5e25cf114bf3b8065ebe0f962c5239b803338787ea61ad8399e97"}}
