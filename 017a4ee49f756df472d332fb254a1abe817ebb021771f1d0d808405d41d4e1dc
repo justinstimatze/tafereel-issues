@@ -1,0 +1,2 @@
+5db6581b48650af98e4e31b53a764158
+go test -p 1 -count=1 ./... and the connector suite green. Tests: TestAPatchThatCutsALongSectionShortIsRefusedUnlessItMeansTo and TestAPatchCanAddLinesWithoutResendingTheSection (gate.Append), TestOverMCPAPatchCannotCutASectionShortUnlessItMeansTo (MCP). Mutants killed: no-cut-check, no-line-floor, no-fraction, shrink-ignored, adding-ignored, drops-old-text, any-base, mcp-append-ignored, mcp-shrink-ignored. The patch tool description now reads "Replace one section's whole text." Menu budgets +100 bytes each for the mode parameter.

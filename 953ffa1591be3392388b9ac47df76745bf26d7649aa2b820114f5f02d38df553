@@ -1,4 +1,0 @@
-2c17c29bf6746218c48e74e48914a8aa
-A judge agent can resolve a contest only from the CLI, spelling out its key and roots
-
-Verify refuses while a section is contested, saying a judge resolves it first, but the MCP menu has no resolve tool. A judge agent whose server already signs as it has to find its key path in the server's command line and run `tafereel resolve -as -key -roots` by hand. Add `tafereel_resolve` (task, section, winner version id), offered only to an agent holding the judge role so the tool list grows for nobody else, through the same gate check as the CLI. The verify refusal names the tool.

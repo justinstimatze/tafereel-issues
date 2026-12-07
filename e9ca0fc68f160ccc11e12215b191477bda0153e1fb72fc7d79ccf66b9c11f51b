@@ -1,4 +1,0 @@
-a94c2587d3a6a1c888c59b8581d13721
-- [ ] a judge resolves a contest over MCP and verify then passes, tested
-- [ ] an agent without the judge role is not offered the tool, and a call is refused naming the role, tested
-- [ ] the tool list stays inside its token budget for an agent without judge (TestTheToolListStaysInsideItsTokenBudget)
