@@ -1,0 +1,4 @@
+3e93e21ab2d078f86cf94985d2ac0627
+- [x] a judge resolves a contest over MCP and verify then passes, tested · commit:d71cc80
+- [x] an agent without the judge role is not offered the tool, and a call is refused naming the role, tested · commit:d71cc80
+- [x] the tool list stays inside its token budget for an agent without judge (TestTheToolListStaysInsideItsTokenBudget) · commit:d71cc80
