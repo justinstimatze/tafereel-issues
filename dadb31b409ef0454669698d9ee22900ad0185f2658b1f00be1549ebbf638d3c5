@@ -1,0 +1,2 @@
+1df2ed161c1fd64e48957ced695cc6eb
+Done in d71cc80, every done-when line ticked and cited; needs an independent verify. Check first: TestAJudgeResolvesAContestOverMCPAndOnlyAJudgeIsOfferedIt and the judge() check in internal/mcpserver/server.go (policy only; a keys-only workspace gets no tool).
